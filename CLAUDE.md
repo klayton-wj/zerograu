@@ -82,10 +82,14 @@ supabase/migrations/   0001 core · 0002 marketplaces · 0003 lucro/recompra · 
                        · 0017-0020 dados de demonstração (admin_seed_demo / admin_remove_demo_data, contas @demo.zerograu.invalid)
                        · 0021 marcas: manufacturers (grupos, canal de compra) + brands + products.brand_id (leitura pública, escrita ADMIN)
 supabase/seed.sql      configurações iniciais (nome da loja, atacado mínimo, feriados)
-supabase/catalogo_zerograu.sql  GERADO por scripts/montar-demo.py: 11 seções, fabricantes, 63 marcas, 210 produtos, unidade/caixa, atacado
+supabase/catalogo_zerograu.sql  GERADO por scripts/montar-demo.py: seções, fabricantes, 63 marcas, 210 produtos + os dos sócios
 scripts/               catalogo_marcas.py = fabricantes, marcas, seções e produtos (com preço de referência);
                        montar-demo.py gera dele as ilustrações SVG em public/produtos/, src/lib/catalogo-demo.json,
-                       src/lib/secoes.json, src/lib/marcas.json e o SQL. Produto novo: edite catalogo_marcas.py e rode o script. O catálogo real virá
+                       src/lib/secoes.json, src/lib/marcas.json e o SQL. Produto novo: edite catalogo_marcas.py e rode o script.
+                       importar-fornecedores.mjs = robô do GitHub Actions (branch importar-fornecedores) que lê o catálogo
+                       público dos sócios Mega Adega (Tray) e Adega Zaidan (Nuvemshop), respeitando o robots.txt, e grava
+                       data/fornecedores/<loja>.json; juntar-fornecedores.py cruza com o catálogo e gera catalogo_socios.py
+                       (só o que a loja não tem, sem esgotados; preço = do sócio). Seções vazias não são publicadas. O catálogo real virá
                        da exportação do painel da Casa da Bebida (plataforma MKX): o site deles bloqueia robôs (Cloudflare
                        + robots.txt contra IA), então NÃO raspe o site; use o arquivo exportado.
 supabase/functions/    Edge Functions (Deno, arquivo único cada): ai-assistente (Gemini), frete e etiqueta (Melhor Envio),
@@ -114,8 +118,11 @@ docs/ARQUITETURA.md    fluxos, modelo de dados e plano de sprints
   Bacardi, Brown-Forman, Campari (+ Red Bull e Finlandia/Coca-Cola HBC). Lista em `scripts/catalogo_marcas.py`.
   Fabricante/marca: `lib/brands.ts` (de `marcas.json`), `Product.brands` (join `brands(manufacturers)`), página
   `/marca/<slug>/` gerada no build (`brandSeo` em `lib/seo.ts`), seção "Nossas marcas" (#marcas) na home.
-- Seções: Cervejas, Drinks prontos, Whisky, Vodka, Gin, Cachaça, Rum, Licores e aperitivos, Energéticos,
-  Refrigerantes/águas/sucos (`sem-alcool`), Combos. Sem gelo nem vinho. Atalhos curtos em `CATEGORY_ALIASES`.
+- Fornecedores/sócios: Casa da Bebida (Goiânia), Bebida Online, Imigrantes Bebidas, Mega Adega e Adega Zaidan.
+  Casa da Bebida, Bebida Online e Imigrantes bloqueiam robôs: NÃO raspe; use exportação/planilha ou XML de NF-e.
+- Seções: Cervejas, Drinks prontos, Whisky, Vodka, Gin, Cachaça, Rum, Licores e aperitivos, Tequila/conhaque/saquê
+  (`outros-destilados`), Vinhos, Espumantes, Energéticos, Refrigerantes/águas/sucos (`sem-alcool`), Gelo e carvão,
+  Petiscos (`gourmet`), Acessórios, Combos e kits. Atalhos curtos em `CATEGORY_ALIASES`.
 - Produto: variação "Unidade" (`attributes.embalagem = "Unidade"`) e, quando houver, "Caixa com N"
   (`embalagem = "Caixa"`, `quantidade = N`). `dimensions` guarda o VOLUME ("350 ml", "1 L"); em combos, o que vem.
   Atacado (CNPJ aprovado) em `wholesale_prices`. `hasBox` em `lib/catalog.ts`.

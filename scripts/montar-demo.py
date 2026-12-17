@@ -19,6 +19,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 from catalogo_marcas import C, FABRICANTES, MARCAS, P, SECOES  # noqa: E402
 
+try:  # produtos dos sócios que o catálogo principal não tinha (gerado por juntar-fornecedores.py)
+    from catalogo_socios import P_SOCIOS  # noqa: E402
+except ImportError:
+    P_SOCIOS = []
+
 def r90(v):
     """Arredonda para cima terminando em ,90 (em centavos)."""
     c = math.ceil(v * 100)
@@ -59,8 +64,9 @@ def main():
             os.remove(os.path.join(pdir, f))
     marcas = {m[0] for m in MARCAS}
     rows, slugs = [], set()
-    for slug, name, vol, cat, price, box, feat, kind, color, brand in P:
-        assert brand in marcas, f"marca desconhecida: {brand}"
+    socios = [tuple(r[:10]) for r in P_SOCIOS]
+    for slug, name, vol, cat, price, box, feat, kind, color, brand in [*P, *socios]:
+        assert not brand or brand in marcas, f"marca desconhecida: {brand}"
         assert slug not in slugs, f"slug repetido: {slug}"
         slugs.add(slug)
         unit = r90(price) if price >= 20 else round(price * 100)
@@ -70,12 +76,14 @@ def main():
     for slug, name, desc, price, kind, color in C:
         rows.append([slug, name, desc, "combos", round(price * 100), 0, 0, 1, ""])
         open(os.path.join(pdir, f"{slug}.svg"), "w").write(svg(kind, color))
-    json.dump([[s, n, i] for i, (s, n) in enumerate(SECOES)], open(os.path.join(ROOT, "src/lib/secoes.json"), "w"), ensure_ascii=False)
+    com_produto = {r[3] for r in rows}
+    secoes = [(s, n) for s, n in SECOES if s in com_produto]
+    json.dump([[s, n, i] for i, (s, n) in enumerate(secoes)], open(os.path.join(ROOT, "src/lib/secoes.json"), "w"), ensure_ascii=False)
     json.dump(rows, open(os.path.join(ROOT, "src/lib/catalogo-demo.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump({"fabricantes": [list(f) for f in FABRICANTES], "marcas": [list(m) for m in MARCAS]},
               open(os.path.join(ROOT, "src/lib/marcas.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     write_sql(rows)
-    print(len(rows), "produtos de demonstração,", len(MARCAS), "marcas")
+    print(len(rows), "produtos,", len(P_SOCIOS), "deles vindos dos sócios,", len(secoes), "seções,", len(MARCAS), "marcas")
 
 def q(v):
     return "null" if v is None else "'" + str(v).replace("'", "''") + "'"
@@ -85,7 +93,7 @@ def write_sql(rows):
     out = ["-- GERADO por scripts/montar-demo.py. Catálogo de DEMONSTRAÇÃO: troque pelo catálogo real da Casa da Bebida.",
            "-- Rode DEPOIS das migrations e do seed.sql. Atacado (CNPJ aprovado) = 92% do preço de varejo.",
            "insert into public.categories (name, slug, sort_order) values"]
-    out.append(",\n".join(f"  ({q(n)}, {q(sl)}, {i})" for i, (sl, n) in enumerate(SECOES)))
+    out.append(",\n".join(f"  ({q(n)}, {q(sl)}, {i})" for i, (sl, n) in enumerate([x for x in SECOES if x[0] in {r[3] for r in rows}])))
     out.append("on conflict (slug) do update set name = excluded.name, sort_order = excluded.sort_order, active = true;\n")
     out.append("-- Fabricantes e marcas (migration 20261217002100_marcas)")
     out.append("insert into public.manufacturers (slug, name, supply_channel, sort_order) values")

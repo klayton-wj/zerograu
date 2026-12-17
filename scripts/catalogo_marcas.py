@@ -54,8 +54,11 @@ MARCAS = [
 SECOES = [
     ("cervejas", "Cervejas"), ("drinks-prontos", "Drinks prontos"), ("whisky", "Whisky"), ("vodka", "Vodka"),
     ("gin", "Gin"), ("cachaca", "Cachaça"), ("rum", "Rum"), ("licores", "Licores e aperitivos"),
-    ("energeticos", "Energéticos"), ("sem-alcool", "Refrigerantes, águas e sucos"), ("combos", "Combos"),
+    ("outros-destilados", "Tequila, conhaque e saquê"), ("vinhos", "Vinhos"), ("espumantes", "Espumantes e champagne"),
+    ("energeticos", "Energéticos"), ("sem-alcool", "Refrigerantes, águas e sucos"), ("gelo-carvao", "Gelo e carvão"),
+    ("gourmet", "Petiscos e gourmet"), ("acessorios", "Acessórios"), ("combos", "Combos e kits"),
 ]
+# Seções sem nenhum produto não são publicadas (montar-demo.py só leva as que têm produto)
 
 # slug, nome, volume, seção, preço (R$), caixa, destaque, forma, cor, marca
 _ = None

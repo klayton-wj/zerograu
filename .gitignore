@@ -12,3 +12,4 @@ supabase/.branches/
 
 # ECC (Everything Claude Code) instalado só no espaço de trabalho do Claude; não vai para o GitHub
 /.claude/
+__pycache__/

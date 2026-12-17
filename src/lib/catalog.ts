@@ -56,6 +56,8 @@ export const DEMO_CATEGORIES: Category[] = (SECOES as [string, string, number][]
 export const CATEGORY_ALIASES: Record<string, string> = {
   cerveja: "cervejas", whiskies: "whisky", energetico: "energeticos", licor: "licores", aperitivos: "licores",
   destilados: "rum", refrigerantes: "sem-alcool", refrigerante: "sem-alcool", agua: "sem-alcool", drinks: "drinks-prontos",
+  vinho: "vinhos", espumante: "espumantes", champagne: "espumantes", tequila: "outros-destilados", conhaque: "outros-destilados",
+  saque: "outros-destilados", gelo: "gelo-carvao", carvao: "gelo-carvao", petiscos: "gourmet", kits: "combos",
 };
 const v = (id: string, name: string, price: number, compare: number | null = null): Variant => ({ id, sku: id, name, attributes: {}, retail_price_cents: price, compare_at_price_cents: compare, active: true, sort_order: 0 });
 const catOf = new Map(DEMO_CATEGORIES.map((c) => [c.slug, c]));

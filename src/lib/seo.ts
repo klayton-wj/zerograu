@@ -79,11 +79,47 @@ export const SECTION_SEO: Record<string, SectionSeo> = {
     intro: "Refrigerantes, água tônica, água mineral e sucos.",
     about: ["Para acompanhar o pedido e para quem não bebe álcool.", ENTREGA],
   },
+  "outros-destilados": {
+    title: "Tequila, Conhaque, Saquê e Outros Destilados",
+    description: "Tequilas, conhaques, saquês, vermutes e outros destilados, por unidade. Entrega em São Paulo.",
+    intro: "Tequila, conhaque, saquê, vermute e outros destilados.",
+    about: ["Para a dose, o drink e o presente.", ENTREGA],
+  },
+  vinhos: {
+    title: "Vinhos Tintos, Brancos e Rosés",
+    description: "Vinhos nacionais e importados, tintos, brancos e rosés, por unidade. Entrega em São Paulo.",
+    intro: "Vinhos nacionais e importados: tintos, brancos e rosés.",
+    about: ["Do vinho do dia a dia ao rótulo para presentear.", ENTREGA],
+  },
+  espumantes: {
+    title: "Espumantes, Prosecco e Champagne",
+    description: "Espumantes nacionais, prosecco e champagne para brindar, por unidade. Entrega em São Paulo.",
+    intro: "Espumantes, prosecco e champagne.",
+    about: ["Para o brinde da festa e da comemoração.", ENTREGA],
+  },
+  "gelo-carvao": {
+    title: "Gelo e Carvão",
+    description: "Gelo e carvão para o churrasco e a festa. Combine a entrega ou a retirada no WhatsApp.",
+    intro: "Gelo e carvão para o churrasco e a festa.",
+    about: ["Gelo derrete: combine no WhatsApp a retirada na loja ou o melhor horário de entrega.", ENTREGA],
+  },
+  gourmet: {
+    title: "Petiscos e Produtos Gourmet",
+    description: "Petiscos, azeites, geleias e produtos gourmet para acompanhar a bebida. Entrega em São Paulo.",
+    intro: "Petiscos e produtos gourmet para acompanhar a bebida.",
+    about: ["Para montar a mesa de petiscos junto com o pedido.", ENTREGA],
+  },
+  acessorios: {
+    title: "Acessórios para Bar e Vinho",
+    description: "Taças, copos, saca-rolhas, baldes e acessórios de bar. Entrega em São Paulo.",
+    intro: "Taças, copos, saca-rolhas, baldes e acessórios de bar.",
+    about: ["Tudo para servir bem em casa ou no bar.", ENTREGA],
+  },
   combos: {
-    title: "Combos de Bebida para Churrasco e Esquenta",
-    description: "Combos de whisky com energético, gin tônica, cerveja com refrigerante e mais, com preço fechado. Entrega em São Paulo.",
-    intro: "Combos prontos de bebida, energético e refrigerante, com preço fechado.",
-    about: ["É só escolher o combo e pedir. Quer montar o seu? Chame no WhatsApp.", ENTREGA],
+    title: "Combos e Kits de Bebida",
+    description: "Combos de bebida com energético e refrigerante e kits para presentear, com preço fechado. Entrega em São Paulo.",
+    intro: "Combos prontos e kits para presentear, com preço fechado.",
+    about: ["É só escolher o combo ou o kit e pedir. Quer montar o seu? Chame no WhatsApp.", ENTREGA],
   },
 };
 
