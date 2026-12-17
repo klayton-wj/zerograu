@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, type FormEvent } from "react";
-import { LayoutDashboard, MapPin, Menu, Search, ShoppingBag, Store, Truck, UserRound, X, Snowflake, ShieldAlert } from "lucide-react";
+import { LayoutDashboard, MapPin, Menu, Search, ShoppingBag, Store, Truck, UserRound, X, ShieldAlert } from "lucide-react";
 import { Logo } from "@/components/layout/logo";
 import { useAuth } from "@/components/auth/auth-provider";
 import { fetchCategories, type Category } from "@/lib/catalog";
@@ -10,8 +10,7 @@ import { cn } from "@/lib/utils";
 import { useCart } from "@/lib/cart";
 
 const NOTES = [
-  { icon: Snowflake, text: "Bebida gelada na hora" },
-  { icon: Truck, text: "Entrega em São Paulo" },
+  { icon: Truck, text: "Entrega em São Paulo em 1 a 3 dias úteis" },
   { icon: MapPin, text: "Retire na loja, combinando pelo WhatsApp" },
   { icon: Store, text: "Atacado em caixa fechada" },
   { icon: ShieldAlert, text: "Venda proibida para menores de 18 anos" },

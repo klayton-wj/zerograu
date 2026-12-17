@@ -106,8 +106,7 @@ docs/ARQUITETURA.md    fluxos, modelo de dados e plano de sprints
 - `src/app/page.tsx`: faixa de avisos, cabeçalho com busca e menu de seções, abertura escura com a cena 3D
   (`components/home/hero-3d.tsx`, three.js carregado só no navegador: lata com o rótulo `public/lata-rotulo.jpg`,
   gotas, cubos de gelo, floco do logo ao fundo, geada e névoa; segue mouse e rolagem; parada com "reduzir movimento";
-  pausa fora da tela), selos, banner da campanha (`public/banner-zerograu.jpg`, botões desenhados viram links por
-  área), grade de seções (`lib/editorial.ts`), "Mais pedidos" (destaques),
+  pausa fora da tela), selos, grade de seções (`lib/editorial.ts`), "Mais pedidos" (destaques),
   abas por seção (`CategoryShelf`), "Para festa, bar e revenda" (produtos com caixa), como funciona, conta e atacado.
 - Seções: Cervejas, Whisky, Vodka, Gin, Cachaça, Rum/tequila/conhaque, Licores e aperitivos, Vinhos e espumantes,
   Energéticos e sem álcool, Gelo e carvão, Combos. Atalhos curtos em `CATEGORY_ALIASES`.
@@ -117,7 +116,8 @@ docs/ARQUITETURA.md    fluxos, modelo de dados e plano de sprints
 - Filtros (`lib/filters.ts`, com testes): volume (`vol`), preço da unidade (`preco`), vende em caixa (`caixa`), ordem.
 - Catálogo atual é DEMONSTRAÇÃO: ilustrações (não são fotos) e preços de referência (destilados pelo PMPF de SC,
   ago/2026). Há aviso no site. Trocar pelo catálogo real antes de vender.
-- Entrega local em São Paulo, frete combinado no WhatsApp (a função `frete`/Melhor Envio é herança e não se aplica).
+- Entrega em São Paulo em **1 a 3 dias úteis** (distribuidora): nunca prometa entrega no mesmo dia, "em minutos",
+  "na hora" ou bebida entregue gelada. Frete combinado no WhatsApp (a função `frete`/Melhor Envio é herança e não se aplica).
   Não prometa frete grátis nem parcelamento sem o banco dizer.
 ## Comandos
 `npm run dev` · `npm run build` (gera `out/`) · `npm test` (vitest) · `npm run typecheck`.

@@ -103,7 +103,7 @@ export function Catalogo() {
                 ["Faça seu cadastro", "No site, com o CNPJ da sua loja (MEI também vale). A gente confere e libera os preços de atacado."],
                 ["Monte o pedido", `O pedido mínimo é de ${brl(s?.wholesale_min_first_order_cents ?? 50000)} na primeira compra${s && s.wholesale_min_reorder_cents !== s.wholesale_min_first_order_cents ? ` e ${brl(s.wholesale_min_reorder_cents)} nas próximas` : ""}. Pode misturar produtos, cores e tamanhos.`],
                 ["Monte seu pedido", "Quer um combo diferente? Chame no WhatsApp e a gente monta com você."],
-                ["Separação", `Pedido separado e gelado no mesmo dia${prodDays ? `, até ${prodDays} dias úteis para itens sob encomenda` : ""}.`],
+                ["Separação", `Pedido separado e entregue em 1 a 3 dias úteis${prodDays ? `, até ${prodDays} dias úteis para itens sob encomenda` : ""}.`],
                 ["Entrega", `Entregamos em São Paulo${s?.pickup_enabled ? " ou você retira na loja" : ""}. O frete é combinado no WhatsApp, conforme o bairro.`],
                 ["Pagamento", s?.catalog_payment_text || "Pix, cartão ou boleto. Combine pelo WhatsApp a melhor forma para você."],
               ].map(([t, d], i) => (

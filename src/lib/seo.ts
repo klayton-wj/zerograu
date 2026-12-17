@@ -15,7 +15,7 @@ export function productAlt(p: Pick<Product, "name" | "dimensions">): string {
 
 export type SectionSeo = { title: string; description: string; intro: string; about: string[] };
 
-const ENTREGA = "Entregamos gelado em São Paulo ou você retira na loja. Com CNPJ, compre em caixa fechada com preço de atacado.";
+const ENTREGA = "Entregamos em São Paulo em 1 a 3 dias úteis, ou você retira na loja. Com CNPJ, compre em caixa fechada com preço de atacado.";
 
 /** Título, descrição e textos de cada seção (página /categoria/<slug>/). */
 export const SECTION_SEO: Record<string, SectionSeo> = {
@@ -69,15 +69,15 @@ export const SECTION_SEO: Record<string, SectionSeo> = {
   },
   energeticos: {
     title: "Energéticos, Refrigerantes e Água",
-    description: "Energéticos Red Bull, Monster, Baly e TNT, refrigerantes, água tônica e água mineral. Gelados, com entrega em São Paulo.",
-    intro: "Energéticos, refrigerantes, água tônica e água mineral, gelados.",
+    description: "Energéticos Red Bull, Monster, Baly e TNT, refrigerantes, água tônica e água mineral. Com entrega em São Paulo.",
+    intro: "Energéticos, refrigerantes, água tônica e água mineral, para acompanhar o pedido.",
     about: ["O par certo para whisky, vodka e gin, e opções sem álcool para quem não bebe.", ENTREGA],
   },
   "gelo-carvao": {
     title: "Gelo, Gelo de Coco e Carvão",
     description: "Gelo em cubo, gelo de coco, gelo saborizado e carvão vegetal para churrasco. Entrega em São Paulo.",
     intro: "Gelo em cubo, gelo de coco, gelo saborizado e carvão.",
-    about: ["Não deixe a bebida esquentar: o gelo vai junto no mesmo pedido.", ENTREGA],
+    about: ["Para a festa e o churrasco: o gelo e o carvão vão no mesmo pedido.", ENTREGA],
   },
   combos: {
     title: "Combos de Bebida para Churrasco e Esquenta",

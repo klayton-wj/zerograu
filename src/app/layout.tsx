@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL + "/"),
   title: { default: "Zero Grau Bebidas | Adega e Distribuidora em São Paulo", template: "%s | Zero Grau Bebidas" },
   description,
-  keywords: ["adega em são paulo", "distribuidora de bebidas", "bebidas atacado", "cerveja gelada delivery", "whisky", "vodka", "gin", "cachaça", "energético", "gelo", "combo de bebidas"],
+  keywords: ["adega em são paulo", "distribuidora de bebidas", "bebidas atacado", "whisky", "vodka", "gin", "cachaça", "energético", "gelo", "combo de bebidas"],
   alternates: { canonical: "./" },
   openGraph: { type: "website", locale: "pt_BR", siteName: "Zero Grau Bebidas", title: "Zero Grau Bebidas | Adega e Distribuidora em São Paulo", description, images: [{ url: "share.jpg", width: 1200, height: 630 }] },
   twitter: { card: "summary_large_image" },

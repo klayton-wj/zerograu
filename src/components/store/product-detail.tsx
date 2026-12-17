@@ -183,7 +183,7 @@ export function ProductDetail({ slug, initial }: { slug: string; initial?: Produ
 
           <p className="mt-6 flex gap-3 rounded-2xl bg-elefante-100 p-4 text-[0.95rem]">
             <Truck className="mt-0.5 size-5 shrink-0 text-elefante-600" aria-hidden />
-            <span>Entregamos gelado em São Paulo ou você retira na loja. O frete é combinado no WhatsApp, conforme o bairro.</span>
+            <span>Entregamos em São Paulo em 1 a 3 dias úteis, ou você retira na loja. O frete é combinado no WhatsApp, conforme o bairro.</span>
           </p>
           <TechSheet product={product} />
           {product.description && <Description text={product.description} />}

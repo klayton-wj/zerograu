@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Building2, MapPin, MessageCircle, ShieldCheck, Snowflake, Truck, UserRound } from "lucide-react";
+import { Building2, MapPin, MessageCircle, ShieldCheck, Snowflake, Truck, UserRound, Package } from "lucide-react";
 import { StoreHeader } from "@/components/store/store-header";
 import { StoreFooter, WhatsAppFloat } from "@/components/store/store-footer";
 import { BoxShelf, CategoryShelf, FeaturedShelf } from "@/components/home/shelf";
@@ -13,8 +13,8 @@ import { cn, whatsappLink } from "@/lib/utils";
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 const TRUST = [
-  { icon: Snowflake, title: "Sempre gelada", text: "Câmara fria, sai trincando", tint: "bg-elefante-100 text-elefante-600" },
-  { icon: Truck, title: "Entrega em SP", text: "Frete combinado no WhatsApp", tint: "bg-sol-100 text-[#8a5a00]" },
+  { icon: Package, title: "Unidade ou caixa", text: "Varejo e atacado (CNPJ)", tint: "bg-elefante-100 text-elefante-600" },
+  { icon: Truck, title: "Entrega em 1 a 3 dias", text: "Dias úteis, em São Paulo", tint: "bg-sol-100 text-[#8a5a00]" },
   { icon: MapPin, title: "Retire na loja", text: "Pede pelo site e busca pronto", tint: "bg-menta-100 text-elefante-600" },
   { icon: ShieldCheck, title: "Produto original", text: "Do estoque da Casa da Bebida", tint: "bg-lilas-100 text-lilas" },
 ];
@@ -22,7 +22,7 @@ const TRUST = [
 const STEPS = [
   { title: "Escolha", text: "Monte o pedido no site: unidade ou caixa fechada." },
   { title: "Envie", text: "Finalize e o pedido chega pronto no nosso WhatsApp, com itens e endereço." },
-  { title: "Receba gelado", text: "Combinamos frete e horário, e a bebida sai da câmara fria direto para você." },
+  { title: "Receba", text: "Combinamos o frete no WhatsApp e entregamos em 1 a 3 dias úteis. Se preferir, retire na loja." },
 ];
 
 export default async function Home() {
@@ -41,10 +41,10 @@ export default async function Home() {
             <div className="order-2 pb-12 lg:order-1 lg:py-16">
               <p className="text-lg font-bold text-elefante">Adega e distribuidora · São Paulo</p>
               <h1 id="h1" className="mt-3 bg-[linear-gradient(180deg,#ffffff_0%,#dff6ff_45%,#7fd6f7_62%,#eafaff_100%)] bg-clip-text text-5xl leading-[0.95] text-transparent drop-shadow-[0_0_24px_rgba(47,214,255,.35)] sm:text-6xl lg:text-7xl">
-                Bebida trincando em minutos na sua porta
+                Sua adega e distribuidora em São Paulo
               </h1>
               <p className="mt-5 max-w-xl text-lg text-white/80">
-                Cervejas, whiskies, vodkas, gins, cachaças, energéticos, gelo e carvão. Varejo por unidade e atacado em caixa fechada.
+                Cervejas, whiskies, vodkas, gins, cachaças, energéticos, gelo e carvão. Varejo por unidade e atacado em caixa fechada, com entrega em 1 a 3 dias úteis.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link href="/produtos/" className="inline-flex min-h-14 items-center rounded-full bg-sol px-8 text-lg font-extrabold text-tinta shadow-[0_0_30px_rgba(242,165,22,.35)] hover:bg-white">Ver cardápio</Link>
@@ -59,29 +59,19 @@ export default async function Home() {
         <Wave />
 
         <section aria-label="Por que comprar na Zero Grau" className="mx-auto max-w-7xl px-5 pt-8">
-          <ul className="grid grid-cols-1 gap-3 min-[430px]:grid-cols-2 lg:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
             {TRUST.map((t) => (
-              <li key={t.title} className="flex items-center gap-3 rounded-3xl bg-white p-4">
-                <span className={cn("grid size-12 shrink-0 place-items-center rounded-2xl", t.tint)}><t.icon className="size-6" aria-hidden /></span>
-                <span className="leading-tight"><strong className="block">{t.title}</strong><span className="text-sm text-tinta-soft">{t.text}</span></span>
+              <li key={t.title} className="flex flex-col items-start gap-2 rounded-2xl bg-white p-3 sm:flex-row sm:items-center sm:gap-3 sm:rounded-3xl sm:p-4">
+                <span className={cn("grid size-10 shrink-0 place-items-center rounded-xl sm:size-12 sm:rounded-2xl", t.tint)}><t.icon className="size-5 sm:size-6" aria-hidden /></span>
+                <span className="leading-tight"><strong className="block text-[0.95rem] sm:text-base">{t.title}</strong><span className="text-[0.8rem] text-tinta-soft sm:text-sm">{t.text}</span></span>
               </li>
             ))}
           </ul>
         </section>
 
-        {/* Banner da campanha (arte da marca); as áreas dos botões desenhados são clicáveis */}
-        <section className="mx-auto max-w-7xl px-5 pt-8" aria-label="Zero Grau Bebidas: o melhor lugar, o melhor preço online">
-          <div className="relative overflow-hidden rounded-[2rem] shadow-[0_24px_50px_-24px_rgba(11,18,54,.8)]">
-            <img src={`${base}/banner-zerograu.jpg`} alt="Lata gelada da Zero Grau no gelo: o melhor lugar, o melhor preço online. Bebida gelada trincando, entrega rápida na sua porta." className="block w-full" loading="lazy" />
-            <a href={whatsappLink("Oi! Vim pelo site da Zero Grau e quero fazer um pedido.")} target="_blank" rel="noreferrer" aria-label="Pedir agora no WhatsApp"
-              className="absolute left-[43.4%] top-[67.6%] h-[7.6%] w-[25%] rounded-xl focus-visible:outline-4" />
-            <Link href="/produtos/" aria-label="Ver cardápio online" className="absolute left-[69.9%] top-[67.6%] h-[7.6%] w-[18.6%] rounded-xl focus-visible:outline-4" />
-          </div>
-        </section>
-
         {/* Categorias */}
         <section className="mx-auto max-w-7xl px-5 pt-14" aria-labelledby="cat-h">
-          <SectionTitle kicker="tudo gelado"><span id="cat-h">O que você vai beber hoje?</span></SectionTitle>
+          <SectionTitle kicker="cardápio"><span id="cat-h">O que você vai beber hoje?</span></SectionTitle>
           <ul className="mt-7 grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6">
             {DEMO_CATEGORIES.map((c, i) => {
               const look = lookFor(c.slug, i);

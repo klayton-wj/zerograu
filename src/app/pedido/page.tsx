@@ -271,7 +271,7 @@ function heroFor(status: Status, x: { pickup: boolean; confirming: boolean; ship
     case "PAGO":
       return { tag: "Pagamento aprovado", icon: CheckCircle2, title: "Pagamento aprovado!", text: "Obrigado pela compra! Seu pedido já está na fila da produção e você recebe os avisos por e-mail.", bg: "bg-menta-100", stitch: "text-menta", pill: "bg-menta text-tinta" };
     case "EM_PRODUCAO":
-      return { tag: "Em produção", icon: Scissors, title: "Estamos separando seu pedido", text: x.shipBy ? `Seu pedido está sendo separado e gelado. Previsão: até ${x.shipBy}.` : "Seu pedido está sendo separado e gelado.", bg: "bg-elefante-100", stitch: "text-elefante", pill: "bg-elefante text-tinta" };
+      return { tag: "Em produção", icon: Scissors, title: "Estamos separando seu pedido", text: x.shipBy ? `Seu pedido está sendo separado. Previsão: até ${x.shipBy}.` : "Seu pedido está sendo separado.", bg: "bg-elefante-100", stitch: "text-elefante", pill: "bg-elefante text-tinta" };
     case "PRONTO_ENVIO":
       return x.pickup
         ? { tag: "Pronto", icon: PackageCheck, title: "Pronto para retirar", text: "Seu pedido está embalado. Combine o melhor horário pelo WhatsApp.", bg: "bg-menta-100", stitch: "text-menta", pill: "bg-menta text-tinta" }
