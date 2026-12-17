@@ -50,42 +50,59 @@ const meta = (html, prop) => {
   return m ? decode((m[0].match(/content=["']([^"']*)["']/i) || [])[1] ?? "").trim() || null : null;
 };
 
-/** Produto pelo JSON-LD (schema.org Product) ou, na falta, pelas metatags og:/product:. */
+const fold = (x) => String(x ?? "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const num = (v) => { if (v == null) return null; const t = String(v).trim(); const n = Number(/,\d{1,2}$/.test(t) ? t.replace(/\./g, "").replace(",", ".") : t.replace(/,/g, "")); return n > 0 ? n : null; };
+
+/** Nome que a PÁGINA diz ser o produto: <h1> ou og:title sem o nome da loja. */
+function pageName(html) {
+  const h1 = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1];
+  const t = h1 ? decode(h1.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim() : "";
+  const og = (meta(html, "og:title") ?? "").replace(/\s*[|–-]\s*[^|–-]*$/, "").trim();
+  return t || og || null;
+}
+
+/** Produto da página. O nome vem do título da própria página; o preço só é aceito se for do mesmo produto
+ *  (JSON-LD com o mesmo nome) ou das metatags de preço da página. Páginas com produtos "relacionados" no
+ *  JSON-LD não confundem mais nome e preço. */
 function parseProduct(html, url) {
+  const name = pageName(html);
+  const products = [];
   for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     let data; try { data = JSON.parse(m[1].trim()); } catch { continue; }
     const list = [data].flat().flatMap((d) => (d && d["@graph"] ? d["@graph"] : [d]));
-    const all = list.filter((d) => d && [d["@type"]].flat().includes("Product"));
-    if (!all.length) continue;
-    // A página pode trazer vários Product (relacionados, "compre junto"): fica o desta página
-    const path = (u) => { try { return new URL(u, url).pathname.replace(/\/+$/, ""); } catch { return ""; } };
-    const here = path(url);
-    const og = (meta(html, "og:title") ?? "").toLowerCase();
-    const urlsOf = (d) => [d.url, d["@id"], ...[d.offers].flat().filter(Boolean).map((o) => o.url)].filter(Boolean).map(path);
-    const p = all.find((d) => urlsOf(d).includes(here))
-      ?? all.find((d) => og && og.includes(String(d.name ?? "").toLowerCase().slice(0, 25)))
-      ?? (all.length === 1 ? all[0] : null);
-    if (!p) continue;
-    const offers = [p.offers].flat().filter(Boolean).flatMap((o) => (o.offers ? [o.offers].flat() : [o]));
-    const prices = offers.map((o) => Number(o.price ?? o.lowPrice)).filter((n) => n > 0);
-    const avail = offers.map((o) => String(o.availability ?? "")).join(" ");
-    return {
-      url, name: decode(String(p.name ?? "")).trim(), price: prices.length ? Math.min(...prices) : null,
-      available: avail ? /InStock|PreOrder|LimitedAvailability/i.test(avail) : null,
-      gtin: String(p.gtin13 ?? p.gtin ?? p.gtin14 ?? p.gtin12 ?? p.gtin8 ?? "").replace(/\D/g, "") || null,
-      sku: p.sku ? String(p.sku) : null, brand: typeof p.brand === "string" ? p.brand : p.brand?.name ?? null,
-      category: p.category ? String(p.category) : null, image: [p.image].flat().filter(Boolean).map((i) => (typeof i === "string" ? i : i.url))[0] ?? null,
-      description: p.description ? decode(String(p.description)).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 600) : null,
-    };
+    products.push(...list.filter((d) => d && [d["@type"]].flat().includes("Product")));
   }
-  const price = meta(html, "product:price:amount") ?? meta(html, "og:price:amount") ?? meta(html, "price");
-  const type = meta(html, "og:type");
-  if (!price && !/product/i.test(type ?? "")) return null;
-  return {
-    url, name: meta(html, "og:title"), price: price ? Number(price.replace(",", ".")) : null,
-    available: meta(html, "product:availability") ? /in ?stock|instock/i.test(meta(html, "product:availability")) : null,
-    gtin: null, sku: null, brand: meta(html, "product:brand"), category: null, image: meta(html, "og:image"), description: meta(html, "og:description"),
-  };
+  const p = name ? products.find((d) => fold(d.name) === fold(name)) : products.length === 1 && !name ? products[0] : null;
+  const metaPrice = num(meta(html, "product:price:amount") ?? meta(html, "og:price:amount") ?? meta(html, "tiendanube:price") ?? meta(html, "price"));
+  const isProduct = !!p || /product/i.test(meta(html, "og:type") ?? "") || metaPrice != null;
+  if (!name || !isProduct) return null;
+  let price = metaPrice, available = null, gtin = null, sku = null, brand = meta(html, "product:brand"), category = null;
+  let image = meta(html, "og:image"), description = meta(html, "og:description");
+  if (p) {
+    const offers = [p.offers].flat().filter(Boolean).flatMap((o) => (o.offers ? [o.offers].flat() : [o]));
+    const prices = offers.map((o) => num(o.price ?? o.lowPrice)).filter(Boolean);
+    if (prices.length) price = Math.min(...prices);
+    const avail = offers.map((o) => String(o.availability ?? "")).join(" ");
+    available = avail ? /InStock|PreOrder|LimitedAvailability/i.test(avail) : null;
+    gtin = String(p.gtin13 ?? p.gtin ?? p.gtin14 ?? p.gtin12 ?? p.gtin8 ?? "").replace(/\D/g, "") || null;
+    sku = p.sku ? String(p.sku) : null; brand = typeof p.brand === "string" ? p.brand : p.brand?.name ?? brand;
+    category = p.category ? String(p.category) : null;
+    image = [p.image].flat().filter(Boolean).map((i) => (typeof i === "string" ? i : i.url))[0] ?? image;
+    if (p.description) description = decode(String(p.description)).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  }
+  if (available == null) {
+    const av = meta(html, "product:availability") ?? meta(html, "og:availability");
+    if (av) available = /in ?stock|instock|disponivel/i.test(fold(av));
+  }
+  return { url, name, price, price_from: p ? "jsonld" : metaPrice != null ? "meta" : null, available, gtin, sku, brand, category, image,
+    description: description ? description.slice(0, 600) : null };
+}
+
+/** Amostra para conferência: título, metatags de preço e nomes dos Product no JSON-LD. */
+function sample(html, url) {
+  return { url, h1: pageName(html), og_title: meta(html, "og:title"), og_type: meta(html, "og:type"),
+    metas: [...html.matchAll(/<meta[^>]+(?:property|name|itemprop)=["']([^"']*(?:price|amount|currency|availability)[^"']*)["'][^>]*content=["']([^"']*)["']/gi)].map((m) => `${m[1]}=${m[2]}`).slice(0, 10),
+    jsonld_products: [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)].map((m) => { try { const d = JSON.parse(m[1]); return [d].flat().flatMap((x) => x["@graph"] ?? [x]).map((x) => `${[x["@type"]].flat()}: ${x.name ?? ""} ${JSON.stringify(x.offers ?? "").slice(0, 120)}`); } catch { return ["(json inválido)"]; } }).flat().slice(0, 12) };
 }
 
 /** Breadcrumb (para saber a categoria) a partir do JSON-LD BreadcrumbList. */
@@ -140,15 +157,18 @@ async function run(key) {
   const robots = await get(`${base}/robots.txt`);
   const allowed = robotsRules(robots.text || "");
   if (!allowed("/")) { console.log("robots.txt não permite ler esta loja; pulando."); return { key, base, blocked: true, products: [] }; }
+  const home = await get(base + "/"); await sleep(PAUSE_MS);
   let products = [];
   const urls = (await sitemapUrls(base, robots.text || "")).filter((u) => { try { const x = new URL(u); return x.host === new URL(base).host && allowed(x.pathname + x.search); } catch { return false; } });
   console.log(`sitemap: ${urls.length} endereços`);
+  const samples = [];
   if (urls.length > 20) {
     let i = 0;
     for (const u of urls.slice(0, MAX_PAGES)) {
       i++;
       const r = await get(u); await sleep(PAUSE_MS);
       const p = r.text ? parseProduct(r.text, u) : null;
+      if (r.text && samples.length < 4 && /produto|product|\/p\b/i.test(u)) samples.push(sample(r.text, u));
       if (p?.name && p.price != null) products.push({ ...p, breadcrumb: breadcrumb(r.text) });
       if (i % 100 === 0) console.log(`  ${i}/${urls.length}, ${products.length} produtos`);
     }
@@ -156,7 +176,7 @@ async function run(key) {
   if (products.length < 20) { console.log("sitemap sem produtos suficientes; percorrendo os links"); products = await crawl(base, allowed); }
   const uniq = [...new Map(products.map((p) => [p.url.replace(/[?#].*$/, ""), p])).values()];
   console.log(`${key}: ${uniq.length} produtos`);
-  return { key, base, read_at: new Date().toISOString(), products: uniq };
+  return { key, base, read_at: new Date().toISOString(), samples, products: uniq };
 }
 
 mkdirSync("data/fornecedores", { recursive: true });
