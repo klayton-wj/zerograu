@@ -53,9 +53,13 @@ def tokens(name):
     t = re.sub(r"\b\d+\s*(unidades|unidade|unid|und|un|latas|garrafas)\b|\b(pack|caixa|fardo|sixpack)( com)? \d+\b", " ", t)  # tamanho do pack
     zero = re.search(r"\b0[.,]0|\bzero\b|sem alcool|sem acucar|sugar ?free|\bdiet\b", t)
     t = re.sub(r"\b0[.,]0\s*%?", " ", t.replace("'", ""))  # gordon's = gordons
-    words = (SINONIMO.get(w, w) for w in re.findall(r"[a-z0-9]+", t))
+    t = re.sub(r"\b(old\s*)?n[o°º]\.?\s*0?7\b", " 7 ", t)  # Jack Daniel's "Old No. 7" = "Nº07"
+    words = (SINONIMO.get(w, w.lstrip("0") if w.isdigit() and len(w) > 1 else w) for w in re.findall(r"[a-z0-9]+", t))
     out = {w for w in words if w not in STOP and (len(w) > 1 or w.isdigit())} - {"zero", "sem", "alcool", "acucar", "sugar", "free", "diet"}
     return out | ({"zz0"} if zero else set())  # marca "versão zero/sem açúcar": nunca é a mesma da normal
+
+
+RotuloStop = {"original", "milano", "london", "dry", "tennessee", "tenesse"}
 
 
 def similar(a, b, lenient=False):
@@ -64,9 +68,15 @@ def similar(a, b, lenient=False):
     na, nb = {w for w in a if w.isdigit()}, {w for w in b if w.isdigit()}
     if (na != nb and (not lenient or (na and nb))) or (("zz0" in a) != ("zz0" in b)):
         return 0.0  # 12 x 18 anos, Wild Turkey 81 x 101, Heineken x Heineken 0.0: produtos diferentes
-    if lenient and bool(na) != bool(nb):
-        a, b = a - na, b - nb  # "Black Label 1L" = "Black Label 12 anos" quando só um dos nomes traz o número
-    return len(a & b) / len(a | b)
+    if lenient:
+        # Comparação com o catálogo próprio: ignora palavras de rótulo e, se só um nome traz número
+        # ("Black Label 1L" x "Black Label 12 anos"), compara sem o número exigindo o resto igual
+        a, b = (a - RotuloStop) or a, (b - RotuloStop) or b  # "Original" sozinho é a marca da cerveja
+        if nb and not na:  # o número está só no NOSSO nome (a = sócio, b = nosso): "Black Label 1L" x "... 12 anos"
+            return 1.0 if a == b - nb else 0.0
+        if na != nb:
+            return 0.0  # "Beefeater 24" não é o "Beefeater London Dry"
+    return len(a & b) / len(a | b) if a | b else 0.0
 
 
 # Seção pela palavra-chave (ordem importa: o primeiro que bater vence)
