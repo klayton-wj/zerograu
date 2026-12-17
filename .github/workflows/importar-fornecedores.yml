@@ -13,7 +13,7 @@ jobs:
   ler:
     strategy:
       fail-fast: false
-      matrix: { loja: [zaidan] }
+      matrix: { loja: [megaadega] }
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -21,6 +21,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/importar-fornecedores.mjs ${{ matrix.loja }}
+        env: { PAUSE_MS: "350" }
       - name: Salvar no branch
         run: |
           git config user.name "zerograu-robo"; git config user.email "actions@users.noreply.github.com"
