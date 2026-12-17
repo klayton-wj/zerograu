@@ -1,0 +1,30 @@
+# Lê o catálogo público das lojas dos sócios (scripts/importar-fornecedores.mjs) e grava data/fornecedores/*.json
+# neste mesmo branch. Só roda no branch importar-fornecedores ou à mão.
+name: importar-fornecedores
+on:
+  push:
+    branches: [importar-fornecedores]
+    paths: [scripts/importar-fornecedores.mjs, .github/workflows/importar-fornecedores.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+
+jobs:
+  ler:
+    strategy:
+      fail-fast: false
+      matrix: { loja: [megaadega, zaidan] }
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/importar-fornecedores.mjs ${{ matrix.loja }}
+        env: { PAUSE_MS: "350", SAMPLES: "6" }
+      - name: Salvar no branch
+        run: |
+          git config user.name "zerograu-robo"; git config user.email "actions@users.noreply.github.com"
+          git add data/fornecedores/${{ matrix.loja }}.json
+          git commit -m "dados: catálogo ${{ matrix.loja }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q origin importar-fornecedores && git push -q origin HEAD:importar-fornecedores && exit 0; sleep 7; done; exit 1

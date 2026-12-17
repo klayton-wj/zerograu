@@ -89,7 +89,11 @@ scripts/               catalogo_marcas.py = fabricantes, marcas, seções e prod
                        importar-fornecedores.mjs = robô do GitHub Actions (branch importar-fornecedores) que lê o catálogo
                        público dos sócios Mega Adega (Tray) e Adega Zaidan (Nuvemshop), respeitando o robots.txt, e grava
                        data/fornecedores/<loja>.json; juntar-fornecedores.py cruza com o catálogo e gera catalogo_socios.py
-                       (só o que a loja não tem, sem esgotados; preço = do sócio). Seções vazias não são publicadas. O catálogo real virá
+                       (só o que a loja não tem, sem esgotados; preço = do sócio) e data/fotos.json (foto do sócio para cada
+                       produto, inclusive os próprios quando é a mesma garrafa vendida por unidade; nunca foto de pack para
+                       unidade; versão zero/sem açúcar separada; exceções em SEM_FOTO). baixar-fotos.mjs (Actions, workflow
+                       baixar-fotos no mesmo branch) grava public/produtos/<slug>.webp (600 px); montar-demo.py usa a foto
+                       quando o .webp existe e a ilustração .svg quando não. Seções vazias não são publicadas. O catálogo real virá
                        da exportação do painel da Casa da Bebida (plataforma MKX): o site deles bloqueia robôs (Cloudflare
                        + robots.txt contra IA), então NÃO raspe o site; use o arquivo exportado.
 supabase/functions/    Edge Functions (Deno, arquivo único cada): ai-assistente (Gemini), frete e etiqueta (Melhor Envio),
@@ -128,8 +132,9 @@ docs/ARQUITETURA.md    fluxos, modelo de dados e plano de sprints
   Atacado (CNPJ aprovado) em `wholesale_prices`. `hasBox` em `lib/catalog.ts`.
 - Filtros (`lib/filters.ts`, com testes): fabricante (`fab`), marca (`marca`), volume (`vol`), preço da unidade (`preco`),
   vende em caixa (`caixa`), ordem. O filtro só mostra fabricantes/marcas que existem na lista (`brandOptions`).
-- Catálogo atual é DEMONSTRAÇÃO: ilustrações (não são fotos) e preços de referência de mercado (lojas online,
-  dez/2026). Há aviso no site. Trocar pelos preços reais da Casa da Bebida antes de vender.
+- Fotos: reais, dos sites dos sócios (autorizado pelo dono, que é sócio deles); ~130 produtos sem foto do sócio ficam
+  com a ilustração. Preços: dos sócios (balcão) ou referência de mercado (dez/2026) nos 210 próprios. Há aviso de
+  demonstração no site. Trocar pelos preços reais (com margem) antes de vender.
 - Entrega em São Paulo em **1 a 3 dias úteis** (distribuidora): nunca prometa entrega no mesmo dia, "em minutos",
   "na hora" ou bebida entregue gelada. Frete combinado no WhatsApp (a função `frete`/Melhor Envio é herança e não se aplica).
   Não prometa frete grátis nem parcelamento sem o banco dizer.

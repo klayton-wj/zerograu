@@ -1,0 +1,25 @@
+# Baixa as fotos dos produtos dos sócios (scripts/baixar-fotos.mjs) e grava public/produtos/*.webp neste branch.
+name: baixar-fotos
+on:
+  push:
+    branches: [importar-fornecedores]
+    paths: [data/fotos.json, scripts/baixar-fotos.mjs, .github/workflows/baixar-fotos.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save --no-package-lock sharp@0.33.5
+      - run: node scripts/baixar-fotos.mjs
+      - name: Salvar no branch
+        run: |
+          git config user.name "zerograu-robo"; git config user.email "actions@users.noreply.github.com"
+          git add public/produtos/*.webp
+          git commit -qm "dados: fotos dos produtos dos sócios" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q origin importar-fornecedores && git push -q origin HEAD:importar-fornecedores && exit 0; sleep 7; done; exit 1

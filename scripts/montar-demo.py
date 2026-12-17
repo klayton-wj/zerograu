@@ -71,10 +71,12 @@ def main():
         slugs.add(slug)
         unit = r90(price) if price >= 20 else round(price * 100)
         box_price = r90(unit / 100 * box * 0.92) if box else 0  # caixa ~8% mais barata por unidade
-        rows.append([slug, name, vol, cat, unit, box, box_price, feat, brand])
-        open(os.path.join(pdir, f"{slug}.svg"), "w").write(svg(kind, color))
+        foto = os.path.exists(os.path.join(pdir, f"{slug}.webp"))  # foto real (baixar-fotos.mjs) ou ilustração
+        rows.append([slug, name, vol, cat, unit, box, box_price, feat, brand, "w" if foto else ""])
+        if not foto:
+            open(os.path.join(pdir, f"{slug}.svg"), "w").write(svg(kind, color))
     for slug, name, desc, price, kind, color in C:
-        rows.append([slug, name, desc, "combos", round(price * 100), 0, 0, 1, ""])
+        rows.append([slug, name, desc, "combos", round(price * 100), 0, 0, 1, "", ""])
         open(os.path.join(pdir, f"{slug}.svg"), "w").write(svg(kind, color))
     com_produto = {r[3] for r in rows}
     secoes = [(s, n) for s, n in SECOES if s in com_produto]
@@ -103,11 +105,11 @@ def write_sql(rows):
     out.append(",\n".join(f"  ({q(sl)}, {q(n)}, {q(f)}, {i})" for i, (sl, n, f) in enumerate(MARCAS)))
     out.append(") as t(slug, name, fab, ord) join public.manufacturers m on m.slug = t.fab")
     out.append("on conflict (slug) do update set name = excluded.name, manufacturer_id = excluded.manufacturer_id, sort_order = excluded.sort_order, active = true;\n")
-    out.append("drop table if exists _p;\ncreate temp table _p (slug text, name text, vol text, cat text, unit int, box int, box_price int, featured boolean, brand text);\ninsert into _p values")
-    out.append(",\n".join(f"  ({q(r[0])}, {q(r[1])}, {q(r[2])}, {q(r[3])}, {r[4]}, {r[5]}, {r[6]}, {'true' if r[7] else 'false'}, {q(r[8] or None)})" for r in rows) + ";")
+    out.append("drop table if exists _p;\ncreate temp table _p (slug text, name text, vol text, cat text, unit int, box int, box_price int, featured boolean, brand text, ext text);\ninsert into _p values")
+    out.append(",\n".join(f"  ({q(r[0])}, {q(r[1])}, {q(r[2])}, {q(r[3])}, {r[4]}, {r[5]}, {r[6]}, {'true' if r[7] else 'false'}, {q(r[8] or None)}, {q('webp' if r[9] else 'svg')})" for r in rows) + ";")
     out.append("""
 insert into public.products (category_id, name, slug, images, featured, dimensions)
-select c.id, t.name, t.slug, array['/produtos/' || t.slug || '.svg'], t.featured, t.vol
+select c.id, t.name, t.slug, array['/produtos/' || t.slug || '.' || t.ext], t.featured, t.vol
 from _p t join public.categories c on c.slug = t.cat
 on conflict (slug) do update set category_id = excluded.category_id, name = excluded.name, images = excluded.images,
   featured = excluded.featured, dimensions = excluded.dimensions, active = true;
@@ -137,9 +139,9 @@ on conflict (variant_id, min_qty) do update set unit_price_cents = excluded.unit
 
 delete from public.banners;
 insert into public.banners (title, subtitle, cta_label, cta_href, side_image_url, theme, sort_order) values
-  ('As marcas que você procura', 'Ambev, Heineken, Petrópolis, Diageo, Pernod Ricard, Bacardi, Brown-Forman, Campari e Coca-Cola. Entrega em São Paulo em 1 a 3 dias úteis.', 'Ver cardápio', '/produtos/', '/produtos/heineken-lata-350.svg', 'azul', 1),
-  ('Caixa fechada sai mais barato', 'Para festa, bar e revenda: escolha a caixa na página do produto. CNPJ tem preço de atacado.', 'Comprar no atacado', '/revenda/', '/produtos/corona-long-neck-330.svg', 'linho', 2),
-  ('Combos para o churrasco e o esquenta', 'Destilado, energético, cerveja e refrigerante no mesmo pedido, com preço fechado.', 'Ver combos', '/categoria/combos/', '/produtos/combo-churrasco.svg', 'rosa', 3);
+  ('As marcas que você procura', 'Ambev, Heineken, Petrópolis, Diageo, Pernod Ricard, Bacardi, Brown-Forman, Campari e Coca-Cola. Entrega em São Paulo em 1 a 3 dias úteis.', 'Ver cardápio', '/produtos/', '/produtos/heineken-lata-350.' || (select ext from _p where slug = 'heineken-lata-350'), 'azul', 1),
+  ('Caixa fechada sai mais barato', 'Para festa, bar e revenda: escolha a caixa na página do produto. CNPJ tem preço de atacado.', 'Comprar no atacado', '/revenda/', '/produtos/corona-long-neck-330.' || (select ext from _p where slug = 'corona-long-neck-330'), 'linho', 2),
+  ('Combos para o churrasco e o esquenta', 'Destilado, energético, cerveja e refrigerante no mesmo pedido, com preço fechado.', 'Ver combos', '/categoria/combos/', '/produtos/combo-churrasco.' || (select ext from _p where slug = 'combo-churrasco'), 'rosa', 3);
 drop table if exists _p;
 """)
     open(os.path.join(ROOT, "supabase/catalogo_zerograu.sql"), "w").write("\n".join(out))

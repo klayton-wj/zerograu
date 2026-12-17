@@ -61,16 +61,17 @@ export const CATEGORY_ALIASES: Record<string, string> = {
 };
 const v = (id: string, name: string, price: number, compare: number | null = null): Variant => ({ id, sku: id, name, attributes: {}, retail_price_cents: price, compare_at_price_cents: compare, active: true, sort_order: 0 });
 const catOf = new Map(DEMO_CATEGORIES.map((c) => [c.slug, c]));
-/** Linha compacta: [slug, nome, volume, seção, preço unidade, qtd da caixa (0 = sem caixa), preço da caixa, destaque, marca]. */
-type Row = [string, string, string, string, number, number, number, number, string];
-export const DEMO_PRODUCTS: Product[] = (CATALOGO as Row[]).map(([slug, name, vol, cat, price, boxQty, boxPrice, featured, brandSlug], i) => {
+/** Linha compacta: [slug, nome, volume, seção, preço unidade, qtd da caixa (0 = sem caixa), preço da caixa, destaque, marca,
+ *  "w" = tem foto real em /produtos/<slug>.webp (senão é a ilustração .svg)]. */
+type Row = [string, string, string, string, number, number, number, number, string, string];
+export const DEMO_PRODUCTS: Product[] = (CATALOGO as Row[]).map(([slug, name, vol, cat, price, boxQty, boxPrice, featured, brandSlug, foto], i) => {
   const sku = `ZG-${slug}`.toUpperCase();
   const c = catOf.get(cat) ?? DEMO_CATEGORIES[0];
   const b = brandBySlugOrNull(brandSlug);
   return {
     brands: b ? { slug: b.slug, name: b.name, manufacturers: { slug: b.manufacturer.slug, name: b.manufacturer.name } } : null,
     id: `p${i + 1}`, name, slug, reference: null, dimensions: vol || null,
-    description: null, images: [`/produtos/${slug}.svg`], is_customizable: false, customization_schema: [], production_days: 0,
+    description: null, images: [`/produtos/${slug}.${foto ? "webp" : "svg"}`], is_customizable: false, customization_schema: [], production_days: 0,
     sold_retail: true, featured: featured === 1, category_id: c.id, categories: { name: c.name, slug: c.slug },
     product_variants: [
       { ...v(sku, cat === "combos" ? "Combo" : "Unidade", price), attributes: { embalagem: "Unidade" } as Record<string, string> },
@@ -81,7 +82,7 @@ export const DEMO_PRODUCTS: Product[] = (CATALOGO as Row[]).map(([slug, name, vo
 /** Compara textos sem acento e sem maiúsculas (busca da loja). */
 export const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const B = (id: string, title: string, subtitle: string, cta_label: string, cta_href: string, side: string, theme: Banner["theme"]): Banner =>
-  ({ id, title, subtitle, cta_label, cta_href, image_url: null, image_mobile_url: null, text_side: "left", dark_text: true, side_image_url: `/produtos/${side}.svg`, theme });
+  ({ id, title, subtitle, cta_label, cta_href, image_url: null, image_mobile_url: null, text_side: "left", dark_text: true, side_image_url: DEMO_PRODUCTS.find((p) => p.slug === side)?.images[0] ?? `/produtos/${side}.svg`, theme });
 export const DEMO_BANNERS: Banner[] = [
   B("b1", "As marcas que você procura", "Ambev, Heineken, Petrópolis, Diageo, Pernod Ricard, Bacardi, Brown-Forman, Campari e Coca-Cola. Entrega em São Paulo em 1 a 3 dias úteis.", "Ver cardápio", "/produtos/", "heineken-lata-350", "azul"),
   B("b2", "Caixa fechada sai mais barato", "Para festa, bar e revenda: escolha a caixa na página do produto. CNPJ tem preço de atacado.", "Comprar no atacado", "/revenda/", "corona-long-neck-330", "linho"),

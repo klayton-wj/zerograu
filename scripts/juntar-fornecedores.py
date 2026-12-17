@@ -51,16 +51,21 @@ SINONIMO = {"ouro": "oro", "gordons": "gordon", "daniels": "daniel", "no7": "7",
 def tokens(name):
     t = re.sub(r"\d+(?:[.,]\d+)?\s*(ml|l|lt|lts|litros?)\b", " ", fold(name))
     t = re.sub(r"\b\d+\s*(unidades|unidade|unid|und|un|latas|garrafas)\b|\b(pack|caixa|fardo|sixpack)( com)? \d+\b", " ", t)  # tamanho do pack
-    t = re.sub(r"\b0[.,]0\s*%?", " ", t.replace("'", ""))  # gordon's = gordons; "0,0%" = sem álcool
+    zero = re.search(r"\b0[.,]0|\bzero\b|sem alcool|sem acucar|sugar ?free|\bdiet\b", t)
+    t = re.sub(r"\b0[.,]0\s*%?", " ", t.replace("'", ""))  # gordon's = gordons
     words = (SINONIMO.get(w, w) for w in re.findall(r"[a-z0-9]+", t))
-    return {w for w in words if w not in STOP and (len(w) > 1 or w.isdigit())}
+    out = {w for w in words if w not in STOP and (len(w) > 1 or w.isdigit())} - {"zero", "sem", "alcool", "acucar", "sugar", "free", "diet"}
+    return out | ({"zz0"} if zero else set())  # marca "versão zero/sem açúcar": nunca é a mesma da normal
 
 
-def similar(a, b):
+def similar(a, b, lenient=False):
     if not a or not b:
         return 0.0
-    if {w for w in a if w.isdigit()} != {w for w in b if w.isdigit()}:
-        return 0.0  # 12 anos x 18 anos, Wild Turkey 81 x 101: produtos diferentes
+    na, nb = {w for w in a if w.isdigit()}, {w for w in b if w.isdigit()}
+    if (na != nb and (not lenient or (na and nb))) or (("zz0" in a) != ("zz0" in b)):
+        return 0.0  # 12 x 18 anos, Wild Turkey 81 x 101, Heineken x Heineken 0.0: produtos diferentes
+    if lenient and bool(na) != bool(nb):
+        a, b = a - na, b - nb  # "Black Label 1L" = "Black Label 12 anos" quando só um dos nomes traz o número
     return len(a & b) / len(a | b)
 
 
@@ -169,7 +174,8 @@ def main():
     have = {}
     for slug, name, vol, _s, _p, _b, _f, _k, _c, brand in P:
         _, ml = volume(vol)
-        have.setdefault(ml, []).append((tokens(name), brand))
+        have.setdefault(ml, []).append((tokens(name), slug))
+    fotos = {}  # slug -> foto do sócio (produtos que a loja já tinha e os novos)
 
     novos, dup_loja, sem_preco, sem_secao, esgotado, ja_tem = {}, 0, 0, [], 0, []
     for p in feeds:
@@ -178,16 +184,23 @@ def main():
         if not name or not price or price <= 0:
             sem_preco += 1
             continue
-        if p.get("available") is False:  # esgotado no sócio: a Zero Grau também não tem como entregar
-            esgotado += 1
-            continue
         vol, ml = volume(name)
         tk = tokens(name)
         # mesmo volume e nome quase igual, ou o nome do sócio é uma versão mais curta do nosso ("Pack Skol Lata 350" x
         # "Cerveja Skol Pilsen Lata"; o pack de 12 já é a nossa caixa)
-        if ml and any(similar(tk, t) >= 0.6 or (tk and tk <= t and similar(tk, t) > 0) for t, b in have.get(ml, [])):
+        cands = [(similar(tk, t, lenient=True), sl) for t, sl in have.get(ml, [])] if ml else []
+        ok = [(sc, sl) for sc, sl in cands if sc >= 0.6 or (sc > 0 and tk <= next(t for t, x in have[ml] if x == sl))]
+        if ok:
+            score, match = max(ok)  # o mais parecido, não o primeiro que serve (Red Label x Blue Label)
             ja_tem.append(name)
+            # Foto do sócio só se for a mesma garrafa, vendida por unidade (foto de pack/kit não serve)
+            pack = re.search(r"\bpack\b|sixpack|\d+\s*unidades|\bkit\b|fardo|\bcaixa\b|\bc/\s*\d+", fold(name))
+            if p.get("image") and not pack and score >= 0.6 and score > fotos.get(match, ("", 0))[1]:
+                fotos[match] = (p["image"], score)
             continue  # a loja já tem
+        if p.get("available") is False:  # esgotado no sócio: a Zero Grau também não tem como entregar
+            esgotado += 1
+            continue
         sec = secao(name, p.get("breadcrumb"))
         if not sec:
             sem_secao.append(name)
@@ -205,6 +218,8 @@ def main():
             old["lojas"].add(p["_loja"])
             if price < old["price"]:
                 old.update(price=price, url=p["url"])
+            if not old.get("image") and p.get("image"):
+                old["image"] = p["image"]
             continue
         novos[key] = {"name": name, "vol": vol or "", "ml": ml, "tk": tk, "sec": sec, "price": price, "brand": marca_na_secao(name, sec),
                       "gtin": p.get("gtin"), "url": p["url"], "image": p.get("image"), "lojas": {p["_loja"]}}
@@ -219,6 +234,16 @@ def main():
         used.add(slug)
         out.append((slug, n["name"], n["vol"], n["sec"], round(n["price"], 2), 0, 0, FORMA[n["sec"]], COR[n["sec"]], n["brand"],
                     sorted(LOJA.get(l, l) for l in n["lojas"]), n["gtin"], n["url"], n["image"]))
+
+    # Fotos conferidas à mão que não são do produto (o anúncio do sócio usa a foto de outra versão)
+    SEM_FOTO = {"red-bull-sugarfree-250"}
+    fotos = {k: v[0] for k, v in fotos.items() if k not in SEM_FOTO}
+    for r_ in out:
+        if r_[13]:
+            fotos[r_[0]] = r_[13]
+    os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+    json.dump(dict(sorted(fotos.items())), open(os.path.join(ROOT, "data/fotos.json"), "w"), ensure_ascii=False, indent=0)
+    print(len(fotos), "fotos para baixar (data/fotos.json)")
 
     with open(os.path.join(HERE, "catalogo_socios.py"), "w") as f:
         f.write('"""GERADO por scripts/juntar-fornecedores.py: produtos dos sócios (Mega Adega, Adega Zaidan) que o catálogo\n'
