@@ -55,7 +55,16 @@ function parseProduct(html, url) {
   for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     let data; try { data = JSON.parse(m[1].trim()); } catch { continue; }
     const list = [data].flat().flatMap((d) => (d && d["@graph"] ? d["@graph"] : [d]));
-    const p = list.find((d) => d && [d["@type"]].flat().includes("Product"));
+    const all = list.filter((d) => d && [d["@type"]].flat().includes("Product"));
+    if (!all.length) continue;
+    // A página pode trazer vários Product (relacionados, "compre junto"): fica o desta página
+    const path = (u) => { try { return new URL(u, url).pathname.replace(/\/+$/, ""); } catch { return ""; } };
+    const here = path(url);
+    const og = (meta(html, "og:title") ?? "").toLowerCase();
+    const urlsOf = (d) => [d.url, d["@id"], ...[d.offers].flat().filter(Boolean).map((o) => o.url)].filter(Boolean).map(path);
+    const p = all.find((d) => urlsOf(d).includes(here))
+      ?? all.find((d) => og && og.includes(String(d.name ?? "").toLowerCase().slice(0, 25)))
+      ?? (all.length === 1 ? all[0] : null);
     if (!p) continue;
     const offers = [p.offers].flat().filter(Boolean).flatMap((o) => (o.offers ? [o.offers].flat() : [o]));
     const prices = offers.map((o) => Number(o.price ?? o.lowPrice)).filter((n) => n > 0);

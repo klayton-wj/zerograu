@@ -13,7 +13,7 @@ jobs:
   ler:
     strategy:
       fail-fast: false
-      matrix: { loja: [megaadega, zaidan] }
+      matrix: { loja: [zaidan] }
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
