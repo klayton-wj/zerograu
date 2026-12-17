@@ -1,1069 +1,2336 @@
 {
  "skol-lata-269": {
-  "query": "Skol Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Skol Pilsen Lata 269 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "8410793213112",
+    "name": "Skol Cerveza",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/841/079/321/3112/front_fr.16.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8410793213112"
+   },
+   {
+    "score": 0.25,
+    "code": "7891149105564",
+    "name": "Beats Senses",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/5564/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149105564"
+   },
+   {
+    "score": 0.25,
+    "code": "7891149840878",
+    "name": "BEB.MISTA BEATS GT LT 269ML",
+    "brands": "Skol",
+    "quantity": "12",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/984/0878/front_pt.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149840878"
+   }
+  ]
  },
  "skol-lata-350": {
-  "query": "Skol Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Skol Pilsen Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "8410793213112",
+    "name": "Skol Cerveza",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/841/079/321/3112/front_fr.16.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8410793213112"
+   },
+   {
+    "score": 0.25,
+    "code": "7891149105564",
+    "name": "Beats Senses",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/5564/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149105564"
+   },
+   {
+    "score": 0.2,
+    "code": "7891991307185",
+    "name": "Beats Frutas vermelhas",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/130/7185/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991307185"
+   }
+  ]
  },
  "skol-lata-473": {
-  "query": "Skol Pilsen Latão",
+  "v": 2,
   "product": "Cerveja Skol Pilsen Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "8410793213112",
+    "name": "Skol Cerveza",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/841/079/321/3112/front_fr.16.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8410793213112"
+   },
+   {
+    "score": 0.25,
+    "code": "7891149105564",
+    "name": "Beats Senses",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/5564/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149105564"
+   },
+   {
+    "score": 0.2,
+    "code": "7891991307185",
+    "name": "Beats Frutas vermelhas",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/130/7185/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991307185"
+   }
+  ]
  },
  "skol-garrafa-600": {
-  "query": "Skol Pilsen Garrafa",
+  "v": 2,
   "product": "Cerveja Skol Pilsen Garrafa 600 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "8410793213112",
+    "name": "Skol Cerveza",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/841/079/321/3112/front_fr.16.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8410793213112"
+   },
+   {
+    "score": 0.25,
+    "code": "7891149105564",
+    "name": "Beats Senses",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/5564/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149105564"
+   },
+   {
+    "score": 0.2,
+    "code": "7891991307185",
+    "name": "Beats Frutas vermelhas",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/130/7185/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991307185"
+   }
+  ]
  },
  "skol-litrao-1l": {
-  "query": "Skol Pilsen Litrão",
+  "v": 2,
   "product": "Cerveja Skol Pilsen Litrão 1 L",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "8410793213112",
+    "name": "Skol Cerveza",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/841/079/321/3112/front_fr.16.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8410793213112"
+   },
+   {
+    "score": 0.25,
+    "code": "7891149105564",
+    "name": "Beats Senses",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/5564/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149105564"
+   },
+   {
+    "score": 0.2,
+    "code": "7891991307185",
+    "name": "Beats Frutas vermelhas",
+    "brands": "Skol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/130/7185/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991307185"
+   }
+  ]
  },
  "brahma-chopp-lata-269": {
-  "query": "Brahma Chopp Lata",
+  "v": 2,
   "product": "Cerveja Brahma Chopp Lata 269 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.25,
+    "code": "7891149010509",
+    "name": "Brahma Chopp",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149010509"
+   },
+   {
+    "score": 0.117,
+    "code": "7891149101528",
+    "name": "Malzbier",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/1528/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149101528"
+   },
+   {
+    "score": 0.1,
+    "code": "7891991298827",
+    "name": "Cerveja Duplo Malte",
+    "brands": "Brahma",
+    "quantity": "473ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8827/front_pt.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991298827"
+   }
+  ]
  },
  "brahma-chopp-lata-350": {
-  "query": "Brahma Chopp Lata",
+  "v": 2,
   "product": "Cerveja Brahma Chopp Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 1.05,
+    "code": "7891149010509",
+    "name": "Brahma Chopp",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149010509"
+   },
+   {
+    "score": 0.383,
+    "code": "7891149101528",
+    "name": "Malzbier",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/1528/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149101528"
+   },
+   {
+    "score": 0.1,
+    "code": "7891149104932",
+    "name": "Cerveja Zero Álcool 350ML",
+    "brands": "Brahma",
+    "quantity": "350 ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/4932/front_pt.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149104932"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg"
  },
  "brahma-chopp-lata-473": {
-  "query": "Brahma Chopp Latão",
+  "v": 2,
   "product": "Cerveja Brahma Chopp Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "7891991298827",
+    "name": "Cerveja Duplo Malte",
+    "brands": "Brahma",
+    "quantity": "473ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8827/front_pt.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991298827"
+   },
+   {
+    "score": 0.25,
+    "code": "7891149010509",
+    "name": "Brahma Chopp",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149010509"
+   },
+   {
+    "score": 0.117,
+    "code": "7891149101528",
+    "name": "Malzbier",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/1528/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149101528"
+   }
+  ]
  },
  "brahma-chopp-garrafa-600": {
-  "query": "Brahma Chopp Garrafa",
+  "v": 2,
   "product": "Cerveja Brahma Chopp Garrafa 600 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.25,
+    "code": "7891149010509",
+    "name": "Brahma Chopp",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149010509"
+   },
+   {
+    "score": 0.117,
+    "code": "7891149101528",
+    "name": "Malzbier",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/1528/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149101528"
+   },
+   {
+    "score": 0.1,
+    "code": "7891991298827",
+    "name": "Cerveja Duplo Malte",
+    "brands": "Brahma",
+    "quantity": "473ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8827/front_pt.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991298827"
+   }
+  ]
  },
  "brahma-chopp-litrao-1l": {
-  "query": "Brahma Chopp Litrão",
+  "v": 2,
   "product": "Cerveja Brahma Chopp Litrão 1 L",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.25,
+    "code": "7891149010509",
+    "name": "Brahma Chopp",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149010509"
+   },
+   {
+    "score": 0.117,
+    "code": "7891149101528",
+    "name": "Malzbier",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/1528/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149101528"
+   },
+   {
+    "score": 0.1,
+    "code": "7891991298827",
+    "name": "Cerveja Duplo Malte",
+    "brands": "Brahma",
+    "quantity": "473ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8827/front_pt.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991298827"
+   }
+  ]
  },
  "brahma-duplo-malte-lata-350": {
-  "query": "Brahma Duplo Malte Lata",
+  "v": 2,
   "product": "Cerveja Brahma Duplo Malte Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "7891149010509",
+    "name": "Brahma Chopp",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149010509"
+   },
+   {
+    "score": 0.3,
+    "code": "7891149101528",
+    "name": "Malzbier",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/1528/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149101528"
+   },
+   {
+    "score": 0.25,
+    "code": "7891991298827",
+    "name": "Cerveja Duplo Malte",
+    "brands": "Brahma",
+    "quantity": "473ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8827/front_pt.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991298827"
+   }
+  ]
  },
  "brahma-duplo-malte-lata-473": {
-  "query": "Brahma Duplo Malte Latão",
+  "v": 2,
   "product": "Cerveja Brahma Duplo Malte Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 1.05,
+    "code": "7891991298827",
+    "name": "Cerveja Duplo Malte",
+    "brands": "Brahma",
+    "quantity": "473ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8827/front_pt.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991298827"
+   },
+   {
+    "score": 0.1,
+    "code": "7891149010509",
+    "name": "Brahma Chopp",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149010509"
+   },
+   {
+    "score": 0.1,
+    "code": "7891149101528",
+    "name": "Malzbier",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/1528/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149101528"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/789/199/129/8827/front_pt.5.400.jpg"
  },
  "brahma-zero-lata-350": {
-  "query": "Brahma Zero Álcool Lata",
+  "v": 2,
   "product": "Cerveja Brahma Zero Álcool Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 1.05,
+    "code": "7891149104932",
+    "name": "Cerveja Zero Álcool 350ML",
+    "brands": "Brahma",
+    "quantity": "350 ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/4932/front_pt.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149104932"
+   },
+   {
+    "score": 0.1,
+    "code": "7891149010509",
+    "name": "Brahma Chopp",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/901/0509/front_pt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149010509"
+   },
+   {
+    "score": 0.1,
+    "code": "7891149101528",
+    "name": "Malzbier",
+    "brands": "Brahma",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/114/910/1528/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891149101528"
+   }
+  ],
+  "error": "ECONNRESET https://world.openfoodfacts.org/images/products/789/114/910/4932/front_pt.3.400.jpg"
  },
  "antarctica-pilsen-lata-269": {
-  "query": "Antarctica Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Antarctica Pilsen Lata 269 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "0678963100206",
+    "name": "Guarana antarctica",
+    "brands": "Antarctica",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/067/896/310/0206/front_en.19.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0678963100206"
+   },
+   {
+    "score": 0.25,
+    "code": "7891991015493",
+    "name": "",
+    "brands": "Antarctica",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/101/5493/front_pt.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991015493"
+   },
+   {
+    "score": 0.15,
+    "code": "7891991001342",
+    "name": "Guarana 2L",
+    "brands": "Antarctica",
+    "quantity": "2 l",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/100/1342/front_pt.11.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991001342"
+   }
+  ]
  },
  "antarctica-pilsen-lata-350": {
-  "query": "Antarctica Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Antarctica Pilsen Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 1.05,
+    "code": "7891991015493",
+    "name": "",
+    "brands": "Antarctica",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/101/5493/front_pt.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991015493"
+   },
+   {
+    "score": 0.383,
+    "code": "7891991000826",
+    "name": "Guaraná Antartica lata",
+    "brands": "Antarctica",
+    "quantity": "350 ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/100/0826/front_es.50.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991000826"
+   },
+   {
+    "score": 0.383,
+    "code": "7891991000888",
+    "name": "Água Tônica de Quinino",
+    "brands": "Antarctica",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/100/0888/front_fr.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991000888"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/789/199/101/5493/front_pt.3.400.jpg"
  },
  "antarctica-pilsen-lata-473": {
-  "query": "Antarctica Pilsen Latão",
+  "v": 2,
   "product": "Cerveja Antarctica Pilsen Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "0678963100206",
+    "name": "Guarana antarctica",
+    "brands": "Antarctica",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/067/896/310/0206/front_en.19.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0678963100206"
+   },
+   {
+    "score": 0.25,
+    "code": "7891991015493",
+    "name": "",
+    "brands": "Antarctica",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/101/5493/front_pt.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991015493"
+   },
+   {
+    "score": 0.15,
+    "code": "7891991001342",
+    "name": "Guarana 2L",
+    "brands": "Antarctica",
+    "quantity": "2 l",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/100/1342/front_pt.11.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991001342"
+   }
+  ]
  },
  "antarctica-pilsen-garrafa-600": {
-  "query": "Antarctica Pilsen Garrafa",
+  "v": 2,
   "product": "Cerveja Antarctica Pilsen Garrafa 600 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.55,
+    "code": "7891991002646",
+    "name": "Guaraná Antarctica 600ml",
+    "brands": "Antarctica",
+    "quantity": "1",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/100/2646/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991002646"
+   },
+   {
+    "score": 0.3,
+    "code": "0678963100206",
+    "name": "Guarana antarctica",
+    "brands": "Antarctica",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/067/896/310/0206/front_en.19.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0678963100206"
+   },
+   {
+    "score": 0.25,
+    "code": "7891991015493",
+    "name": "",
+    "brands": "Antarctica",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/101/5493/front_pt.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991015493"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/789/199/100/2646/front_fr.3.400.jpg"
  },
  "antarctica-pilsen-litrao-1l": {
-  "query": "Antarctica Pilsen Litrão",
+  "v": 2,
   "product": "Cerveja Antarctica Pilsen Litrão 1 L",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.3,
+    "code": "0678963100206",
+    "name": "Guarana antarctica",
+    "brands": "Antarctica",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/067/896/310/0206/front_en.19.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0678963100206"
+   },
+   {
+    "score": 0.25,
+    "code": "7891991015493",
+    "name": "",
+    "brands": "Antarctica",
+    "quantity": "350ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/101/5493/front_pt.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991015493"
+   },
+   {
+    "score": 0.15,
+    "code": "7891991001342",
+    "name": "Guarana 2L",
+    "brands": "Antarctica",
+    "quantity": "2 l",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/100/1342/front_pt.11.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991001342"
+   }
+  ]
  },
  "original-lata-269": {
-  "query": "Original Lata",
+  "v": 2,
   "product": "Cerveja Original Lata 269 ml",
   "candidates": [
    {
-    "score": 0.333,
-    "code": "7591127104403",
-    "name": "Coca cola lata original",
-    "brands": "Coca-Cola",
-    "image": "https://images.openfoodfacts.org/images/products/759/112/710/4403/front_en.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7591127104403"
+    "score": 0.6,
+    "code": "6111246721278",
+    "name": "",
+    "brands": "Original",
+    "quantity": "1 kg",
+    "image": "https://images.openfoodfacts.org/images/products/611/124/672/1278/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6111246721278"
    },
    {
-    "score": 0.25,
-    "code": "7896004006505",
-    "name": "Salgadinho De Batata Original Pringles Lata 41g",
-    "brands": "Pringles",
-    "quantity": "41g",
-    "image": "https://images.openfoodfacts.org/images/products/789/600/400/6505/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7896004006505"
+    "score": 0.6,
+    "code": "8853002305640",
+    "name": "",
+    "brands": "Original",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/885/300/230/5640/front_th.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8853002305640"
    },
    {
-    "score": 0.2,
-    "code": "7802800535569",
-    "name": "Papas Fritas Sabor Original Lata",
-    "brands": "Kryzpo",
-    "quantity": "37 g",
-    "image": "https://images.openfoodfacts.org/images/products/780/280/053/5569/front_es.23.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7802800535569"
+    "score": 0.3,
+    "code": "7622210642301",
+    "name": "Oreo original",
+    "brands": "Original",
+    "quantity": "4",
+    "image": "https://images.openfoodfacts.org/images/products/762/221/064/2301/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7622210642301"
    }
-  ]
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/611/124/672/1278/front_en.4.400.jpg"
  },
  "original-lata-350": {
-  "query": "Original Lata",
+  "v": 2,
   "product": "Cerveja Original Lata 350 ml",
   "candidates": [
    {
-    "score": 0.333,
-    "code": "7591127104403",
-    "name": "Coca cola lata original",
-    "brands": "Coca-Cola",
-    "image": "https://images.openfoodfacts.org/images/products/759/112/710/4403/front_en.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7591127104403"
+    "score": 0.6,
+    "code": "6111246721278",
+    "name": "",
+    "brands": "Original",
+    "quantity": "1 kg",
+    "image": "https://images.openfoodfacts.org/images/products/611/124/672/1278/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6111246721278"
    },
    {
-    "score": 0.25,
-    "code": "7896004006505",
-    "name": "Salgadinho De Batata Original Pringles Lata 41g",
-    "brands": "Pringles",
-    "quantity": "41g",
-    "image": "https://images.openfoodfacts.org/images/products/789/600/400/6505/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7896004006505"
+    "score": 0.6,
+    "code": "8853002305640",
+    "name": "",
+    "brands": "Original",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/885/300/230/5640/front_th.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8853002305640"
    },
    {
-    "score": 0.2,
-    "code": "7802800535569",
-    "name": "Papas Fritas Sabor Original Lata",
-    "brands": "Kryzpo",
-    "quantity": "37 g",
-    "image": "https://images.openfoodfacts.org/images/products/780/280/053/5569/front_es.23.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7802800535569"
+    "score": 0.3,
+    "code": "7622210642301",
+    "name": "Oreo original",
+    "brands": "Original",
+    "quantity": "4",
+    "image": "https://images.openfoodfacts.org/images/products/762/221/064/2301/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7622210642301"
    }
-  ]
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/611/124/672/1278/front_en.4.400.jpg"
  },
  "original-lata-473": {
-  "query": "Original Latão",
+  "v": 2,
   "product": "Cerveja Original Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "6111246721278",
+    "name": "",
+    "brands": "Original",
+    "quantity": "1 kg",
+    "image": "https://images.openfoodfacts.org/images/products/611/124/672/1278/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6111246721278"
+   },
+   {
+    "score": 0.6,
+    "code": "8853002305640",
+    "name": "",
+    "brands": "Original",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/885/300/230/5640/front_th.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8853002305640"
+   },
+   {
+    "score": 0.3,
+    "code": "7622210642301",
+    "name": "Oreo original",
+    "brands": "Original",
+    "quantity": "4",
+    "image": "https://images.openfoodfacts.org/images/products/762/221/064/2301/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7622210642301"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/611/124/672/1278/front_en.4.400.jpg"
  },
  "original-garrafa-600": {
-  "query": "Original Garrafa",
+  "v": 2,
   "product": "Cerveja Original Garrafa 600 ml",
   "candidates": [
    {
-    "score": 0.15,
-    "code": "7894900027013",
-    "name": "Refrigerante Coca Cola Original Garrafa 2l",
-    "brands": "Coca-Cola",
-    "quantity": "2l",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/002/7013/front_pt.60.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900027013"
+    "score": 0.6,
+    "code": "6111246721278",
+    "name": "",
+    "brands": "Original",
+    "quantity": "1 kg",
+    "image": "https://images.openfoodfacts.org/images/products/611/124/672/1278/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6111246721278"
    },
    {
-    "score": 0.15,
-    "code": "7894900011753",
-    "name": "Refrigerante Coca Cola Original Garrafa 1,5l",
-    "brands": "Coca-Cola",
-    "quantity": "1.5l",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/001/1753/front_en.15.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900011753"
+    "score": 0.6,
+    "code": "8853002305640",
+    "name": "",
+    "brands": "Original",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/885/300/230/5640/front_th.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8853002305640"
    },
    {
-    "score": 0.15,
-    "code": "7894900027006",
-    "name": "Refrigerante Coca Cola Original Garrafa 1,5l",
-    "brands": "Coca-Cola",
-    "quantity": "1.5l",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/002/7006/front_pt.6.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900027006"
+    "score": 0.3,
+    "code": "7622210642301",
+    "name": "Oreo original",
+    "brands": "Original",
+    "quantity": "4",
+    "image": "https://images.openfoodfacts.org/images/products/762/221/064/2301/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7622210642301"
    }
-  ]
+  ],
+  "error": "ECONNRESET https://world.openfoodfacts.org/images/products/611/124/672/1278/front_en.4.400.jpg"
  },
  "corona-lata-350": {
-  "query": "Corona Extra Lata",
+  "v": 2,
   "product": "Cerveja Corona Extra Lata 350 ml",
   "candidates": []
  },
  "corona-cero-long-neck-330": {
-  "query": "Corona Cero Sem Álcool Long Neck",
+  "v": 2,
   "product": "Cerveja Corona Cero Sem Álcool Long Neck 330 ml",
   "candidates": []
  },
  "stella-artois-lata-350": {
-  "query": "Stella Artois Lata",
+  "v": 2,
   "product": "Cerveja Stella Artois Lata 350 ml",
   "candidates": [
    {
-    "score": 0.5,
-    "code": "7891991306485",
-    "name": "CERVEJA STELLA ARTOIS PURE GOLD LATA 350ML",
-    "image": "https://images.openfoodfacts.org/images/products/789/199/130/6485/front_pt.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7891991306485"
+    "score": 0.65,
+    "code": "7802130000775",
+    "name": "Stella Artois",
+    "brands": "Stella Artois",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/780/213/000/0775/front_es.8.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7802130000775"
    },
    {
-    "score": 0.4,
-    "code": "7802130000607",
-    "name": "Stella artois lata x 12 x 354 cc",
-    "image": "https://images.openfoodfacts.org/images/products/780/213/000/0607/front_en.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7802130000607"
+    "score": 0.6,
+    "code": "5010017109776",
+    "name": "Stella Artois",
+    "brands": "Stella Artois",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/501/001/710/9776/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5010017109776"
    },
    {
-    "score": 0.15,
-    "code": "7891991306461",
-    "name": "CERVEJA STELLA ARTOIS PURE GOLD LATA 269 ML",
-    "image": "https://images.openfoodfacts.org/images/products/789/199/130/6461/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7891991306461"
+    "score": 0.6,
+    "code": "5410228147916",
+    "name": "Stella artois",
+    "brands": "Stella Artois",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/541/022/814/7916/front_fr.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5410228147916"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/780/213/000/0775/front_es.8.400.jpg"
  },
  "stella-artois-pure-gold-long-neck-330": {
-  "query": "Stella Artois Pure Gold Sem Glúten Long Neck",
+  "v": 2,
   "product": "Cerveja Stella Artois Pure Gold Sem Glúten Long Neck 330 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.429,
+    "code": "5014379012934",
+    "name": "Stella Artois Gluten free",
+    "brands": "Stella Artois",
+    "quantity": "330ml",
+    "image": "https://images.openfoodfacts.org/images/products/501/437/901/2934/front_en.8.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5014379012934"
+   },
+   {
+    "score": 0.425,
+    "code": "7802130003899",
+    "name": "Pure Gold Cerveza Sin Gluten",
+    "brands": "Stella Artois",
+    "quantity": "710 cc",
+    "image": "https://images.openfoodfacts.org/images/products/780/213/000/3899/front_es.13.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7802130003899"
+   },
+   {
+    "score": 0.286,
+    "code": "5410228294382",
+    "name": "Stella Artois Lager",
+    "brands": "Stella Artois",
+    "quantity": "0.33l",
+    "image": "https://images.openfoodfacts.org/images/products/541/022/829/4382/front_de.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5410228294382"
+   }
+  ]
  },
  "budweiser-lata-350": {
-  "query": "Budweiser Lata",
+  "v": 2,
   "product": "Cerveja Budweiser Lata 350 ml",
   "candidates": [
    {
-    "score": 1,
-    "code": "7753749008396",
-    "name": "Budweiser lata",
-    "image": "https://images.openfoodfacts.org/images/products/775/374/900/8396/front_es.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7753749008396"
+    "score": 0.6,
+    "code": "8594403705645",
+    "name": "Budweiser",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/859/440/370/5645/front_pl.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8594403705645"
    },
    {
-    "score": 0.5,
-    "code": "7441005639964",
-    "name": "Budweiser Lata Six",
-    "image": "https://images.openfoodfacts.org/images/products/744/100/563/9964/front_es.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7441005639964"
+    "score": 0.6,
+    "code": "8902246004984",
+    "name": "P",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/890/224/600/4984/front_en.9.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8902246004984"
    },
    {
-    "score": 0.383,
-    "code": "7891991298407",
-    "name": "Cerveja Zero álcool Budweiser Lata 350ml",
-    "brands": "BUDWEISER",
-    "quantity": "350ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8407/front_pt.10.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7891991298407"
+    "score": 0.6,
+    "code": "01816820",
+    "name": "budweiser",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/000/181/6820/front_en.8.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/01816820"
    }
   ],
-  "error": "fetch failed"
+  "error": "ECONNRESET https://world.openfoodfacts.org/images/products/859/440/370/5645/front_pl.3.400.jpg"
  },
  "budweiser-lata-473": {
-  "query": "Budweiser Latão",
+  "v": 2,
   "product": "Cerveja Budweiser Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "8594403705645",
+    "name": "Budweiser",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/859/440/370/5645/front_pl.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8594403705645"
+   },
+   {
+    "score": 0.6,
+    "code": "8902246004984",
+    "name": "P",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/890/224/600/4984/front_en.9.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8902246004984"
+   },
+   {
+    "score": 0.6,
+    "code": "01816820",
+    "name": "budweiser",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/000/181/6820/front_en.8.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/01816820"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/859/440/370/5645/front_pl.3.400.jpg"
  },
  "budweiser-garrafa-600": {
-  "query": "Budweiser Garrafa",
+  "v": 2,
   "product": "Cerveja Budweiser Garrafa 600 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "8594403705645",
+    "name": "Budweiser",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/859/440/370/5645/front_pl.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8594403705645"
+   },
+   {
+    "score": 0.6,
+    "code": "8902246004984",
+    "name": "P",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/890/224/600/4984/front_en.9.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8902246004984"
+   },
+   {
+    "score": 0.6,
+    "code": "01816820",
+    "name": "budweiser",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/000/181/6820/front_en.8.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/01816820"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/859/440/370/5645/front_pl.3.400.jpg"
  },
  "budweiser-zero-lata-350": {
-  "query": "Budweiser Zero Álcool Lata",
+  "v": 2,
   "product": "Cerveja Budweiser Zero Álcool Lata 350 ml",
   "candidates": [
    {
-    "score": 1.05,
-    "code": "7891991298407",
-    "name": "Cerveja Zero álcool Budweiser Lata 350ml",
-    "brands": "BUDWEISER",
-    "quantity": "350ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8407/front_pt.10.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7891991298407"
+    "score": 0.4,
+    "code": "0018200258619",
+    "name": "Budweiser Zero",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/001/820/025/8619/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0018200258619"
+   },
+   {
+    "score": 0.4,
+    "code": "27270660",
+    "name": "Budweiser Zero",
+    "brands": "Budweiser",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/002/727/0660/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/27270660"
+   },
+   {
+    "score": 0.183,
+    "code": "7891991298421",
+    "name": "Budweiser Zero",
+    "brands": "Budweiser",
+    "quantity": "330 ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/199/129/8421/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7891991298421"
    }
-  ],
-  "error": "fetch failed"
+  ]
  },
  "beats-senses-lata-269": {
-  "query": "Beats Senses Lata",
+  "v": 2,
   "product": "Beats Senses Lata 269 ml",
   "candidates": []
  },
  "beats-gt-lata-269": {
-  "query": "Beats GT  e Tônica Lata",
+  "v": 2,
   "product": "Beats GT Gin e Tônica Lata 269 ml",
   "candidates": []
  },
  "beats-red-mix-lata-269": {
-  "query": "Beats Red Mix Lata",
+  "v": 2,
   "product": "Beats Red Mix Lata 269 ml",
   "candidates": []
  },
  "beats-tropical-lata-269": {
-  "query": "Beats Tropical Lata",
+  "v": 2,
   "product": "Beats Tropical Lata 269 ml",
   "candidates": []
  },
  "guarana-antarctica-1l": {
-  "query": "Guaraná Antarctica",
+  "v": 2,
   "product": "Refrigerante Guaraná Antarctica 1 L",
   "candidates": []
  },
  "guarana-antarctica-zero-lata-350": {
-  "query": "Guaraná Antarctica Zero Lata",
+  "v": 2,
   "product": "Refrigerante Guaraná Antarctica Zero Lata 350 ml",
   "candidates": []
  },
  "red-bull-250": {
-  "query": "Red Bull Energy Drink",
+  "v": 2,
   "product": "Energético Red Bull Energy Drink 250 ml",
   "candidates": [
    {
-    "score": 1.05,
-    "code": "0611269991000",
-    "name": "Energy Drink",
+    "score": 1,
+    "code": "9002490100070",
+    "name": "Red Bull",
     "brands": "Red Bull",
     "quantity": "250 ml",
-    "image": "https://images.openfoodfacts.org/images/products/061/126/999/1000/front_en.108.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0611269991000"
+    "image": "https://images.openfoodfacts.org/images/products/900/249/010/0070/front_en.245.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9002490100070"
    },
    {
     "score": 1,
-    "code": "90162602",
-    "name": "Red Bull Energy Drink",
+    "code": "90457494",
+    "name": "Red Bull",
     "brands": "Red Bull",
     "quantity": "250 ml",
-    "image": "https://images.openfoodfacts.org/images/products/000/009/016/2602/front_en.151.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/90162602"
+    "image": "https://images.openfoodfacts.org/images/products/000/009/045/7494/front_en.57.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/90457494"
    },
    {
     "score": 1,
-    "code": "90162909",
-    "name": "Energy Drink",
+    "code": "9002490255626",
+    "name": "Red Bull energy drink",
     "brands": "Red Bull",
     "quantity": "250 ml",
-    "image": "https://images.openfoodfacts.org/images/products/000/009/016/2909/front_en.122.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/90162909"
+    "image": "https://images.openfoodfacts.org/images/products/900/249/025/5626/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9002490255626"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/900/249/010/0070/front_en.245.400.jpg"
  },
  "red-bull-355": {
-  "query": "Red Bull Energy Drink",
+  "v": 2,
   "product": "Energético Red Bull Energy Drink 355 ml",
   "candidates": [
    {
     "score": 1,
-    "code": "0611269818994",
-    "name": "Energy Drink",
+    "code": "0611269002065",
+    "name": "ENERGY DRINK",
     "brands": "Red Bull",
-    "quantity": "12 fl oz",
-    "image": "https://images.openfoodfacts.org/images/products/061/126/981/8994/front_en.93.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0611269818994"
+    "quantity": "355ml",
+    "image": "https://images.openfoodfacts.org/images/products/061/126/900/2065/front_en.38.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0611269002065"
    },
    {
     "score": 1,
-    "code": "9002490206000",
-    "name": "Energy Drink",
+    "code": "0611269182460",
+    "name": "ENERGY DRINK",
     "brands": "Red Bull",
-    "image": "https://images.openfoodfacts.org/images/products/900/249/020/6000/front_en.18.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/9002490206000"
+    "quantity": "355 ml",
+    "image": "https://images.openfoodfacts.org/images/products/061/126/918/2460/front_en.54.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0611269182460"
    },
    {
-    "score": 0.667,
-    "code": "9002490278250",
-    "name": "Pink Grapefruit Energy Drink",
+    "score": 1,
+    "code": "9002490241247",
+    "name": "Red Bull",
     "brands": "Red Bull",
-    "image": "https://images.openfoodfacts.org/images/products/900/249/027/8250/front_en.12.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/9002490278250"
+    "quantity": "355ml",
+    "image": "https://images.openfoodfacts.org/images/products/900/249/024/1247/front_nb.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9002490241247"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/061/126/900/2065/front_en.38.400.jpg"
  },
  "red-bull-473": {
-  "query": "Red Bull Energy Drink",
+  "v": 2,
   "product": "Energético Red Bull Energy Drink 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.667,
+    "code": "9002490268329",
+    "name": "Redbull 473ml",
+    "brands": "Red Bull",
+    "quantity": "473 ml",
+    "image": "https://images.openfoodfacts.org/images/products/900/249/026/8329/front_tr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9002490268329"
+   },
+   {
+    "score": 0.6,
+    "code": "0611269002034",
+    "name": "Energy Drink",
+    "brands": "Red Bull",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/061/126/900/2034/front_en.23.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0611269002034"
+   },
+   {
+    "score": 0.6,
+    "code": "0611269001945",
+    "name": "ENERGY DRINK",
+    "brands": "Red Bull",
+    "quantity": "8.4oz",
+    "image": "https://images.openfoodfacts.org/images/products/061/126/900/1945/front_en.32.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0611269001945"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/900/249/026/8329/front_tr.3.400.jpg"
  },
  "red-bull-sugarfree-250": {
-  "query": "Red Bull Sugarfree",
+  "v": 2,
   "product": "Energético Red Bull Sugarfree 250 ml",
   "candidates": [
    {
     "score": 1,
-    "code": "90162800",
-    "name": "Red Bull Sugarfree",
+    "code": "90453137",
+    "name": "Red bull sugarfree",
     "brands": "Red Bull",
     "quantity": "250 ml",
-    "image": "https://images.openfoodfacts.org/images/products/000/009/016/2800/front_en.269.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/90162800"
+    "image": "https://images.openfoodfacts.org/images/products/000/009/045/3137/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/90453137"
    },
    {
-    "score": 1,
-    "code": "90162480",
+    "score": 0.6,
+    "code": "9002490210304",
     "name": "Red Bull Sugarfree",
     "brands": "Red Bull",
-    "quantity": "250ml",
-    "image": "https://images.openfoodfacts.org/images/products/000/009/016/2480/front_en.77.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/90162480"
+    "quantity": "355g",
+    "image": "https://images.openfoodfacts.org/images/products/900/249/021/0304/front_de.31.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9002490210304"
    },
    {
-    "score": 1,
-    "code": "9002490200220",
+    "score": 0.6,
+    "code": "90456435",
     "name": "Red Bull Sugarfree",
     "brands": "Red Bull",
-    "quantity": "250g",
-    "image": "https://images.openfoodfacts.org/images/products/900/249/020/0220/front_en.109.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/9002490200220"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/009/045/6435/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/90456435"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/000/009/045/3137/front_en.4.400.jpg"
  },
  "heineken-lata-269": {
-  "query": "Heineken Lata",
+  "v": 2,
   "product": "Cerveja Heineken Lata 269 ml",
-  "candidates": [
-   {
-    "score": 0.35,
-    "code": "7896045506873",
-    "name": "CERVEJA HEINEKEN LATA 350 ML",
-    "brands": "Heineken",
-    "image": "https://images.openfoodfacts.org/images/products/789/604/550/6873/front_en.12.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7896045506873"
-   },
-   {
-    "score": 0.125,
-    "code": "7896045505357",
-    "name": "Cerveja Lager Heineken Lata 250ml",
-    "brands": "MB CASES",
-    "quantity": "250ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/604/550/5357/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7896045505357"
-   },
-   {
-    "score": 0.093,
-    "code": "7896045506064",
-    "name": "Cerveja Lager Premium Puro Malte Zero álcool Heineken Lata 350ml",
-    "brands": "Heineken",
-    "quantity": "350ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/604/550/6064/front_pt.6.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7896045506064"
-   }
-  ]
+  "candidates": []
  },
  "heineken-lata-350": {
-  "query": "Heineken Lata",
+  "v": 2,
   "product": "Cerveja Heineken Lata 350 ml",
-  "candidates": [
-   {
-    "score": 1.05,
-    "code": "7896045506873",
-    "name": "CERVEJA HEINEKEN LATA 350 ML",
-    "brands": "Heineken",
-    "image": "https://images.openfoodfacts.org/images/products/789/604/550/6873/front_en.12.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7896045506873"
-   },
-   {
-    "score": 0.193,
-    "code": "7896045506064",
-    "name": "Cerveja Lager Premium Puro Malte Zero álcool Heineken Lata 350ml",
-    "brands": "Heineken",
-    "quantity": "350ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/604/550/6064/front_pt.6.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7896045506064"
-   },
-   {
-    "score": 0.125,
-    "code": "7896045505357",
-    "name": "Cerveja Lager Heineken Lata 250ml",
-    "brands": "MB CASES",
-    "quantity": "250ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/604/550/5357/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7896045505357"
-   }
-  ],
-  "error": "fetch failed"
+  "candidates": []
  },
  "heineken-long-neck-330": {
-  "query": "Heineken Long Neck",
+  "v": 2,
   "product": "Cerveja Heineken Long Neck 330 ml",
   "candidates": []
  },
  "heineken-zero-long-neck-330": {
-  "query": "Heineken 0.0 Sem Álcool Long Neck",
+  "v": 2,
   "product": "Cerveja Heineken 0.0 Sem Álcool Long Neck 330 ml",
   "candidates": []
  },
  "heineken-barril-5l": {
-  "query": "Heineken Barril",
+  "v": 2,
   "product": "Cerveja Heineken Barril 5 L",
+  "candidates": []
+ },
+ "amstel-lata-269": {
+  "v": 2,
+  "product": "Cerveja Amstel Lager Lata 269 ml",
   "candidates": [
    {
-    "score": 0.2,
-    "code": "8006890625981",
-    "name": "HEINEKEN  2.L barril",
-    "brands": "Heineken",
-    "quantity": "2l",
-    "image": "https://images.openfoodfacts.org/images/products/800/689/062/5981/front_es.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/8006890625981"
+    "score": 0.4,
+    "code": "7793147572853",
+    "name": "Latón Ámstel Lager",
+    "brands": "Amstel",
+    "quantity": "710",
+    "image": "https://images.openfoodfacts.org/images/products/779/314/757/2853/front_es.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7793147572853"
+   },
+   {
+    "score": 0.3,
+    "code": "84151087",
+    "name": "Amstel",
+    "brands": "Amstel",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/415/1087/front_es.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/84151087"
+   },
+   {
+    "score": 0.3,
+    "code": "7896045505319",
+    "name": "CERVEJA AMSTEL PURO MALTE LATA 269ML",
+    "brands": "Amstel",
+    "quantity": "269",
+    "image": "https://images.openfoodfacts.org/images/products/789/604/550/5319/front_pt.15.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7896045505319"
    }
   ]
  },
- "amstel-lata-269": {
-  "query": "Amstel Lager Lata",
-  "product": "Cerveja Amstel Lager Lata 269 ml",
-  "candidates": []
- },
  "amstel-lata-350": {
-  "query": "Amstel Lager Lata",
+  "v": 2,
   "product": "Cerveja Amstel Lager Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.4,
+    "code": "7793147572853",
+    "name": "Latón Ámstel Lager",
+    "brands": "Amstel",
+    "quantity": "710",
+    "image": "https://images.openfoodfacts.org/images/products/779/314/757/2853/front_es.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7793147572853"
+   },
+   {
+    "score": 0.3,
+    "code": "84151087",
+    "name": "Amstel",
+    "brands": "Amstel",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/415/1087/front_es.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/84151087"
+   },
+   {
+    "score": 0.3,
+    "code": "84151247",
+    "name": "",
+    "brands": "Amstel",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/415/1247/front_es.15.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/84151247"
+   }
+  ]
  },
  "amstel-lata-473": {
-  "query": "Amstel Lager Latão",
+  "v": 2,
   "product": "Cerveja Amstel Lager Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.4,
+    "code": "7793147572853",
+    "name": "Latón Ámstel Lager",
+    "brands": "Amstel",
+    "quantity": "710",
+    "image": "https://images.openfoodfacts.org/images/products/779/314/757/2853/front_es.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7793147572853"
+   },
+   {
+    "score": 0.3,
+    "code": "84151087",
+    "name": "Amstel",
+    "brands": "Amstel",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/415/1087/front_es.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/84151087"
+   },
+   {
+    "score": 0.3,
+    "code": "84151247",
+    "name": "",
+    "brands": "Amstel",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/415/1247/front_es.15.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/84151247"
+   }
+  ]
  },
  "amstel-garrafa-600": {
-  "query": "Amstel Lager Garrafa",
+  "v": 2,
   "product": "Cerveja Amstel Lager Garrafa 600 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.4,
+    "code": "7793147572853",
+    "name": "Latón Ámstel Lager",
+    "brands": "Amstel",
+    "quantity": "710",
+    "image": "https://images.openfoodfacts.org/images/products/779/314/757/2853/front_es.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7793147572853"
+   },
+   {
+    "score": 0.3,
+    "code": "84151087",
+    "name": "Amstel",
+    "brands": "Amstel",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/415/1087/front_es.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/84151087"
+   },
+   {
+    "score": 0.3,
+    "code": "84151247",
+    "name": "",
+    "brands": "Amstel",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/415/1247/front_es.15.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/84151247"
+   }
+  ]
  },
  "tiger-lata-269": {
-  "query": "Tiger Lata",
+  "v": 2,
   "product": "Cerveja Tiger Lata 269 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "5900334023230",
+    "name": "Tiger",
+    "brands": "Tiger",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/590/033/402/3230/front_pl.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5900334023230"
+   },
+   {
+    "score": 0.6,
+    "code": "5900334028679",
+    "name": "",
+    "brands": "Tiger",
+    "quantity": "500 мл",
+    "image": "https://images.openfoodfacts.org/images/products/590/033/402/8679/front_ru.27.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5900334028679"
+   },
+   {
+    "score": 0.6,
+    "code": "0200030141968",
+    "name": "",
+    "brands": "Tiger",
+    "quantity": "14 g",
+    "image": "https://images.openfoodfacts.org/images/products/020/003/014/1968/front_da.28.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0200030141968"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/590/033/402/3230/front_pl.3.400.jpg"
  },
  "tiger-lata-350": {
-  "query": "Tiger Lata",
+  "v": 2,
   "product": "Cerveja Tiger Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "5900334023230",
+    "name": "Tiger",
+    "brands": "Tiger",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/590/033/402/3230/front_pl.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5900334023230"
+   },
+   {
+    "score": 0.6,
+    "code": "5900334028679",
+    "name": "",
+    "brands": "Tiger",
+    "quantity": "500 мл",
+    "image": "https://images.openfoodfacts.org/images/products/590/033/402/8679/front_ru.27.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5900334028679"
+   },
+   {
+    "score": 0.6,
+    "code": "0200030141968",
+    "name": "",
+    "brands": "Tiger",
+    "quantity": "14 g",
+    "image": "https://images.openfoodfacts.org/images/products/020/003/014/1968/front_da.28.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0200030141968"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/590/033/402/3230/front_pl.3.400.jpg"
  },
  "sol-lata-350": {
-  "query": "Sol Premium Lata",
+  "v": 2,
   "product": "Cerveja Sol Premium Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.2,
+    "code": "75001629",
+    "name": "Sol",
+    "brands": "Sol",
+    "quantity": "33 cl",
+    "image": "https://images.openfoodfacts.org/images/products/000/007/500/1629/front_fr.31.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/75001629"
+   },
+   {
+    "score": 0.2,
+    "code": "7702088215156",
+    "name": "Pastillas de cacao",
+    "brands": "Sol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/770/208/821/5156/front_en.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7702088215156"
+   },
+   {
+    "score": 0.2,
+    "code": "7896005213698",
+    "name": "Sol, farinha de trigo tradicional",
+    "brands": "Sol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/600/521/3698/front_pt.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7896005213698"
+   }
+  ]
  },
  "sol-long-neck-330": {
-  "query": "Sol Premium Long Neck",
+  "v": 2,
   "product": "Cerveja Sol Premium Long Neck 330 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 1,
+    "code": "75001629",
+    "name": "Sol",
+    "brands": "Sol",
+    "quantity": "33 cl",
+    "image": "https://images.openfoodfacts.org/images/products/000/007/500/1629/front_fr.31.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/75001629"
+   },
+   {
+    "score": 0.5,
+    "code": "52100390",
+    "name": "Sol Beer",
+    "brands": "Sol",
+    "quantity": "330 ml",
+    "image": "https://images.openfoodfacts.org/images/products/000/005/210/0390/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/52100390"
+   },
+   {
+    "score": 0.2,
+    "code": "7702088215156",
+    "name": "Pastillas de cacao",
+    "brands": "Sol",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/770/208/821/5156/front_en.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7702088215156"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/000/007/500/1629/front_fr.31.400.jpg"
  },
  "lagunitas-ipa-lata-350": {
-  "query": "Lagunitas IPA Lata",
+  "v": 2,
   "product": "Cerveja Lagunitas IPA Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.24,
+    "code": "8712000057886",
+    "name": "IPA fut 5 litres",
+    "brands": "Lagunitas",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/871/200/005/7886/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8712000057886"
+   },
+   {
+    "score": 0.2,
+    "code": "0723830137127",
+    "name": "Lagunitas IPNA",
+    "brands": "Lagunitas",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/072/383/013/7127/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0723830137127"
+   },
+   {
+    "score": 0.15,
+    "code": "0723830010437",
+    "name": "Aunt Sally",
+    "brands": "Lagunitas",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/072/383/001/0437/front_fr.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0723830010437"
+   }
+  ]
  },
  "lagunitas-ipa-long-neck-355": {
-  "query": "Lagunitas IPA Long Neck",
+  "v": 2,
   "product": "Cerveja Lagunitas IPA Long Neck 355 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.24,
+    "code": "8712000057886",
+    "name": "IPA fut 5 litres",
+    "brands": "Lagunitas",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/871/200/005/7886/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8712000057886"
+   },
+   {
+    "score": 0.2,
+    "code": "0723830137127",
+    "name": "Lagunitas IPNA",
+    "brands": "Lagunitas",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/072/383/013/7127/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0723830137127"
+   },
+   {
+    "score": 0.15,
+    "code": "0723830010437",
+    "name": "Aunt Sally",
+    "brands": "Lagunitas",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/072/383/001/0437/front_fr.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0723830010437"
+   }
+  ]
  },
  "devassa-lata-350": {
-  "query": "Devassa Tropical Puro Malte Lata",
+  "v": 2,
   "product": "Cerveja Devassa Tropical Puro Malte Lata 350 ml",
   "candidates": []
  },
  "devassa-lata-473": {
-  "query": "Devassa Tropical Puro Malte Latão",
+  "v": 2,
   "product": "Cerveja Devassa Tropical Puro Malte Latão 473 ml",
   "candidates": []
  },
  "devassa-garrafa-600": {
-  "query": "Devassa Tropical Puro Malte Garrafa",
+  "v": 2,
   "product": "Cerveja Devassa Tropical Puro Malte Garrafa 600 ml",
   "candidates": []
  },
  "itaipava-lata-269": {
-  "query": "Itaipava Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Itaipava Pilsen Lata 269 ml",
   "candidates": [
    {
-    "score": 1.05,
-    "code": "7897395040307",
-    "name": "CERVEJA PILSEN ITAIPAVA LATA 269ML",
-    "brands": "",
-    "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/789/739/504/0307/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7897395040307"
+    "score": 0.117,
+    "code": "7897395000882",
+    "name": "CERV ITAIPAVA PILSEN Z/A LN 330ML",
+    "brands": "Itaipava",
+    "quantity": "330",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/500/0882/front_pt.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395000882"
    },
    {
-    "score": 0.15,
-    "code": "7897395040390",
-    "name": "Cerveja Pilsen Zero álcool Itaipava Lata 350ml",
-    "brands": "ITAIPAVA",
-    "quantity": "350ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/739/504/0390/front_pt.11.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7897395040390"
+    "score": 0.06,
+    "code": "7897395099268",
+    "name": "Itaipava",
+    "brands": "Itaipava",
+    "quantity": "15 x 25 cl",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/509/9268/front_fr.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395099268"
    }
-  ],
-  "error": "fetch failed"
+  ]
  },
  "itaipava-lata-350": {
-  "query": "Itaipava Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Itaipava Pilsen Lata 350 ml",
   "candidates": [
    {
-    "score": 0.383,
-    "code": "7897395040390",
-    "name": "Cerveja Pilsen Zero álcool Itaipava Lata 350ml",
-    "brands": "ITAIPAVA",
-    "quantity": "350ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/739/504/0390/front_pt.11.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7897395040390"
+    "score": 0.117,
+    "code": "7897395000882",
+    "name": "CERV ITAIPAVA PILSEN Z/A LN 330ML",
+    "brands": "Itaipava",
+    "quantity": "330",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/500/0882/front_pt.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395000882"
    },
    {
-    "score": 0.35,
-    "code": "7897395040307",
-    "name": "CERVEJA PILSEN ITAIPAVA LATA 269ML",
-    "brands": "",
-    "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/789/739/504/0307/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7897395040307"
+    "score": 0.06,
+    "code": "7897395099268",
+    "name": "Itaipava",
+    "brands": "Itaipava",
+    "quantity": "15 x 25 cl",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/509/9268/front_fr.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395099268"
    }
   ]
  },
  "itaipava-lata-473": {
-  "query": "Itaipava Pilsen Latão",
+  "v": 2,
   "product": "Cerveja Itaipava Pilsen Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.117,
+    "code": "7897395000882",
+    "name": "CERV ITAIPAVA PILSEN Z/A LN 330ML",
+    "brands": "Itaipava",
+    "quantity": "330",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/500/0882/front_pt.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395000882"
+   },
+   {
+    "score": 0.06,
+    "code": "7897395099268",
+    "name": "Itaipava",
+    "brands": "Itaipava",
+    "quantity": "15 x 25 cl",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/509/9268/front_fr.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395099268"
+   }
+  ]
  },
  "itaipava-garrafa-600": {
-  "query": "Itaipava Pilsen Garrafa",
+  "v": 2,
   "product": "Cerveja Itaipava Pilsen Garrafa 600 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.117,
+    "code": "7897395000882",
+    "name": "CERV ITAIPAVA PILSEN Z/A LN 330ML",
+    "brands": "Itaipava",
+    "quantity": "330",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/500/0882/front_pt.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395000882"
+   },
+   {
+    "score": 0.06,
+    "code": "7897395099268",
+    "name": "Itaipava",
+    "brands": "Itaipava",
+    "quantity": "15 x 25 cl",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/509/9268/front_fr.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395099268"
+   }
+  ]
  },
  "itaipava-litrao-1l": {
-  "query": "Itaipava Pilsen Litrão",
+  "v": 2,
   "product": "Cerveja Itaipava Pilsen Litrão 1 L",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.117,
+    "code": "7897395000882",
+    "name": "CERV ITAIPAVA PILSEN Z/A LN 330ML",
+    "brands": "Itaipava",
+    "quantity": "330",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/500/0882/front_pt.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395000882"
+   },
+   {
+    "score": 0.06,
+    "code": "7897395099268",
+    "name": "Itaipava",
+    "brands": "Itaipava",
+    "quantity": "15 x 25 cl",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/509/9268/front_fr.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395099268"
+   }
+  ]
  },
  "itaipava-100-malte-lata-350": {
-  "query": "Itaipava 100% Malte Lata",
+  "v": 2,
   "product": "Cerveja Itaipava 100% Malte Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.09,
+    "code": "7897395000882",
+    "name": "CERV ITAIPAVA PILSEN Z/A LN 330ML",
+    "brands": "Itaipava",
+    "quantity": "330",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/500/0882/front_pt.10.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395000882"
+   },
+   {
+    "score": 0.02,
+    "code": "7897395099268",
+    "name": "Itaipava",
+    "brands": "Itaipava",
+    "quantity": "15 x 25 cl",
+    "image": "https://images.openfoodfacts.org/images/products/789/739/509/9268/front_fr.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7897395099268"
+   }
+  ]
  },
  "crystal-lata-269": {
-  "query": "Crystal Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Crystal Pilsen Lata 269 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "90492525",
+    "name": "Crystal",
+    "brands": "Crystal",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/009/049/2525/front_fr.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/90492525"
+   },
+   {
+    "score": 0.6,
+    "code": "80805670",
+    "name": "Crystal",
+    "brands": "Crystal",
+    "quantity": "50 g",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/080/5670/front_it.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/80805670"
+   },
+   {
+    "score": 0.6,
+    "code": "3800015744862",
+    "name": "Тримонциум шоколадови бонбони",
+    "brands": "Crystal",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/380/001/574/4862/front_en.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/3800015744862"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/000/009/049/2525/front_fr.4.400.jpg"
  },
  "crystal-lata-350": {
-  "query": "Crystal Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Crystal Pilsen Lata 350 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "90492525",
+    "name": "Crystal",
+    "brands": "Crystal",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/009/049/2525/front_fr.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/90492525"
+   },
+   {
+    "score": 0.6,
+    "code": "80805670",
+    "name": "Crystal",
+    "brands": "Crystal",
+    "quantity": "50 g",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/080/5670/front_it.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/80805670"
+   },
+   {
+    "score": 0.6,
+    "code": "3800015744862",
+    "name": "Тримонциум шоколадови бонбони",
+    "brands": "Crystal",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/380/001/574/4862/front_en.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/3800015744862"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/000/009/049/2525/front_fr.4.400.jpg"
  },
  "crystal-lata-473": {
-  "query": "Crystal Pilsen Latão",
+  "v": 2,
   "product": "Cerveja Crystal Pilsen Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "90492525",
+    "name": "Crystal",
+    "brands": "Crystal",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/009/049/2525/front_fr.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/90492525"
+   },
+   {
+    "score": 0.6,
+    "code": "80805670",
+    "name": "Crystal",
+    "brands": "Crystal",
+    "quantity": "50 g",
+    "image": "https://images.openfoodfacts.org/images/products/000/008/080/5670/front_it.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/80805670"
+   },
+   {
+    "score": 0.6,
+    "code": "3800015744862",
+    "name": "Тримонциум шоколадови бонбони",
+    "brands": "Crystal",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/380/001/574/4862/front_en.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/3800015744862"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/000/009/049/2525/front_fr.4.400.jpg"
  },
  "petra-lata-350": {
-  "query": "Petra Puro Malte Lata",
+  "v": 2,
   "product": "Cerveja Petra Puro Malte Lata 350 ml",
   "candidates": [
    {
-    "score": 0.225,
-    "code": "7898377663040",
-    "name": "CERVEJA PURO MALTE PETRA ULTRA LATA 269ML",
-    "image": "https://images.openfoodfacts.org/images/products/789/837/766/3040/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7898377663040"
+    "score": 0.12,
+    "code": "8027815112515",
+    "name": "Petra",
+    "brands": "Molino Quaglia, Petra",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/802/781/511/2515/front_it.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8027815112515"
+   },
+   {
+    "score": 0.1,
+    "code": "6271016008746",
+    "name": "Plain Frozen Yogurt",
+    "brands": "Petra",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/627/101/600/8746/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6271016008746"
+   },
+   {
+    "score": 0.086,
+    "code": "4820179253580",
+    "name": "Instant noodle chicken flavour",
+    "brands": "Petra",
+    "quantity": "50g",
+    "image": "https://images.openfoodfacts.org/images/products/482/017/925/3580/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/4820179253580"
    }
   ]
  },
  "petra-lata-473": {
-  "query": "Petra Puro Malte Latão",
+  "v": 2,
   "product": "Cerveja Petra Puro Malte Latão 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.12,
+    "code": "8027815112515",
+    "name": "Petra",
+    "brands": "Molino Quaglia, Petra",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/802/781/511/2515/front_it.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8027815112515"
+   },
+   {
+    "score": 0.1,
+    "code": "6271016008746",
+    "name": "Plain Frozen Yogurt",
+    "brands": "Petra",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/627/101/600/8746/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6271016008746"
+   },
+   {
+    "score": 0.086,
+    "code": "4820179253580",
+    "name": "Instant noodle chicken flavour",
+    "brands": "Petra",
+    "quantity": "50g",
+    "image": "https://images.openfoodfacts.org/images/products/482/017/925/3580/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/4820179253580"
+   }
+  ]
  },
  "petra-long-neck-355": {
-  "query": "Petra Puro Malte Long Neck",
+  "v": 2,
   "product": "Cerveja Petra Puro Malte Long Neck 355 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.12,
+    "code": "8027815112515",
+    "name": "Petra",
+    "brands": "Molino Quaglia, Petra",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/802/781/511/2515/front_it.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8027815112515"
+   },
+   {
+    "score": 0.1,
+    "code": "6271016008746",
+    "name": "Plain Frozen Yogurt",
+    "brands": "Petra",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/627/101/600/8746/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6271016008746"
+   },
+   {
+    "score": 0.086,
+    "code": "4820179253580",
+    "name": "Instant noodle chicken flavour",
+    "brands": "Petra",
+    "quantity": "50g",
+    "image": "https://images.openfoodfacts.org/images/products/482/017/925/3580/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/4820179253580"
+   }
+  ]
  },
  "lokal-lata-350": {
-  "query": "Lokal Pilsen Lata",
+  "v": 2,
   "product": "Cerveja Lokal Pilsen Lata 350 ml",
   "candidates": []
  },
  "black-princess-gold-600": {
-  "query": "Black Princess Gold Garrafa",
+  "v": 2,
   "product": "Cerveja Black Princess Gold Garrafa 600 ml",
   "candidates": []
  },
  "black-princess-dark-600": {
-  "query": "Black Princess Dark American Lager Garrafa",
+  "v": 2,
   "product": "Cerveja Black Princess Dark American Lager Garrafa 600 ml",
   "candidates": []
  },
  "black-princess-lets-hop-ipa-600": {
-  "query": "Black Princess Let's Hop IPA Garrafa",
+  "v": 2,
   "product": "Cerveja Black Princess Let's Hop IPA Garrafa 600 ml",
   "candidates": []
  },
  "tnt-lata-269": {
-  "query": "TNT Energy Drink Lata",
+  "v": 2,
   "product": "Energético TNT Energy Drink Lata 269 ml",
   "candidates": []
  },
  "tnt-lata-473": {
-  "query": "TNT Energy Drink Latão",
+  "v": 2,
   "product": "Energético TNT Energy Drink Latão 473 ml",
   "candidates": []
  },
  "tnt-sugar-free-lata-269": {
-  "query": "TNT Energy Drink  TNT Sugar Free Lata",
+  "v": 2,
   "product": "Energético TNT Sugar Free Lata 269 ml",
   "candidates": []
  },
  "estrella-galicia-long-neck-330": {
-  "query": "Estrella Galicia Long Neck",
+  "v": 2,
   "product": "Cerveja Estrella Galicia Long Neck 330 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.667,
+    "code": "8412598005831",
+    "name": "Cerveza Estrella Galicia",
+    "brands": "Estrella Galicia",
+    "quantity": "330 ml",
+    "image": "https://images.openfoodfacts.org/images/products/841/259/800/5831/front_lt.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8412598005831"
+   },
+   {
+    "score": 0.667,
+    "code": "8412598024214",
+    "name": "Cerveza",
+    "brands": "Estrella Galicia",
+    "quantity": "33 cl",
+    "image": "https://images.openfoodfacts.org/images/products/841/259/802/4214/front_de.12.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8412598024214"
+   },
+   {
+    "score": 0.6,
+    "code": "8412598005893",
+    "name": "Estrella Galicia",
+    "brands": "Estrella Galicia",
+    "quantity": "33unknown",
+    "image": "https://images.openfoodfacts.org/images/products/841/259/800/5893/front_es.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8412598005893"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/841/259/800/5831/front_lt.7.400.jpg"
  },
  "estrella-galicia-garrafa-600": {
-  "query": "Estrella Galicia Garrafa",
+  "v": 2,
   "product": "Cerveja Estrella Galicia Garrafa 600 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "8412598005893",
+    "name": "Estrella Galicia",
+    "brands": "Estrella Galicia",
+    "quantity": "33unknown",
+    "image": "https://images.openfoodfacts.org/images/products/841/259/800/5893/front_es.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8412598005893"
+   },
+   {
+    "score": 0.6,
+    "code": "8412598000348",
+    "name": "Estrella galicia",
+    "brands": "Estrella Galicia",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/841/259/800/0348/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8412598000348"
+   },
+   {
+    "score": 0.4,
+    "code": "8412598005909",
+    "name": "La Estrella de Galicia",
+    "brands": "Estrella Galicia",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/841/259/800/5909/front_es.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8412598005909"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/841/259/800/5893/front_es.3.400.jpg"
  },
  "therezopolis-gold-long-neck-355": {
-  "query": "Therezópolis Gold Long Neck",
+  "v": 2,
   "product": "Cerveja Therezópolis Gold Long Neck 355 ml",
   "candidates": []
  },
  "therezopolis-jade-ipa-long-neck-355": {
-  "query": "Therezópolis Jade IPA Long Neck",
+  "v": 2,
   "product": "Cerveja Therezópolis Jade IPA Long Neck 355 ml",
   "candidates": []
  },
  "therezopolis-session-ipa-lata-350": {
-  "query": "Therezópolis Session IPA Lata",
+  "v": 2,
   "product": "Cerveja Therezópolis Session IPA Lata 350 ml",
   "candidates": []
  },
  "monster-energy-473": {
-  "query": "Monster Energy Lata",
+  "v": 2,
   "product": "Energético Monster Energy Lata 473 ml",
   "candidates": [
    {
-    "score": 0.55,
-    "code": "0708470220156",
-    "name": "Energético Monster Lata 473ml",
+    "score": 1.05,
+    "code": "0070847022015",
+    "name": "monster energy",
     "brands": "Monster",
-    "quantity": "473ml",
-    "image": "https://images.openfoodfacts.org/images/products/070/847/022/0156/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0708470220156"
+    "quantity": "473 ml",
+    "image": "https://images.openfoodfacts.org/images/products/007/084/702/2015/front_pt.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0070847022015"
    },
    {
-    "score": 0.383,
-    "code": "0708470222068",
-    "name": "Energético Monster Ultra Lata 473ml",
+    "score": 0.6,
+    "code": "5060896626406",
+    "name": "",
     "brands": "Monster",
-    "quantity": "473ml",
-    "image": "https://images.openfoodfacts.org/images/products/070/847/022/2068/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0708470222068"
+    "quantity": "500g",
+    "image": "https://images.openfoodfacts.org/images/products/506/089/662/6406/front_en.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5060896626406"
    },
    {
-    "score": 0.333,
-    "code": "0070847005070",
-    "name": "Energético Monster Verde Lata",
+    "score": 0.6,
+    "code": "5060947542952",
+    "name": "",
     "brands": "Monster",
-    "quantity": "16 FL. OZ. (473ml)",
-    "image": "https://images.openfoodfacts.org/images/products/007/084/700/5070/front_en.6.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0070847005070"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/506/094/754/2952/front_ro.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5060947542952"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/007/084/702/2015/front_pt.6.400.jpg"
  },
  "monster-ultra-473": {
-  "query": "Monster Energy  Monster Ultra Zero Açúcar Lata",
+  "v": 2,
   "product": "Energético Monster Ultra Zero Açúcar Lata 473 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.24,
+    "code": "9342866001182",
+    "name": "Monster Energy Zero Sugar",
+    "brands": "Monster",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/934/286/600/1182/front_en.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9342866001182"
+   },
+   {
+    "score": 0.24,
+    "code": "9342866001267",
+    "name": "Monster Energy Drink Zero Sugar",
+    "brands": "Monster",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/934/286/600/1267/front_en.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9342866001267"
+   },
+   {
+    "score": 0.2,
+    "code": "5060947544277",
+    "name": "Monster watermelon zero sugar",
+    "brands": "Monster",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/506/094/754/4277/front_en.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5060947544277"
+   }
+  ]
  },
  "monster-pacific-punch-473": {
-  "query": "Monster Energy  Monster Pacific Punch Lata",
+  "v": 2,
   "product": "Energético Monster Pacific Punch Lata 473 ml",
-  "candidates": []
- },
- "coca-cola-lata-350": {
-  "query": "Coca-Cola Lata",
-  "product": "Refrigerante Coca-Cola Lata 350 ml",
   "candidates": [
    {
-    "score": 0.667,
-    "code": "7702535033456",
-    "name": "Coca-Cola Zero lata",
-    "brands": "Coca-Cola",
-    "image": "https://images.openfoodfacts.org/images/products/770/253/503/3456/front_es.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7702535033456"
-   },
-   {
-    "score": 0.667,
-    "code": "0073854003510",
-    "name": "Lata refresco",
-    "brands": "Coca-Cola",
+    "score": 0.6,
+    "code": "5060947545960",
+    "name": "Pacific punch monster",
+    "brands": "Monster",
     "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/007/385/400/3510/front_es.10.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0073854003510"
+    "image": "https://images.openfoodfacts.org/images/products/506/094/754/5960/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5060947545960"
    },
    {
-    "score": 0.667,
-    "code": "7591127104403",
-    "name": "Coca cola lata original",
-    "brands": "Coca-Cola",
-    "image": "https://images.openfoodfacts.org/images/products/759/112/710/4403/front_en.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7591127104403"
-   }
-  ],
-  "error": "fetch failed"
- },
- "coca-cola-600": {
-  "query": "Coca-Cola",
-  "product": "Refrigerante Coca-Cola 600 ml",
-  "candidates": [
-   {
-    "score": 0.667,
-    "code": "5449000311856",
-    "brands": "Coca-Cola, Coca-Cola Company",
-    "image": "https://images.openfoodfacts.org/images/products/544/900/031/1856/front_en.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/5449000311856"
-   },
-   {
-    "score": 0.5,
-    "code": "5449000133335",
-    "name": "Coca-Cola Zero Sugar",
-    "brands": "Coca-Cola",
-    "quantity": "250g",
-    "image": "https://images.openfoodfacts.org/images/products/544/900/013/3335/front_en.362.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/5449000133335"
+    "score": 0.45,
+    "code": "7898938890045",
+    "name": "Pipeline Punch Juice",
+    "brands": "Monster",
+    "quantity": "1, 473ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/893/889/0045/front_en.9.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7898938890045"
    },
    {
     "score": 0.4,
-    "code": "90382383",
-    "name": "Cappy pulpy",
-    "brands": "Coca-Cola Company",
+    "code": "00050050",
+    "name": "Monster punch",
+    "brands": "Monster",
     "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/000/009/038/2383/front_fr.15.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/90382383"
+    "image": "https://images.openfoodfacts.org/images/products/000/000/005/0050/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/00050050"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/506/094/754/5960/front_en.3.400.jpg"
+ },
+ "coca-cola-lata-350": {
+  "v": 2,
+  "product": "Refrigerante Coca-Cola Lata 350 ml",
+  "candidates": [
+   {
+    "score": 0.717,
+    "code": "7894900010015",
+    "name": "Coca-Cola Original",
+    "brands": "Coca-Cola",
+    "quantity": "350 ml",
+    "image": "https://images.openfoodfacts.org/images/products/789/490/001/0015/front_pt.54.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7894900010015"
+   },
+   {
+    "score": 0.6,
+    "code": "5449000318473",
+    "name": "coca-cola",
+    "brands": "Coca-Cola",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/544/900/031/8473/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5449000318473"
+   },
+   {
+    "score": 0.6,
+    "code": "6130003014668",
+    "name": "Coca Cola",
+    "brands": "Coca-Cola, Coca-Cola",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/613/000/301/4668/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6130003014668"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/789/490/001/0015/front_pt.54.400.jpg"
+ },
+ "coca-cola-600": {
+  "v": 2,
+  "product": "Refrigerante Coca-Cola 600 ml",
+  "candidates": [
+   {
+    "score": 0.6,
+    "code": "5449000318473",
+    "name": "coca-cola",
+    "brands": "Coca-Cola",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/544/900/031/8473/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5449000318473"
+   },
+   {
+    "score": 0.6,
+    "code": "6130003014668",
+    "name": "Coca Cola",
+    "brands": "Coca-Cola, Coca-Cola",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/613/000/301/4668/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/6130003014668"
+   },
+   {
+    "score": 0.6,
+    "code": "8901764012259",
+    "name": "",
+    "brands": "Coca-Cola",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/890/176/401/2259/front_en.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/8901764012259"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/544/900/031/8473/front_fr.3.400.jpg"
  },
  "fanta-laranja-lata-350": {
-  "query": "Fanta Laranja Lata",
+  "v": 2,
   "product": "Refrigerante Fanta Laranja Lata 350 ml",
   "candidates": [
    {
-    "score": 1.05,
-    "code": "7894900030013",
-    "name": "Refrigerante Laranja Fanta Lata 350ml",
+    "score": 0.6,
+    "code": "5449000008763",
+    "name": "Fanta Laranja",
     "brands": "Fanta",
-    "quantity": "350ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/003/0013/front_pt.30.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900030013"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/544/900/000/8763/front_fr.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5449000008763"
    },
    {
-    "score": 0.35,
-    "code": "7894900030396",
-    "name": "Refrigerante Laranja Fanta Lata 220ml",
+    "score": 0.3,
+    "code": "90377204",
+    "name": "Fanta",
     "brands": "Fanta",
-    "quantity": "220ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/003/0396/front_pt.9.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900030396"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/009/037/7204/front_fr.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/90377204"
    },
    {
-    "score": 0.35,
-    "code": "7894900031157",
-    "name": "Refrigerante Laranja Fanta Lata 310ml",
+    "score": 0.3,
+    "code": "90418129",
+    "name": "",
     "brands": "Fanta",
-    "quantity": "310ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/003/1157/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900031157"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/000/009/041/8129/front_fr.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/90418129"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/544/900/000/8763/front_fr.4.400.jpg"
  },
  "sprite-lata-350": {
-  "query": "Sprite Lata",
+  "v": 2,
   "product": "Refrigerante Sprite Lata 350 ml",
   "candidates": [
    {
-    "score": 1.05,
-    "code": "2860900681017",
-    "name": "Sprite lata",
-    "image": "https://images.openfoodfacts.org/images/products/286/090/068/1017/front_en.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/2860900681017"
-   },
-   {
-    "score": 0.5,
-    "code": "7501055363186",
-    "name": "Sprite Lata",
-    "brands": "Spirts",
-    "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/750/105/536/3186/front_es.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7501055363186"
-   },
-   {
-    "score": 0.383,
-    "code": "7894900681017",
-    "name": "Refrigerante Limão Sprite Lata 350ml",
-    "brands": "PORTINARI",
+    "score": 1,
+    "code": "40822099",
+    "name": "Sprite",
+    "brands": "Sprite",
     "quantity": "350ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/068/1017/front_pt.8.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900681017"
+    "image": "https://images.openfoodfacts.org/images/products/000/004/082/2099/front_fr.14.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/40822099"
+   },
+   {
+    "score": 0.6,
+    "code": "0049000043983",
+    "name": "Sprite",
+    "brands": "Sprite",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/004/900/004/3983/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0049000043983"
+   },
+   {
+    "score": 0.6,
+    "code": "7501055311828",
+    "name": "Sprite",
+    "brands": "Sprite",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/750/105/531/1828/front_es.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7501055311828"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/000/004/082/2099/front_fr.14.400.jpg"
  },
  "sprite-2l": {
-  "query": "Sprite",
+  "v": 2,
   "product": "Refrigerante Sprite 2 L",
-  "candidates": []
- },
- "kuat-2l": {
-  "query": "Kuat Guaraná",
-  "product": "Refrigerante Kuat Guaraná 2 L",
   "candidates": [
    {
-    "score": 1.05,
-    "code": "7894900911510",
-    "name": "Refrigerante Guaraná Kuat Garrafa 2l",
-    "brands": "KUAT",
-    "quantity": "2l",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/091/1510/front_pt.15.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900911510"
+    "score": 0.6,
+    "code": "0049000043983",
+    "name": "Sprite",
+    "brands": "Sprite",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/004/900/004/3983/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0049000043983"
    },
    {
-    "score": 0.55,
-    "code": "7894900185003",
-    "name": "Refrigerante Kuat 2.0 Guarana 2lt",
-    "brands": "GUARANÁ KUAT",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/018/5003/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900185003"
+    "score": 0.6,
+    "code": "7501055311828",
+    "name": "Sprite",
+    "brands": "Sprite",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/750/105/531/1828/front_es.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7501055311828"
    },
    {
-    "score": 0.35,
-    "code": "7894900911701",
-    "name": "Refrigerante Guaraná Kuat Garrafa 3l",
-    "brands": "KUAT",
-    "quantity": "3l",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/091/1701/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900911701"
+    "score": 0.6,
+    "code": "0049000025620",
+    "name": "Sprite",
+    "brands": "Sprite",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/004/900/002/5620/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0049000025620"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/004/900/004/3983/front_fr.3.400.jpg"
+ },
+ "kuat-2l": {
+  "v": 2,
+  "product": "Refrigerante Kuat Guaraná 2 L",
+  "candidates": []
  },
  "schweppes-tonica-lata-350": {
-  "query": "Água Tônica Schweppes Lata",
+  "v": 2,
   "product": "Água Tônica Schweppes Lata 350 ml",
-  "candidates": [
-   {
-    "score": 0.3,
-    "code": "7790895644832",
-    "name": "schweppes agua tonica lata",
-    "quantity": "310ml",
-    "image": "https://images.openfoodfacts.org/images/products/779/089/564/4832/front_es.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7790895644832"
-   },
-   {
-    "score": 0.2,
-    "code": "7894900360394",
-    "name": "água Tônica Zero Açúcar Schweppes Lata 220ml",
-    "brands": "Schweppes",
-    "quantity": "220ml",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/036/0394/front_pt.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900360394"
-   }
-  ]
+  "candidates": []
  },
  "agua-crystal-sem-gas-500": {
-  "query": "Água Crystal Água Mineral Crystal Sem Gás",
+  "v": 2,
   "product": "Água Mineral Crystal Sem Gás 500 ml",
-  "candidates": [
-   {
-    "score": 0.2,
-    "code": "7894900530056",
-    "name": "Água Mineral Natural Crystal sem Gás",
-    "brands": "Coca Cola Brasil",
-    "quantity": "5 l",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/053/0056/front_pt.5.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900530056"
-   },
-   {
-    "score": 0.179,
-    "code": "7894900530032",
-    "name": "Crystal - sem gás",
-    "brands": "Coca-Cola Brasil",
-    "quantity": "1,5 L",
-    "image": "https://images.openfoodfacts.org/images/products/789/490/053/0032/front_pt.21.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7894900530032"
-   }
-  ]
+  "candidates": []
  },
  "agua-crystal-com-gas-500": {
-  "query": "Água Crystal Água Mineral Crystal Com Gás",
+  "v": 2,
   "product": "Água Mineral Crystal Com Gás 500 ml",
   "candidates": []
  },
  "buchanans-master-750": {
-  "query": "Buchanan's Master",
+  "v": 2,
   "product": "Whisky Buchanan's Master 750 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.15,
+    "code": "5017375061876",
+    "name": "Butter tablet",
+    "brands": "Buchanan's",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/501/737/506/1876/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5017375061876"
+   },
+   {
+    "score": 0.12,
+    "code": "5017375067342",
+    "name": "Buchanan's dark chocolate pepermint",
+    "brands": "Buchanan's",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/501/737/506/7342/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5017375067342"
+   },
+   {
+    "score": 0.1,
+    "code": "5017375067397",
+    "name": "toffee centre butter mints",
+    "brands": "Buchanan's",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/501/737/506/7397/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5017375067397"
+   }
+  ]
  },
  "old-parr-silver-1l": {
-  "query": "Old Parr Silver",
+  "v": 2,
   "product": "Whisky Old Parr Silver 1 L",
   "candidates": []
  },
  "smirnoff-green-apple-998": {
-  "query": "Smirnoff Green Apple",
+  "v": 2,
   "product": "Vodka Smirnoff Green Apple 998 ml",
   "candidates": [
    {
-    "score": 1,
-    "code": "08210003",
-    "name": "Green Apple Vodka",
-    "brands": "Smirnoff",
-    "image": "https://images.openfoodfacts.org/images/products/000/000/821/0003/front_en.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/08210003"
-   },
-   {
-    "score": 1,
-    "code": "7791250003127",
-    "name": "Green Apple",
+    "score": 0.2,
+    "code": "0082000776918",
+    "name": "Smirnoff",
     "brands": "Smirnoff",
     "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/779/125/000/3127/front_es.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7791250003127"
+    "image": "https://images.openfoodfacts.org/images/products/008/200/077/6918/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0082000776918"
    },
    {
-    "score": 0.225,
-    "code": "5410316971171",
-    "name": "ice Green Apple",
+    "score": 0.2,
+    "code": "5410316993296",
+    "name": "",
     "brands": "Smirnoff",
-    "quantity": "250ml",
-    "image": "https://images.openfoodfacts.org/images/products/541/031/697/1171/front_de.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/5410316971171"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/541/031/699/3296/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5410316993296"
+   },
+   {
+    "score": 0.2,
+    "code": "5410316950855",
+    "name": "Vodka",
+    "brands": "Smirnoff",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/541/031/695/0855/front_fr.4.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5410316950855"
    }
-  ],
-  "error": "fetch failed"
+  ]
  },
  "absolut-750": {
-  "query": "Absolut",
+  "v": 2,
   "product": "Vodka Absolut 750 ml",
   "candidates": [
    {
-    "score": 0.5,
-    "code": "7312040553068",
-    "name": "Wodka - Absolut",
-    "image": "https://images.openfoodfacts.org/images/products/731/204/055/3068/front_en.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7312040553068"
+    "score": 0.6,
+    "code": "0835229000605",
+    "name": "Vodka",
+    "brands": "Absolut",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/083/522/900/0605/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0835229000605"
+   },
+   {
+    "score": 0.6,
+    "code": "7312040553150",
+    "name": "",
+    "brands": "Absolut",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/731/204/055/3150/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7312040553150"
    },
    {
     "score": 0.5,
@@ -1073,109 +2340,149 @@
     "quantity": "75 cl",
     "image": "https://images.openfoodfacts.org/images/products/731/204/035/0209/front_fr.3.400.jpg",
     "link": "https://world.openfoodfacts.org/product/7312040350209"
-   },
-   {
-    "score": 0.3,
-    "code": "7312040017683",
-    "name": "Absolut Vodka",
-    "brands": "Absolut",
-    "quantity": "700ml",
-    "image": "https://images.openfoodfacts.org/images/products/731/204/001/7683/front_en.31.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7312040017683"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/083/522/900/0605/front_fr.3.400.jpg"
  },
  "absolut-citron-1l": {
-  "query": "Absolut Citron",
+  "v": 2,
   "product": "Vodka Absolut Citron 1 L",
   "candidates": [
    {
-    "score": 1,
+    "score": 0.6,
     "code": "0835229001404",
     "name": "Citron Vodka",
     "brands": "Absolut",
+    "quantity": "",
     "image": "https://images.openfoodfacts.org/images/products/083/522/900/1404/front_en.3.400.jpg",
     "link": "https://world.openfoodfacts.org/product/0835229001404"
    },
    {
-    "score": 0.667,
-    "code": "7312040090105",
-    "name": "absolut citron",
-    "brands": "absolut company",
+    "score": 0.333,
+    "code": "7312040181001",
+    "name": "Vodka Mango",
+    "brands": "Absolut",
     "quantity": "1l",
-    "image": "https://images.openfoodfacts.org/images/products/731/204/009/0105/front_fr.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7312040090105"
+    "image": "https://images.openfoodfacts.org/images/products/731/204/018/1001/front_de.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7312040181001"
    },
    {
-    "score": 0.12,
-    "code": "7312040090709",
-    "name": "Absolut - Citron (lemon) Swedish Vodka 70cl Bottle",
+    "score": 0.3,
+    "code": "0835229000605",
+    "name": "Vodka",
     "brands": "Absolut",
-    "quantity": "0.7l",
-    "image": "https://images.openfoodfacts.org/images/products/731/204/009/0709/front_fr.17.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7312040090709"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/083/522/900/0605/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0835229000605"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/083/522/900/1404/front_en.3.400.jpg"
  },
  "absolut-vanilia-1l": {
-  "query": "Absolut Vanilia",
+  "v": 2,
   "product": "Vodka Absolut Vanilia 1 L",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.333,
+    "code": "7312040181001",
+    "name": "Vodka Mango",
+    "brands": "Absolut",
+    "quantity": "1l",
+    "image": "https://images.openfoodfacts.org/images/products/731/204/018/1001/front_de.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7312040181001"
+   },
+   {
+    "score": 0.3,
+    "code": "0835229000605",
+    "name": "Vodka",
+    "brands": "Absolut",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/083/522/900/0605/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0835229000605"
+   },
+   {
+    "score": 0.3,
+    "code": "7312040553150",
+    "name": "",
+    "brands": "Absolut",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/731/204/055/3150/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7312040553150"
+   }
+  ]
  },
  "absolut-raspberri-1l": {
-  "query": "Absolut Raspberri",
+  "v": 2,
   "product": "Vodka Absolut Raspberri 1 L",
   "candidates": [
    {
-    "score": 1,
-    "code": "0835229008601",
-    "name": "Absolut Raspberri",
+    "score": 0.333,
+    "code": "7312040181001",
+    "name": "Vodka Mango",
     "brands": "Absolut",
-    "quantity": "1.75 Liter",
-    "image": "https://images.openfoodfacts.org/images/products/083/522/900/8601/front_en.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0835229008601"
+    "quantity": "1l",
+    "image": "https://images.openfoodfacts.org/images/products/731/204/018/1001/front_de.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7312040181001"
    },
    {
-    "score": 1,
-    "code": "7312040350070",
-    "name": "Absolut raspberri",
-    "image": "https://images.openfoodfacts.org/images/products/731/204/035/0070/front_fr.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7312040350070"
-   },
-   {
-    "score": 0.4,
-    "code": "7312040040759",
-    "name": "Raspberri",
-    "brands": "Absolut, The Absolut Company Aktiebolag",
+    "score": 0.3,
+    "code": "0835229000605",
+    "name": "Vodka",
+    "brands": "Absolut",
     "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/731/204/004/0759/front_es.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/7312040040759"
+    "image": "https://images.openfoodfacts.org/images/products/083/522/900/0605/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0835229000605"
+   },
+   {
+    "score": 0.3,
+    "code": "7312040553150",
+    "name": "",
+    "brands": "Absolut",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/731/204/055/3150/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7312040553150"
    }
-  ],
-  "error": "fetch failed"
+  ]
  },
  "jameson-black-barrel-750": {
-  "query": "Jameson Black Barrel",
+  "v": 2,
   "product": "Whiskey Jameson Black Barrel 750 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.333,
+    "code": "0080432500170",
+    "name": "Whisky",
+    "brands": "Jameson",
+    "quantity": "750 ml",
+    "image": "https://images.openfoodfacts.org/images/products/008/043/250/0170/front_en.8.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0080432500170"
+   },
+   {
+    "score": 0.2,
+    "code": "5011007024727",
+    "name": "Whiskey",
+    "brands": "Jameson",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/501/100/702/4727/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5011007024727"
+   },
+   {
+    "score": 0.086,
+    "code": "9300727019165",
+    "name": "Dry Ginger Ale & Lime",
+    "brands": "Jameson",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/930/072/701/9165/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9300727019165"
+   }
+  ]
  },
  "beefeater-1l": {
-  "query": "Beefeater London Dry",
+  "v": 2,
   "product": "Gin Beefeater London Dry 1 L",
   "candidates": [
    {
-    "score": 1,
-    "code": "5000329002278",
-    "name": "London Dry Gin",
-    "brands": "Beefeater",
-    "quantity": "1 l",
-    "image": "https://images.openfoodfacts.org/images/products/500/032/900/2278/front_en.17.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/5000329002278"
-   },
-   {
-    "score": 1,
+    "score": 0.6,
     "code": "5000329000809",
     "name": "London dry gin",
     "brands": "Beefeater",
@@ -1184,7 +2491,50 @@
     "link": "https://world.openfoodfacts.org/product/5000329000809"
    },
    {
-    "score": 1,
+    "score": 0.6,
+    "code": "5000329002216",
+    "name": "London Dry Gin",
+    "brands": "Beefeater",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/500/032/900/2216/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5000329002216"
+   },
+   {
+    "score": 0.4,
+    "code": "5000299618981",
+    "name": "London",
+    "brands": "Beefeater",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/500/029/961/8981/front_en.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5000299618981"
+   }
+  ],
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/500/032/900/0809/front_en.7.400.jpg"
+ },
+ "beefeater-pink-750": {
+  "v": 2,
+  "product": "Gin Beefeater Pink Strawberry 750 ml",
+  "candidates": [
+   {
+    "score": 0.15,
+    "code": "5000299618981",
+    "name": "London",
+    "brands": "Beefeater",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/500/029/961/8981/front_en.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5000299618981"
+   },
+   {
+    "score": 0.12,
+    "code": "5000329000809",
+    "name": "London dry gin",
+    "brands": "Beefeater",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/500/032/900/0809/front_en.7.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5000329000809"
+   },
+   {
+    "score": 0.12,
     "code": "5000329002216",
     "name": "London Dry Gin",
     "brands": "Beefeater",
@@ -1192,167 +2542,107 @@
     "image": "https://images.openfoodfacts.org/images/products/500/032/900/2216/front_fr.3.400.jpg",
     "link": "https://world.openfoodfacts.org/product/5000329002216"
    }
-  ],
-  "error": "fetch failed"
- },
- "beefeater-pink-750": {
-  "query": "Beefeater Pink Strawberry",
-  "product": "Gin Beefeater Pink Strawberry 750 ml",
-  "candidates": [
-   {
-    "score": 0.3,
-    "code": "5000299605950",
-    "name": "Pink Strawberry",
-    "brands": "Beefeater",
-    "quantity": "70 cl",
-    "image": "https://images.openfoodfacts.org/images/products/500/029/960/5950/front_en.16.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/5000299605950"
-   }
   ]
  },
  "malibu-750": {
-  "query": "Malibu Coco",
+  "v": 2,
   "product": "Licor Malibu Coco 750 ml",
-  "candidates": [
-   {
-    "score": 0.3,
-    "code": "8410024700046",
-    "name": "Malibu coco",
-    "brands": "Malibu",
-    "quantity": "1 l.",
-    "image": "https://images.openfoodfacts.org/images/products/841/002/470/0046/front_fr.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/8410024700046"
-   },
-   {
-    "score": 0.2,
-    "code": "3163937201678",
-    "name": "Malibu Coco",
-    "brands": "Malibu, Ricard",
-    "quantity": "70 cl",
-    "image": "https://images.openfoodfacts.org/images/products/316/393/720/1678/front_fr.7.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/3163937201678"
-   },
-   {
-    "score": 0.075,
-    "code": "4005971395892",
-    "name": "Malibu rum Cocos",
-    "brands": "Malibu",
-    "quantity": "700ml",
-    "image": "https://images.openfoodfacts.org/images/products/400/597/139/5892/front_de.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/4005971395892"
-   }
-  ]
+  "candidates": []
  },
  "dewars-white-label-1l": {
-  "query": "Dewar's White Label",
+  "v": 2,
   "product": "Whisky Dewar's White Label 1 L",
-  "candidates": [
-   {
-    "score": 0.5,
-    "code": "5000277001200",
-    "name": "White Label Dewar´s Whisky 40% 1 Litre",
-    "brands": "DEWAR'S",
-    "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/500/027/700/1200/front_fr.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/5000277001200"
-   },
-   {
-    "score": 0.18,
-    "code": "5000277000906",
-    "name": "Dewar's White Label",
-    "brands": "John Dewar & Sons",
-    "quantity": "700 ml",
-    "image": "https://images.openfoodfacts.org/images/products/500/027/700/0906/front_en.15.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/5000277000906"
-   }
-  ],
-  "error": "fetch failed"
+  "candidates": []
  },
  "jack-daniels-1l": {
-  "query": "Jack Daniel's Old No. 7",
+  "v": 2,
   "product": "Whiskey Jack Daniel's Old No. 7 1 L",
   "candidates": [
    {
-    "score": 1,
-    "code": "0082184090442",
-    "name": "Old No. 7",
-    "brands": "Jack Daniel's, Old No. 7",
-    "quantity": "1 l",
-    "image": "https://images.openfoodfacts.org/images/products/008/218/409/0442/front_en.10.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0082184090442"
-   },
-   {
-    "score": 1,
-    "code": "0082184090008",
-    "name": "Whiskey",
-    "brands": "Jack Daniel's, Old No. 7",
-    "quantity": "",
-    "image": "https://images.openfoodfacts.org/images/products/008/218/409/0008/front_en.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/0082184090008"
-   },
-   {
-    "score": 0.833,
+    "score": 0.5,
     "code": "0082184090510",
     "name": "Jack daniels",
     "brands": "Jack Daniel's, Old No. 7",
     "quantity": "",
     "image": "https://images.openfoodfacts.org/images/products/008/218/409/0510/front_fr.3.400.jpg",
     "link": "https://world.openfoodfacts.org/product/0082184090510"
+   },
+   {
+    "score": 0.3,
+    "code": "0810020935530",
+    "name": "RECAN JACK DANIEL'S Old No.7 BRAND Energ Fal Catal",
+    "brands": "Jack Daniel's",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/081/002/093/5530/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0810020935530"
+   },
+   {
+    "score": 0.24,
+    "code": "5099873045114",
+    "name": "",
+    "brands": "Jack Daniel's",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/509/987/304/5114/front_fr.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5099873045114"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/008/218/409/0510/front_fr.3.400.jpg"
  },
  "woodford-reserve-double-oaked-750": {
-  "query": "Woodford Reserve Double Oaked",
+  "v": 2,
   "product": "Bourbon Woodford Reserve Double Oaked 750 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0.057,
+    "code": "5099873009505",
+    "name": "Kentucky Straight Rye Whiskey",
+    "brands": "Woodford Reserve",
+    "quantity": "700ml",
+    "image": "https://images.openfoodfacts.org/images/products/509/987/300/9505/front_de.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5099873009505"
+   }
+  ]
  },
  "campari-998": {
-  "query": "Campari",
+  "v": 2,
   "product": "Aperitivo Campari 998 ml",
   "candidates": [
    {
-    "score": 1,
-    "code": "8000040002028",
-    "name": "Campari",
-    "brands": "Campari",
-    "quantity": "1pcs",
-    "image": "https://images.openfoodfacts.org/images/products/800/004/000/2028/front_de.4.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/8000040002028"
-   },
-   {
-    "score": 1,
+    "score": 0.6,
     "code": "8000040040808",
     "name": "Campari",
     "brands": "Campari",
+    "quantity": "",
     "image": "https://images.openfoodfacts.org/images/products/800/004/004/0808/front_it.3.400.jpg",
     "link": "https://world.openfoodfacts.org/product/8000040040808"
    },
    {
-    "score": 0.5,
-    "code": "8000040040815",
-    "name": "Camparisoda",
+    "score": 0.35,
+    "code": "7791200000640",
+    "name": "Bitter",
     "brands": "Campari",
-    "quantity": "5pcs",
-    "image": "https://images.openfoodfacts.org/images/products/800/004/004/0815/front_fr.11.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/8000040040815"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/779/120/000/0640/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7791200000640"
+   },
+   {
+    "score": 0.2,
+    "code": "3057770000508",
+    "name": "Campari",
+    "brands": "Campari",
+    "quantity": "70 cL",
+    "image": "https://images.openfoodfacts.org/images/products/305/777/000/0508/front_en.5.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/3057770000508"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/800/004/004/0808/front_it.3.400.jpg"
  },
  "wild-turkey-101-1l": {
-  "query": "Wild Turkey 101",
+  "v": 2,
   "product": "Bourbon Wild Turkey 101 1 L",
   "candidates": [
    {
-    "score": 0.5,
-    "code": "9343496000613",
-    "name": "Wild Turkey 101 premium blend & cola bourbon",
-    "image": "https://images.openfoodfacts.org/images/products/934/349/600/0613/front_en.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/9343496000613"
-   },
-   {
-    "score": 0.429,
+    "score": 0.257,
     "code": "8000040500081",
     "name": "101 Kentucky Bourbon Whiskey",
     "brands": "Davide Campari-Milano N.V., Wild Turkey",
@@ -1361,44 +2651,98 @@
     "link": "https://world.openfoodfacts.org/product/8000040500081"
    },
    {
-    "score": 0.18,
-    "code": "9343496000620",
-    "name": "WILD TURKEY&COLA 101 4*375ML",
+    "score": 0.24,
+    "code": "0721059897501",
+    "name": "Kentucky Straight Bourbon Whiskey",
     "brands": "Wild Turkey",
-    "quantity": "PACK4",
-    "image": "https://images.openfoodfacts.org/images/products/934/349/600/0620/front_en.3.400.jpg",
-    "link": "https://world.openfoodfacts.org/product/9343496000620"
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/072/105/989/7501/front_en.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0721059897501"
+   },
+   {
+    "score": 0.24,
+    "code": "9343496002297",
+    "name": "Wild Turkey and Cola",
+    "brands": "Wild Turkey",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/934/349/600/2297/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9343496002297"
    }
-  ],
-  "error": "fetch failed"
+  ]
  },
  "wild-turkey-american-honey-750": {
-  "query": "Wild Turkey American Honey",
+  "v": 2,
   "product": "Licor Wild Turkey American Honey 750 ml",
   "candidates": [
    {
-    "score": 0.3,
+    "score": 0.2,
+    "code": "0721059897501",
+    "name": "Kentucky Straight Bourbon Whiskey",
+    "brands": "Wild Turkey",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/072/105/989/7501/front_en.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/0721059897501"
+   },
+   {
+    "score": 0.2,
     "code": "0721059815000",
     "name": "American Honey",
     "brands": "Wild Turkey",
     "quantity": "50 mL",
     "image": "https://images.openfoodfacts.org/images/products/072/105/981/5000/front_en.3.400.jpg",
     "link": "https://world.openfoodfacts.org/product/0721059815000"
+   },
+   {
+    "score": 0.2,
+    "code": "9343496002297",
+    "name": "Wild Turkey and Cola",
+    "brands": "Wild Turkey",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/934/349/600/2297/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/9343496002297"
    }
   ]
  },
  "espumante-ulian-blanc-de-blanc-750-ml": {
-  "query": "Espumante Ulian Blanc de Blanc 750 ml",
+  "v": 2,
   "product": "Espumante Ulian Blanc de Blanc 750 ml 750 ml",
   "candidates": []
  },
  "taca-de-gin-gordons-600-ml": {
-  "query": "Gordon's TAÇA DE  Gordons 600 ml",
+  "v": 2,
   "product": "TAÇA DE GIN Gordons 600 ml 600 ml",
-  "candidates": []
+  "candidates": [
+   {
+    "score": 0,
+    "code": "5000289929981",
+    "name": "Premium PINK Distilled Gin",
+    "brands": "Gordon's",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/500/028/992/9981/front_en.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5000289929981"
+   },
+   {
+    "score": 0,
+    "code": "5000289925051",
+    "name": "Gordon's London Dry Gin Tonic",
+    "brands": "Gordon's",
+    "quantity": "250 ml",
+    "image": "https://images.openfoodfacts.org/images/products/500/028/992/5051/front_en.19.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5000289925051"
+   },
+   {
+    "score": 0,
+    "code": "5000289020107",
+    "name": "London dry gin",
+    "brands": "Gordon's",
+    "quantity": "5cl",
+    "image": "https://images.openfoodfacts.org/images/products/500/028/902/0107/front_it.3.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/5000289020107"
+   }
+  ]
  },
  "biscoito-amanteigado-santa-edwiges-150g": {
-  "query": "Biscoito Amanteigado Santa Edwiges 150g",
+  "v": 2,
   "product": "Biscoito Amanteigado Santa Edwiges 150g ",
   "candidates": [
    {
@@ -1409,42 +2753,51 @@
     "quantity": "150g",
     "image": "https://images.openfoodfacts.org/images/products/789/606/420/9113/front_pt.4.400.jpg",
     "link": "https://world.openfoodfacts.org/product/7896064209113"
+   },
+   {
+    "score": 0.3,
+    "code": "7896064205207",
+    "name": "BISC PEPPA 100G SANTA EDWIGES",
+    "brands": "",
+    "quantity": "",
+    "image": "https://images.openfoodfacts.org/images/products/789/606/420/5207/front_en.6.400.jpg",
+    "link": "https://world.openfoodfacts.org/product/7896064205207"
    }
   ],
-  "error": "fetch failed"
+  "error": "UND_ERR_CONNECT_TIMEOUT https://world.openfoodfacts.org/images/products/789/606/420/9113/front_pt.4.400.jpg"
  },
  "castanha-do-para-akira150g": {
-  "query": "Castanha do Pará Akira150g",
+  "v": 2,
   "product": "Castanha do Pará Akira150g ",
   "candidates": []
  },
  "caixa-croco-vinho-kraft-para-2-garrafas": {
-  "query": "Caixa Croco Vinho Kraft Para 2 Garrafas",
+  "v": 2,
   "product": "Caixa Croco Vinho Kraft Para 2 Garrafas ",
   "candidates": []
  },
  "sacola-cromus-preta-vinho": {
-  "query": "Sacola Cromus Preta Vinho",
+  "v": 2,
   "product": "Sacola Cromus Preta Vinho ",
   "candidates": []
  },
  "vinho-cordero-con-piel-de-lobo-torrontes-750-ml": {
-  "query": "Vinho Cordero Con Piel de Lobo Torrontes 750 ml",
+  "v": 2,
   "product": "Vinho Cordero Con Piel de Lobo Torrontes 750 ml 750 ml",
   "candidates": []
  },
  "vinho-dv-catena-malbec-750-ml": {
-  "query": "Vinho DV Catena Malbec 750 ml",
+  "v": 2,
   "product": "Vinho DV Catena Malbec 750 ml 750 ml",
   "candidates": []
  },
  "vinho-licoroso-dona-ermelinda-moscatel-750-ml": {
-  "query": "Vinho Licoroso Dona Ermelinda Moscatel 750 ml",
+  "v": 2,
   "product": "Vinho Licoroso Dona Ermelinda Moscatel 750 ml 750 ml",
   "candidates": []
  },
  "vinho-san-marzano-f-negroamaro-tinto-750-ml": {
-  "query": "Vinho San Marzano F Negroamaro Tinto 750 ml",
+  "v": 2,
   "product": "Vinho San Marzano F Negroamaro Tinto 750 ml 750 ml",
   "candidates": []
  }
