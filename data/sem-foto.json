@@ -1,0 +1,728 @@
+[
+{
+"slug": "skol-lata-269",
+"name": "Cerveja Skol Pilsen Lata",
+"vol": "269 ml",
+"brand": "Skol"
+},
+{
+"slug": "skol-lata-350",
+"name": "Cerveja Skol Pilsen Lata",
+"vol": "350 ml",
+"brand": "Skol"
+},
+{
+"slug": "skol-lata-473",
+"name": "Cerveja Skol Pilsen Latão",
+"vol": "473 ml",
+"brand": "Skol"
+},
+{
+"slug": "skol-garrafa-600",
+"name": "Cerveja Skol Pilsen Garrafa",
+"vol": "600 ml",
+"brand": "Skol"
+},
+{
+"slug": "skol-litrao-1l",
+"name": "Cerveja Skol Pilsen Litrão",
+"vol": "1 L",
+"brand": "Skol"
+},
+{
+"slug": "brahma-chopp-lata-269",
+"name": "Cerveja Brahma Chopp Lata",
+"vol": "269 ml",
+"brand": "Brahma"
+},
+{
+"slug": "brahma-chopp-lata-350",
+"name": "Cerveja Brahma Chopp Lata",
+"vol": "350 ml",
+"brand": "Brahma"
+},
+{
+"slug": "brahma-chopp-lata-473",
+"name": "Cerveja Brahma Chopp Latão",
+"vol": "473 ml",
+"brand": "Brahma"
+},
+{
+"slug": "brahma-chopp-garrafa-600",
+"name": "Cerveja Brahma Chopp Garrafa",
+"vol": "600 ml",
+"brand": "Brahma"
+},
+{
+"slug": "brahma-chopp-litrao-1l",
+"name": "Cerveja Brahma Chopp Litrão",
+"vol": "1 L",
+"brand": "Brahma"
+},
+{
+"slug": "brahma-duplo-malte-lata-350",
+"name": "Cerveja Brahma Duplo Malte Lata",
+"vol": "350 ml",
+"brand": "Brahma"
+},
+{
+"slug": "brahma-duplo-malte-lata-473",
+"name": "Cerveja Brahma Duplo Malte Latão",
+"vol": "473 ml",
+"brand": "Brahma"
+},
+{
+"slug": "brahma-zero-lata-350",
+"name": "Cerveja Brahma Zero Álcool Lata",
+"vol": "350 ml",
+"brand": "Brahma"
+},
+{
+"slug": "antarctica-pilsen-lata-269",
+"name": "Cerveja Antarctica Pilsen Lata",
+"vol": "269 ml",
+"brand": "Antarctica"
+},
+{
+"slug": "antarctica-pilsen-lata-350",
+"name": "Cerveja Antarctica Pilsen Lata",
+"vol": "350 ml",
+"brand": "Antarctica"
+},
+{
+"slug": "antarctica-pilsen-lata-473",
+"name": "Cerveja Antarctica Pilsen Latão",
+"vol": "473 ml",
+"brand": "Antarctica"
+},
+{
+"slug": "antarctica-pilsen-garrafa-600",
+"name": "Cerveja Antarctica Pilsen Garrafa",
+"vol": "600 ml",
+"brand": "Antarctica"
+},
+{
+"slug": "antarctica-pilsen-litrao-1l",
+"name": "Cerveja Antarctica Pilsen Litrão",
+"vol": "1 L",
+"brand": "Antarctica"
+},
+{
+"slug": "original-lata-269",
+"name": "Cerveja Original Lata",
+"vol": "269 ml",
+"brand": "Original"
+},
+{
+"slug": "original-lata-350",
+"name": "Cerveja Original Lata",
+"vol": "350 ml",
+"brand": "Original"
+},
+{
+"slug": "original-lata-473",
+"name": "Cerveja Original Latão",
+"vol": "473 ml",
+"brand": "Original"
+},
+{
+"slug": "original-garrafa-600",
+"name": "Cerveja Original Garrafa",
+"vol": "600 ml",
+"brand": "Original"
+},
+{
+"slug": "corona-lata-350",
+"name": "Cerveja Corona Extra Lata",
+"vol": "350 ml",
+"brand": "Corona"
+},
+{
+"slug": "corona-cero-long-neck-330",
+"name": "Cerveja Corona Cero Sem Álcool Long Neck",
+"vol": "330 ml",
+"brand": "Corona"
+},
+{
+"slug": "stella-artois-lata-350",
+"name": "Cerveja Stella Artois Lata",
+"vol": "350 ml",
+"brand": "Stella Artois"
+},
+{
+"slug": "stella-artois-pure-gold-long-neck-330",
+"name": "Cerveja Stella Artois Pure Gold Sem Glúten Long Neck",
+"vol": "330 ml",
+"brand": "Stella Artois"
+},
+{
+"slug": "budweiser-lata-350",
+"name": "Cerveja Budweiser Lata",
+"vol": "350 ml",
+"brand": "Budweiser"
+},
+{
+"slug": "budweiser-lata-473",
+"name": "Cerveja Budweiser Latão",
+"vol": "473 ml",
+"brand": "Budweiser"
+},
+{
+"slug": "budweiser-garrafa-600",
+"name": "Cerveja Budweiser Garrafa",
+"vol": "600 ml",
+"brand": "Budweiser"
+},
+{
+"slug": "budweiser-zero-lata-350",
+"name": "Cerveja Budweiser Zero Álcool Lata",
+"vol": "350 ml",
+"brand": "Budweiser"
+},
+{
+"slug": "beats-senses-lata-269",
+"name": "Beats Senses Lata",
+"vol": "269 ml",
+"brand": "Beats"
+},
+{
+"slug": "beats-gt-lata-269",
+"name": "Beats GT Gin e Tônica Lata",
+"vol": "269 ml",
+"brand": "Beats"
+},
+{
+"slug": "beats-red-mix-lata-269",
+"name": "Beats Red Mix Lata",
+"vol": "269 ml",
+"brand": "Beats"
+},
+{
+"slug": "beats-tropical-lata-269",
+"name": "Beats Tropical Lata",
+"vol": "269 ml",
+"brand": "Beats"
+},
+{
+"slug": "guarana-antarctica-1l",
+"name": "Refrigerante Guaraná Antarctica",
+"vol": "1 L",
+"brand": "Guaraná Antarctica"
+},
+{
+"slug": "guarana-antarctica-zero-lata-350",
+"name": "Refrigerante Guaraná Antarctica Zero Lata",
+"vol": "350 ml",
+"brand": "Guaraná Antarctica"
+},
+{
+"slug": "red-bull-250",
+"name": "Energético Red Bull Energy Drink",
+"vol": "250 ml",
+"brand": "Red Bull"
+},
+{
+"slug": "red-bull-355",
+"name": "Energético Red Bull Energy Drink",
+"vol": "355 ml",
+"brand": "Red Bull"
+},
+{
+"slug": "red-bull-473",
+"name": "Energético Red Bull Energy Drink",
+"vol": "473 ml",
+"brand": "Red Bull"
+},
+{
+"slug": "red-bull-sugarfree-250",
+"name": "Energético Red Bull Sugarfree",
+"vol": "250 ml",
+"brand": "Red Bull"
+},
+{
+"slug": "heineken-lata-269",
+"name": "Cerveja Heineken Lata",
+"vol": "269 ml",
+"brand": "Heineken"
+},
+{
+"slug": "heineken-lata-350",
+"name": "Cerveja Heineken Lata",
+"vol": "350 ml",
+"brand": "Heineken"
+},
+{
+"slug": "heineken-long-neck-330",
+"name": "Cerveja Heineken Long Neck",
+"vol": "330 ml",
+"brand": "Heineken"
+},
+{
+"slug": "heineken-zero-long-neck-330",
+"name": "Cerveja Heineken 0.0 Sem Álcool Long Neck",
+"vol": "330 ml",
+"brand": "Heineken"
+},
+{
+"slug": "heineken-barril-5l",
+"name": "Cerveja Heineken Barril",
+"vol": "5 L",
+"brand": "Heineken"
+},
+{
+"slug": "amstel-lata-269",
+"name": "Cerveja Amstel Lager Lata",
+"vol": "269 ml",
+"brand": "Amstel"
+},
+{
+"slug": "amstel-lata-350",
+"name": "Cerveja Amstel Lager Lata",
+"vol": "350 ml",
+"brand": "Amstel"
+},
+{
+"slug": "amstel-lata-473",
+"name": "Cerveja Amstel Lager Latão",
+"vol": "473 ml",
+"brand": "Amstel"
+},
+{
+"slug": "amstel-garrafa-600",
+"name": "Cerveja Amstel Lager Garrafa",
+"vol": "600 ml",
+"brand": "Amstel"
+},
+{
+"slug": "tiger-lata-269",
+"name": "Cerveja Tiger Lata",
+"vol": "269 ml",
+"brand": "Tiger"
+},
+{
+"slug": "tiger-lata-350",
+"name": "Cerveja Tiger Lata",
+"vol": "350 ml",
+"brand": "Tiger"
+},
+{
+"slug": "sol-lata-350",
+"name": "Cerveja Sol Premium Lata",
+"vol": "350 ml",
+"brand": "Sol"
+},
+{
+"slug": "sol-long-neck-330",
+"name": "Cerveja Sol Premium Long Neck",
+"vol": "330 ml",
+"brand": "Sol"
+},
+{
+"slug": "lagunitas-ipa-lata-350",
+"name": "Cerveja Lagunitas IPA Lata",
+"vol": "350 ml",
+"brand": "Lagunitas"
+},
+{
+"slug": "lagunitas-ipa-long-neck-355",
+"name": "Cerveja Lagunitas IPA Long Neck",
+"vol": "355 ml",
+"brand": "Lagunitas"
+},
+{
+"slug": "devassa-lata-350",
+"name": "Cerveja Devassa Tropical Puro Malte Lata",
+"vol": "350 ml",
+"brand": "Devassa"
+},
+{
+"slug": "devassa-lata-473",
+"name": "Cerveja Devassa Tropical Puro Malte Latão",
+"vol": "473 ml",
+"brand": "Devassa"
+},
+{
+"slug": "devassa-garrafa-600",
+"name": "Cerveja Devassa Tropical Puro Malte Garrafa",
+"vol": "600 ml",
+"brand": "Devassa"
+},
+{
+"slug": "itaipava-lata-269",
+"name": "Cerveja Itaipava Pilsen Lata",
+"vol": "269 ml",
+"brand": "Itaipava"
+},
+{
+"slug": "itaipava-lata-350",
+"name": "Cerveja Itaipava Pilsen Lata",
+"vol": "350 ml",
+"brand": "Itaipava"
+},
+{
+"slug": "itaipava-lata-473",
+"name": "Cerveja Itaipava Pilsen Latão",
+"vol": "473 ml",
+"brand": "Itaipava"
+},
+{
+"slug": "itaipava-garrafa-600",
+"name": "Cerveja Itaipava Pilsen Garrafa",
+"vol": "600 ml",
+"brand": "Itaipava"
+},
+{
+"slug": "itaipava-litrao-1l",
+"name": "Cerveja Itaipava Pilsen Litrão",
+"vol": "1 L",
+"brand": "Itaipava"
+},
+{
+"slug": "itaipava-100-malte-lata-350",
+"name": "Cerveja Itaipava 100% Malte Lata",
+"vol": "350 ml",
+"brand": "Itaipava"
+},
+{
+"slug": "crystal-lata-269",
+"name": "Cerveja Crystal Pilsen Lata",
+"vol": "269 ml",
+"brand": "Crystal"
+},
+{
+"slug": "crystal-lata-350",
+"name": "Cerveja Crystal Pilsen Lata",
+"vol": "350 ml",
+"brand": "Crystal"
+},
+{
+"slug": "crystal-lata-473",
+"name": "Cerveja Crystal Pilsen Latão",
+"vol": "473 ml",
+"brand": "Crystal"
+},
+{
+"slug": "petra-lata-350",
+"name": "Cerveja Petra Puro Malte Lata",
+"vol": "350 ml",
+"brand": "Petra"
+},
+{
+"slug": "petra-lata-473",
+"name": "Cerveja Petra Puro Malte Latão",
+"vol": "473 ml",
+"brand": "Petra"
+},
+{
+"slug": "petra-long-neck-355",
+"name": "Cerveja Petra Puro Malte Long Neck",
+"vol": "355 ml",
+"brand": "Petra"
+},
+{
+"slug": "lokal-lata-350",
+"name": "Cerveja Lokal Pilsen Lata",
+"vol": "350 ml",
+"brand": "Lokal"
+},
+{
+"slug": "black-princess-gold-600",
+"name": "Cerveja Black Princess Gold Garrafa",
+"vol": "600 ml",
+"brand": "Black Princess"
+},
+{
+"slug": "black-princess-dark-600",
+"name": "Cerveja Black Princess Dark American Lager Garrafa",
+"vol": "600 ml",
+"brand": "Black Princess"
+},
+{
+"slug": "black-princess-lets-hop-ipa-600",
+"name": "Cerveja Black Princess Let's Hop IPA Garrafa",
+"vol": "600 ml",
+"brand": "Black Princess"
+},
+{
+"slug": "tnt-lata-269",
+"name": "Energético TNT Energy Drink Lata",
+"vol": "269 ml",
+"brand": "TNT Energy Drink"
+},
+{
+"slug": "tnt-lata-473",
+"name": "Energético TNT Energy Drink Latão",
+"vol": "473 ml",
+"brand": "TNT Energy Drink"
+},
+{
+"slug": "tnt-sugar-free-lata-269",
+"name": "Energético TNT Sugar Free Lata",
+"vol": "269 ml",
+"brand": "TNT Energy Drink"
+},
+{
+"slug": "estrella-galicia-long-neck-330",
+"name": "Cerveja Estrella Galicia Long Neck",
+"vol": "330 ml",
+"brand": "Estrella Galicia"
+},
+{
+"slug": "estrella-galicia-garrafa-600",
+"name": "Cerveja Estrella Galicia Garrafa",
+"vol": "600 ml",
+"brand": "Estrella Galicia"
+},
+{
+"slug": "therezopolis-gold-long-neck-355",
+"name": "Cerveja Therezópolis Gold Long Neck",
+"vol": "355 ml",
+"brand": "Therezópolis"
+},
+{
+"slug": "therezopolis-jade-ipa-long-neck-355",
+"name": "Cerveja Therezópolis Jade IPA Long Neck",
+"vol": "355 ml",
+"brand": "Therezópolis"
+},
+{
+"slug": "therezopolis-session-ipa-lata-350",
+"name": "Cerveja Therezópolis Session IPA Lata",
+"vol": "350 ml",
+"brand": "Therezópolis"
+},
+{
+"slug": "monster-energy-473",
+"name": "Energético Monster Energy Lata",
+"vol": "473 ml",
+"brand": "Monster Energy"
+},
+{
+"slug": "monster-ultra-473",
+"name": "Energético Monster Ultra Zero Açúcar Lata",
+"vol": "473 ml",
+"brand": "Monster Energy"
+},
+{
+"slug": "monster-pacific-punch-473",
+"name": "Energético Monster Pacific Punch Lata",
+"vol": "473 ml",
+"brand": "Monster Energy"
+},
+{
+"slug": "coca-cola-lata-350",
+"name": "Refrigerante Coca-Cola Lata",
+"vol": "350 ml",
+"brand": "Coca-Cola"
+},
+{
+"slug": "coca-cola-600",
+"name": "Refrigerante Coca-Cola",
+"vol": "600 ml",
+"brand": "Coca-Cola"
+},
+{
+"slug": "fanta-laranja-lata-350",
+"name": "Refrigerante Fanta Laranja Lata",
+"vol": "350 ml",
+"brand": "Fanta"
+},
+{
+"slug": "sprite-lata-350",
+"name": "Refrigerante Sprite Lata",
+"vol": "350 ml",
+"brand": "Sprite"
+},
+{
+"slug": "sprite-2l",
+"name": "Refrigerante Sprite",
+"vol": "2 L",
+"brand": "Sprite"
+},
+{
+"slug": "kuat-2l",
+"name": "Refrigerante Kuat Guaraná",
+"vol": "2 L",
+"brand": "Kuat"
+},
+{
+"slug": "schweppes-tonica-lata-350",
+"name": "Água Tônica Schweppes Lata",
+"vol": "350 ml",
+"brand": "Schweppes"
+},
+{
+"slug": "agua-crystal-sem-gas-500",
+"name": "Água Mineral Crystal Sem Gás",
+"vol": "500 ml",
+"brand": "Água Crystal"
+},
+{
+"slug": "agua-crystal-com-gas-500",
+"name": "Água Mineral Crystal Com Gás",
+"vol": "500 ml",
+"brand": "Água Crystal"
+},
+{
+"slug": "buchanans-master-750",
+"name": "Whisky Buchanan's Master",
+"vol": "750 ml",
+"brand": "Buchanan's"
+},
+{
+"slug": "old-parr-silver-1l",
+"name": "Whisky Old Parr Silver",
+"vol": "1 L",
+"brand": "Old Parr"
+},
+{
+"slug": "smirnoff-green-apple-998",
+"name": "Vodka Smirnoff Green Apple",
+"vol": "998 ml",
+"brand": "Smirnoff"
+},
+{
+"slug": "absolut-750",
+"name": "Vodka Absolut",
+"vol": "750 ml",
+"brand": "Absolut"
+},
+{
+"slug": "absolut-citron-1l",
+"name": "Vodka Absolut Citron",
+"vol": "1 L",
+"brand": "Absolut"
+},
+{
+"slug": "absolut-vanilia-1l",
+"name": "Vodka Absolut Vanilia",
+"vol": "1 L",
+"brand": "Absolut"
+},
+{
+"slug": "absolut-raspberri-1l",
+"name": "Vodka Absolut Raspberri",
+"vol": "1 L",
+"brand": "Absolut"
+},
+{
+"slug": "jameson-black-barrel-750",
+"name": "Whiskey Jameson Black Barrel",
+"vol": "750 ml",
+"brand": "Jameson"
+},
+{
+"slug": "beefeater-1l",
+"name": "Gin Beefeater London Dry",
+"vol": "1 L",
+"brand": "Beefeater"
+},
+{
+"slug": "beefeater-pink-750",
+"name": "Gin Beefeater Pink Strawberry",
+"vol": "750 ml",
+"brand": "Beefeater"
+},
+{
+"slug": "malibu-750",
+"name": "Licor Malibu Coco",
+"vol": "750 ml",
+"brand": "Malibu"
+},
+{
+"slug": "dewars-white-label-1l",
+"name": "Whisky Dewar's White Label",
+"vol": "1 L",
+"brand": "Dewar's"
+},
+{
+"slug": "jack-daniels-1l",
+"name": "Whiskey Jack Daniel's Old No. 7",
+"vol": "1 L",
+"brand": "Jack Daniel's"
+},
+{
+"slug": "woodford-reserve-double-oaked-750",
+"name": "Bourbon Woodford Reserve Double Oaked",
+"vol": "750 ml",
+"brand": "Woodford Reserve"
+},
+{
+"slug": "campari-998",
+"name": "Aperitivo Campari",
+"vol": "998 ml",
+"brand": "Campari"
+},
+{
+"slug": "wild-turkey-101-1l",
+"name": "Bourbon Wild Turkey 101",
+"vol": "1 L",
+"brand": "Wild Turkey"
+},
+{
+"slug": "wild-turkey-american-honey-750",
+"name": "Licor Wild Turkey American Honey",
+"vol": "750 ml",
+"brand": "Wild Turkey"
+},
+{
+"slug": "espumante-ulian-blanc-de-blanc-750-ml",
+"name": "Espumante Ulian Blanc de Blanc 750 ml",
+"vol": "750 ml",
+"brand": ""
+},
+{
+"slug": "taca-de-gin-gordons-600-ml",
+"name": "TAÇA DE GIN Gordons 600 ml",
+"vol": "600 ml",
+"brand": "Gordon's"
+},
+{
+"slug": "biscoito-amanteigado-santa-edwiges-150g",
+"name": "Biscoito Amanteigado Santa Edwiges 150g",
+"vol": "",
+"brand": ""
+},
+{
+"slug": "castanha-do-para-akira150g",
+"name": "Castanha do Pará Akira150g",
+"vol": "",
+"brand": ""
+},
+{
+"slug": "caixa-croco-vinho-kraft-para-2-garrafas",
+"name": "Caixa Croco Vinho Kraft Para 2 Garrafas",
+"vol": "",
+"brand": ""
+},
+{
+"slug": "sacola-cromus-preta-vinho",
+"name": "Sacola Cromus Preta Vinho",
+"vol": "",
+"brand": ""
+},
+{
+"slug": "vinho-cordero-con-piel-de-lobo-torrontes-750-ml",
+"name": "Vinho Cordero Con Piel de Lobo Torrontes 750 ml",
+"vol": "750 ml",
+"brand": ""
+},
+{
+"slug": "vinho-dv-catena-malbec-750-ml",
+"name": "Vinho DV Catena Malbec 750 ml",
+"vol": "750 ml",
+"brand": ""
+},
+{
+"slug": "vinho-licoroso-dona-ermelinda-moscatel-750-ml",
+"name": "Vinho Licoroso Dona Ermelinda Moscatel 750 ml",
+"vol": "750 ml",
+"brand": ""
+},
+{
+"slug": "vinho-san-marzano-f-negroamaro-tinto-750-ml",
+"name": "Vinho San Marzano F Negroamaro Tinto 750 ml",
+"vol": "750 ml",
+"brand": ""
+}
+]

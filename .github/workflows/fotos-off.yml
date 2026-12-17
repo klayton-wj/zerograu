@@ -1,0 +1,26 @@
+# Procura fotos no Open Food Facts (licença livre) para os produtos sem foto: scripts/fotos-openfoodfacts.mjs.
+# Grava em data/off/ para revisão; nada vai direto para o site.
+name: fotos-off
+on:
+  push:
+    branches: [importar-fornecedores]
+    paths: [data/sem-foto.json, scripts/fotos-openfoodfacts.mjs, .github/workflows/fotos-off.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  off:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save --no-package-lock sharp@0.33.5
+      - run: node scripts/fotos-openfoodfacts.mjs
+      - name: Salvar no branch
+        run: |
+          git config user.name "zerograu-robo"; git config user.email "actions@users.noreply.github.com"
+          git add data/off
+          git commit -qm "dados: candidatas do Open Food Facts" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q origin importar-fornecedores && git push -q origin HEAD:importar-fornecedores && exit 0; sleep 7; done; exit 1
