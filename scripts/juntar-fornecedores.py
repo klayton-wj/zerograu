@@ -42,13 +42,18 @@ def volume(name):
 STOP = set("""cerveja cervejas whisky whiskey bourbon vodka gin cachaca rum tequila conhaque licor aperitivo vermouth vermute vinho
 vinhos espumante champagne energetico energetica refrigerante agua suco cha lata latao long neck garrafa garrafinha ml l lt lts litro
 litros un und unid unidade unidades pack sixpack fardo cx caixa com de do da e the s anos ano
-std standard tradicional natural classic classico nova novo""".split())
+std standard tradicional natural classic classico nova novo pilsen""".split())
+
+
+SINONIMO = {"ouro": "oro", "gordons": "gordon", "daniels": "daniel", "no7": "7", "n7": "7"}
 
 
 def tokens(name):
     t = re.sub(r"\d+(?:[.,]\d+)?\s*(ml|l|lt|lts|litros?)\b", " ", fold(name))
     t = re.sub(r"\b\d+\s*(unidades|unidade|unid|und|un|latas|garrafas)\b|\b(pack|caixa|fardo|sixpack)( com)? \d+\b", " ", t)  # tamanho do pack
-    return {w for w in re.findall(r"[a-z0-9]+", t) if w not in STOP and (len(w) > 1 or w.isdigit())}
+    t = re.sub(r"\b0[.,]0\s*%?", " ", t.replace("'", ""))  # gordon's = gordons; "0,0%" = sem álcool
+    words = (SINONIMO.get(w, w) for w in re.findall(r"[a-z0-9]+", t))
+    return {w for w in words if w not in STOP and (len(w) > 1 or w.isdigit())}
 
 
 def similar(a, b):
@@ -95,7 +100,7 @@ def secao(name, crumbs):
         if re.search(rx, text):
             return slug
     b = marca(name)  # "Pack Stella Artois Lata 269 ml": a seção da marca
-    if b and b in BRAND_SECS and len(BRAND_SECS[b]) == 1:
+    if b and volume(name)[1] and b in BRAND_SECS and len(BRAND_SECS[b]) == 1:
         return next(iter(BRAND_SECS[b]))
     ctx = fold(" ".join(crumbs or []))
     for slug, rx in SECAO:
@@ -178,8 +183,9 @@ def main():
             continue
         vol, ml = volume(name)
         tk = tokens(name)
-        br = marca(name)
-        if ml and any(similar(tk, t) >= 0.6 or (br and br == b and similar(tk, t) >= 0.5) for t, b in have.get(ml, [])):
+        # mesmo volume e nome quase igual, ou o nome do sócio é uma versão mais curta do nosso ("Pack Skol Lata 350" x
+        # "Cerveja Skol Pilsen Lata"; o pack de 12 já é a nossa caixa)
+        if ml and any(similar(tk, t) >= 0.6 or (tk and tk <= t and similar(tk, t) > 0) for t, b in have.get(ml, [])):
             ja_tem.append(name)
             continue  # a loja já tem
         sec = secao(name, p.get("breadcrumb"))

@@ -6,9 +6,14 @@ import { StoreHeader } from "@/components/store/store-header";
 import { StoreFooter, WhatsAppFloat } from "@/components/store/store-footer";
 import { CatalogView } from "@/components/store/catalog-view";
 import { StaticGrid } from "@/components/store/static-grid";
+import { brandOptions } from "@/lib/filters";
+
 import { buildProducts, SITE_URL } from "@/lib/catalog-build";
 import { DEMO_CATEGORIES, imageUrl, minPrice } from "@/lib/catalog";
 import { productTitle, SECTION_SEO, sectionHref } from "@/lib/seo";
+
+/** Quantos produtos vão no HTML da seção (o resto carrega na página): 900 vinhos no HTML deixavam a página com 8 MB. */
+const FIRST = 48;
 
 // Uma página de verdade para cada seção (/categoria/cervejas/): título, texto e todos os produtos
 // no HTML gerado no build, para o Google encontrar e indexar. Os filtros funcionam por cima, no navegador.
@@ -76,8 +81,8 @@ export default async function CategoriaPage({ params }: Props) {
         <p className="mt-3 max-w-3xl text-lg text-tinta-soft">
           {seo.intro} {products.length} {products.length === 1 ? "produto" : "produtos"}{cheapest ? `, a partir de ${(cheapest / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}` : ""}.
         </p>
-        <Suspense fallback={<StaticGrid products={products} />}>
-          <CatalogView basePath={sectionHref(slug)} categorySlug={slug} initial={products} />
+        <Suspense fallback={<StaticGrid products={products.slice(0, FIRST)} total={products.length} />}>
+          <CatalogView basePath={sectionHref(slug)} categorySlug={slug} initial={products.slice(0, FIRST)} brandChoices={brandOptions(products)} />
         </Suspense>
         <section className="mt-16 max-w-3xl" aria-labelledby="sobre-h">
           <h2 id="sobre-h" className="text-3xl">Sobre {cat.name.toLowerCase()} na Zero Grau</h2>
