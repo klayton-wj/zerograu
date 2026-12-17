@@ -1,7 +1,7 @@
 {
  "key": "zaidan",
  "base": "https://www.adegazaidan.com.br",
- "read_at": "2026-12-17T08:59:44.105Z",
+ "read_at": "2026-12-17T09:27:03.549Z",
  "products": [
   {
    "url": "https://www.adegazaidan.com.br/",
@@ -5569,15 +5569,15 @@
   },
   {
    "url": "https://www.adegazaidan.com.br/produtos/espumante-aurora-demi-sec-750-ml/",
-   "name": "Espumante Salton Prosecco 750ml",
-   "price": 35.7,
+   "name": "Espumante Aurora Moscatel Rose 750ml",
+   "price": 35,
    "available": true,
    "gtin": null,
-   "sku": "151",
-   "brand": "Salton",
+   "sku": "6111",
+   "brand": null,
    "category": null,
-   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/61memzoemkl-_ac_sl1500_-b52b0fa198d2227d7817637545392514-480-0.webp",
-   "description": "Descubra o Espumante Salton Prosecco 750ml, branco, fresco e equilibrado da Serra Gaúcha. Perfeito para momentos leves e harmonias delicadas.",
+   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/313091-espumante-aurora-moscatel-rose-750ml-1-24a5ca342995e8d59316970505667192-640-0-de8af43f37e41cc11f17563231846801-480-0.webp",
+   "description": "Descubra o Espumante Aurora Moscatel Rosé 750ml, doce e equilibrado, com aromas florais. Ideal para momentos especiais. Compre agora e aproveite!",
    "breadcrumb": null
   },
   {
@@ -6804,15 +6804,15 @@
   },
   {
    "url": "https://www.adegazaidan.com.br/produtos/cachaca-chico-mineiro-rotulo-cobre-700-ml/",
-   "name": "Cachaça Seleta do Verdão Palmeiras 700ml",
-   "price": 52,
+   "name": "Cachaça João Mendes Prata 970ml",
+   "price": 51.3,
    "available": true,
    "gtin": null,
-   "sku": "5038",
+   "sku": "1148",
    "brand": null,
    "category": null,
-   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/seleta-palmeiras-wl5ku2zlga-32583c4a3b9f29007017495831826588-480-0.webp",
-   "description": "Descubra a Cachaça Seleta do Verdão Palmeiras 700ml, envelhecida 2 anos em amburana, com aroma amadeirado e sabor adocicado. Aproveite e compre agora!",
+   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/cachaca-joao-mendes-prata-970ml-00657_1-a31e84cafe38922ca517286793655447-480-0.webp",
+   "description": "Experimente a Cachaça João Mendes Prata 970ml, com aromas doces e cítricos. Sabor licoroso e leve, perfeita para momentos especiais. Compre agora!",
    "breadcrumb": null
   },
   {
@@ -6895,15 +6895,15 @@
   },
   {
    "url": "https://www.adegazaidan.com.br/produtos/vinho-casillero-del-diablo-rose-reserva-750-ml/",
-   "name": "Vinho Cosecha Tarapacá Chardonnay 750ml",
+   "name": "Vinho Cosecha Tarapacá Carmenere 750ml",
    "price": 29.9,
    "available": true,
    "gtin": null,
-   "sku": "869",
+   "sku": "707",
    "brand": "Tarapacá",
    "category": null,
-   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/cosecha1-869af3f9ddc2ef081c16008638202441-480-0.webp",
-   "description": "Descubra o Vinho Tarapacá Chardonnay 750ml, branco fresco do Chile, com notas frutadas e acidez equilibrada. Ideal para frutos do mar. Compre já!",
+   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/carmenere11-ce740b0c915426fa4e15880193440064-480-0.webp",
+   "description": "Descubra o Vinho Cosecha Tarapacá Carmenere 750ml, tinto seco chileno com aromas de frutas vermelhas e especiarias. Ideal para harmonizar carnes e massas.",
    "breadcrumb": null
   },
   {
@@ -11120,15 +11120,15 @@
   },
   {
    "url": "https://www.adegazaidan.com.br/produtos/cerveja-serra-malte-600ml-retornavel/",
-   "name": "Cerveja Brahma Duplo Malte (Sem Retorno)",
-   "price": 9,
+   "name": "Cerveja Heineken 600ml (Retornável)",
+   "price": 9.45,
    "available": true,
    "gtin": null,
-   "sku": "11242",
-   "brand": "Brahma",
+   "sku": "276",
+   "brand": "Heineken",
    "category": null,
-   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/600ml1-492a423ae2656f310917686645507565-480-0.png",
-   "description": "Experimente a Cerveja Brahma Duplo Malte Sem Retorno, sabor premium e refrescante. Garanta a sua e aproveite momentos únicos!",
+   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/cerveja-heineken-600-ml1-b4723f8fa38b73d53b15676918580599-480-0.webp",
+   "description": "Confira o preço clicando aqui. Teor alcoólico 5,0% vol. Garrafa Heineken Retornavel. A Heineken é uma lager amarela dourada com 100% de malte de cevada e uma pequena, mas importante adição: a levedura A.",
    "breadcrumb": null
   },
   {
@@ -16710,15 +16710,15 @@
   },
   {
    "url": "https://www.adegazaidan.com.br/produtos/cachaca-matuta-cristal-prata-1l-93cm7/",
-   "name": "Cachaça Rainha Original 600ml",
-   "price": 45.5,
+   "name": "Cachaça Volúpia Tradicional 670ml",
+   "price": 64.5,
    "available": true,
    "gtin": null,
-   "sku": "6130",
+   "sku": "3433",
    "brand": null,
    "category": null,
-   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/71sevrhbswl-f8f43b18d8a003735517589902692315-480-0.webp",
-   "description": "Descubra a Cachaça Rainha Original 600ml, com 50% de álcool, aroma marcante e sabor doce. Ideal pura ou em coquetéis. Compre agora e aproveite!",
+   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/cachaca_volupia_tradicional_670ml_1_1_bfdc177b6dffccc9fd76d8c78ebcc2e5-f8205bef62fb9fc19517420660131595-480-0.webp",
+   "description": "Descubra a Cachaça Volúpia Tradicional 670ml, uma bebida genuinamente brasileira com 42% de teor alcoólico. Sabor e tradição que encantam! Compre agora!",
    "breadcrumb": null
   },
   {
@@ -18725,15 +18725,15 @@
   },
   {
    "url": "https://www.adegazaidan.com.br/produtos/coquetel-alcoolico-bob-pinga-975ml-890r0/",
-   "name": "Aperitivo Aperol 750ml",
-   "price": 48.9,
+   "name": "Catuaba Selvagem 900ml",
+   "price": 16.5,
    "available": true,
    "gtin": null,
-   "sku": "311",
+   "sku": "299",
    "brand": null,
    "category": null,
-   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/aperitivo-aperol-750-ml1-fba7a1882a52c8c7a115680344830362-480-0.webp",
-   "description": "Promoção Aperitivo Aperol 750ml. Clique aqui para consultar o preço do produto.",
+   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/catuaba-selvagem-1000-ml1-b837dc64f952ac053b15680341775910-480-0.webp",
+   "description": "Promoção Catuaba Selvagem 1L. Clique aqui para consultar o preço do produto.",
    "breadcrumb": null
   },
   {
@@ -19375,15 +19375,15 @@
   },
   {
    "url": "https://www.adegazaidan.com.br/produtos/energetico-red-bull-pomelo-edition-sugar-free-250ml-zz4qf/",
-   "name": "Energético Baly Energy Drink 2L",
-   "price": 10.9,
+   "name": "Energético Monster Energy Juice Mango Loco Lata 473ml",
+   "price": 9.6,
    "available": true,
    "gtin": null,
-   "sku": "5074",
+   "sku": "3446",
    "brand": null,
    "category": null,
-   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/88739-energetico-baly-energy-drink-2l-10d9394afd8ae7582217540735255590-480-0.webp",
-   "description": "O Energético Baly 2L oferece energia, foco e disposição com cafeína, taurina e vitaminas B. Ideal para o dia e a noite. Compre agora e aproveite!",
+   "image": "https://acdn-us.mitiendanube.com/stores/001/043/122/products/monser-mango-f59d0987520a9ad8c517420668008961-480-0.webp",
+   "description": "Desperte sua energia com o Monster Energy Juice Manga Loco! Sabor exótico de manga em lata de 473ml. Experimente agora e sinta a diferença!",
    "breadcrumb": null
   },
   {
