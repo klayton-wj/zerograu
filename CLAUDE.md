@@ -80,10 +80,12 @@ supabase/migrations/   0001 core · 0002 marketplaces · 0003 lucro/recompra · 
                        · 0014 financeiro (contas, DRE, fluxo, recorrência), buscas/visitas, product_performance, ai_reports
                        · 0015 lucro por função protegida · 0016 Produção sem dados pessoais de clientes
                        · 0017-0020 dados de demonstração (admin_seed_demo / admin_remove_demo_data, contas @demo.zerograu.invalid)
+                       · 0021 marcas: manufacturers (grupos, canal de compra) + brands + products.brand_id (leitura pública, escrita ADMIN)
 supabase/seed.sql      configurações iniciais (nome da loja, atacado mínimo, feriados)
-supabase/catalogo_zerograu.sql  GERADO por scripts/montar-demo.py: 11 seções, 93 produtos de DEMONSTRAÇÃO, unidade/caixa, atacado
-scripts/               montar-demo.py = catálogo de demonstração (seções, produtos, preços de referência, ilustrações SVG
-                       em public/produtos/, src/lib/catalogo-demo.json, src/lib/secoes.json e o SQL). O catálogo real virá
+supabase/catalogo_zerograu.sql  GERADO por scripts/montar-demo.py: 11 seções, fabricantes, 63 marcas, 210 produtos, unidade/caixa, atacado
+scripts/               catalogo_marcas.py = fabricantes, marcas, seções e produtos (com preço de referência);
+                       montar-demo.py gera dele as ilustrações SVG em public/produtos/, src/lib/catalogo-demo.json,
+                       src/lib/secoes.json, src/lib/marcas.json e o SQL. Produto novo: edite catalogo_marcas.py e rode o script. O catálogo real virá
                        da exportação do painel da Casa da Bebida (plataforma MKX): o site deles bloqueia robôs (Cloudflare
                        + robots.txt contra IA), então NÃO raspe o site; use o arquivo exportado.
 supabase/functions/    Edge Functions (Deno, arquivo único cada): ai-assistente (Gemini), frete e etiqueta (Melhor Envio),
@@ -108,14 +110,19 @@ docs/ARQUITETURA.md    fluxos, modelo de dados e plano de sprints
   gotas, cubos de gelo, floco do logo ao fundo, geada e névoa; segue mouse e rolagem; parada com "reduzir movimento";
   pausa fora da tela), selos, grade de seções (`lib/editorial.ts`), "Mais pedidos" (destaques),
   abas por seção (`CategoryShelf`), "Para festa, bar e revenda" (produtos com caixa), como funciona, conta e atacado.
-- Seções: Cervejas, Whisky, Vodka, Gin, Cachaça, Rum/tequila/conhaque, Licores e aperitivos, Vinhos e espumantes,
-  Energéticos e sem álcool, Gelo e carvão, Combos. Atalhos curtos em `CATEGORY_ALIASES`.
+- Só vendemos os grupos combinados com o dono: Ambev, Heineken, Petrópolis, Coca-Cola FEMSA, Diageo, Pernod Ricard,
+  Bacardi, Brown-Forman, Campari (+ Red Bull e Finlandia/Coca-Cola HBC). Lista em `scripts/catalogo_marcas.py`.
+  Fabricante/marca: `lib/brands.ts` (de `marcas.json`), `Product.brands` (join `brands(manufacturers)`), página
+  `/marca/<slug>/` gerada no build (`brandSeo` em `lib/seo.ts`), seção "Nossas marcas" (#marcas) na home.
+- Seções: Cervejas, Drinks prontos, Whisky, Vodka, Gin, Cachaça, Rum, Licores e aperitivos, Energéticos,
+  Refrigerantes/águas/sucos (`sem-alcool`), Combos. Sem gelo nem vinho. Atalhos curtos em `CATEGORY_ALIASES`.
 - Produto: variação "Unidade" (`attributes.embalagem = "Unidade"`) e, quando houver, "Caixa com N"
   (`embalagem = "Caixa"`, `quantidade = N`). `dimensions` guarda o VOLUME ("350 ml", "1 L"); em combos, o que vem.
   Atacado (CNPJ aprovado) em `wholesale_prices`. `hasBox` em `lib/catalog.ts`.
-- Filtros (`lib/filters.ts`, com testes): volume (`vol`), preço da unidade (`preco`), vende em caixa (`caixa`), ordem.
-- Catálogo atual é DEMONSTRAÇÃO: ilustrações (não são fotos) e preços de referência (destilados pelo PMPF de SC,
-  ago/2026). Há aviso no site. Trocar pelo catálogo real antes de vender.
+- Filtros (`lib/filters.ts`, com testes): fabricante (`fab`), marca (`marca`), volume (`vol`), preço da unidade (`preco`),
+  vende em caixa (`caixa`), ordem. O filtro só mostra fabricantes/marcas que existem na lista (`brandOptions`).
+- Catálogo atual é DEMONSTRAÇÃO: ilustrações (não são fotos) e preços de referência de mercado (lojas online,
+  dez/2026). Há aviso no site. Trocar pelos preços reais da Casa da Bebida antes de vender.
 - Entrega em São Paulo em **1 a 3 dias úteis** (distribuidora): nunca prometa entrega no mesmo dia, "em minutos",
   "na hora" ou bebida entregue gelada. Frete combinado no WhatsApp (a função `frete`/Melhor Envio é herança e não se aplica).
   Não prometa frete grátis nem parcelamento sem o banco dizer.

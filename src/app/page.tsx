@@ -8,6 +8,7 @@ import { SectionTitle, Wave } from "@/components/home/wave";
 import { DEMO_CATEGORIES, hasBox } from "@/lib/catalog";
 import { buildProducts } from "@/lib/catalog-build";
 import { lookFor } from "@/lib/editorial";
+import { brandHref, BRANDS, MANUFACTURERS } from "@/lib/brands";
 import { cn, whatsappLink } from "@/lib/utils";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
@@ -28,6 +29,10 @@ const STEPS = [
 export default async function Home() {
   const all = (await buildProducts()).map((p) => ({ ...p, description: null, seo_description: null }));
   const featured = all.filter((p) => p.featured).slice(0, 16);
+  // Só fabricantes e marcas que têm produto no catálogo
+  const withProducts = new Set(all.map((p) => p.brands?.slug).filter(Boolean));
+  const makers = MANUFACTURERS.map((maker) => ({ maker, brands: BRANDS.filter((b) => b.manufacturer.slug === maker.slug && withProducts.has(b.slug)) }))
+    .filter((m) => m.brands.length);
   const boxes = all.filter(hasBox).slice(0, 16);
   return (
     <>
@@ -44,7 +49,7 @@ export default async function Home() {
                 Sua adega e distribuidora em São Paulo
               </h1>
               <p className="mt-5 max-w-xl text-lg text-white/80">
-                Cervejas, whiskies, vodkas, gins, cachaças, energéticos, gelo e carvão. Varejo por unidade e atacado em caixa fechada, com entrega em 1 a 3 dias úteis.
+                Cervejas, whiskies, vodkas, gins, aperitivos, energéticos e refrigerantes das maiores marcas. Varejo por unidade e atacado em caixa fechada, com entrega em 1 a 3 dias úteis.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link href="/produtos/" className="inline-flex min-h-14 items-center rounded-full bg-sol px-8 text-lg font-extrabold text-tinta shadow-[0_0_30px_rgba(242,165,22,.35)] hover:bg-white">Ver cardápio</Link>
@@ -90,6 +95,25 @@ export default async function Home() {
         <FeaturedShelf initial={featured} />
         <CategoryShelf />
         <BoxShelf initial={boxes} />
+
+        {/* Marcas por fabricante: cada marca tem página própria (/marca/<slug>/) */}
+        <section id="marcas" className="mx-auto max-w-7xl scroll-mt-28 px-5 pt-16" aria-labelledby="marcas-h">
+          <SectionTitle kicker="dos maiores fabricantes"><span id="marcas-h">Nossas marcas</span></SectionTitle>
+          <ul className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {makers.map(({ maker, brands }) => (
+              <li key={maker.slug} className="rounded-3xl bg-white p-5">
+                <h3 className="font-sans text-lg font-extrabold">{maker.name}</h3>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {brands.map((b) => (
+                    <li key={b.slug}>
+                      <Link href={brandHref(b.slug)} className="inline-flex min-h-11 items-center rounded-full bg-leite px-4 text-[0.95rem] font-bold hover:bg-elefante-100">{b.name}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ul>
+        </section>
 
         {/* Como funciona */}
         <section className="mt-16 bg-nuvem" aria-labelledby="como-h">

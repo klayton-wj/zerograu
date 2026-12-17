@@ -2,9 +2,12 @@
 import { useEffect, useState } from "react";
 import { SlidersHorizontal, X } from "lucide-react";
 import { PRICE_RANGES, SIZE_RANGES, SORTS, activeCount, type Filters, type Range } from "@/lib/filters";
+import { BRANDS, MANUFACTURERS, type Brand, type Manufacturer } from "@/lib/brands";
 import { cn } from "@/lib/utils";
 
-type Props = { value: Filters; onChange: (f: Filters) => void; total: number | null };
+/** Fabricantes e marcas que podem ser escolhidos (só os que têm produto na lista). */
+export type BrandChoices = { makers: Manufacturer[]; brands: Brand[]; hide?: boolean };
+type Props = { value: Filters; onChange: (f: Filters) => void; total: number | null; choices: BrandChoices };
 
 const toggle = (list: string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
 
@@ -28,9 +31,24 @@ function Group({ title, ranges, selected, onToggle }: { title: string; ranges: R
   );
 }
 
-function Panel({ value, onChange }: Omit<Props, "total">) {
+function Panel({ value, onChange, choices }: Omit<Props, "total">) {
+  // Com fabricante escolhido, a lista de marcas mostra só as dele
+  const brands = value.makers.length ? choices.brands.filter((b) => value.makers.includes(b.manufacturer.slug)) : choices.brands;
+  const pickMaker = (id: string) => {
+    const makers = toggle(value.makers, id);
+    // Tira marcas que deixaram de caber nos fabricantes escolhidos
+    const keep = value.brands.filter((b) => !makers.length || makers.includes(BRANDS.find((x) => x.slug === b)?.manufacturer.slug ?? ""));
+    onChange({ ...value, makers, brands: keep });
+  };
   return (
     <div className="flex flex-col gap-7">
+      {!choices.hide && choices.makers.length > 1 && (
+        <Group title="Fabricante" ranges={choices.makers.map((m) => ({ id: m.slug, label: m.name, min: 0, max: 0 }))} selected={value.makers} onToggle={pickMaker} />
+      )}
+      {!choices.hide && brands.length > 1 && (
+        <Group title="Marca" ranges={brands.map((b) => ({ id: b.slug, label: b.name, min: 0, max: 0 }))} selected={value.brands}
+          onToggle={(id) => onChange({ ...value, brands: toggle(value.brands, id) })} />
+      )}
       <Group title="Volume" ranges={SIZE_RANGES} selected={value.sizes} onToggle={(id) => onChange({ ...value, sizes: toggle(value.sizes, id) })} />
       <Group title="Preço da unidade" ranges={PRICE_RANGES} selected={value.prices} onToggle={(id) => onChange({ ...value, prices: toggle(value.prices, id) })} />
       <fieldset>
@@ -46,10 +64,10 @@ function Panel({ value, onChange }: Omit<Props, "total">) {
 }
 
 /** Filtros da lista: devolve a lateral (computador) e a barra com a gaveta (celular) para a página encaixar. */
-export function useProductFilters({ value, onChange, total }: Props) {
+export function useProductFilters({ value, onChange, total, choices }: Props) {
   const [open, setOpen] = useState(false);
   const count = activeCount(value);
-  const clear = () => onChange({ ...value, sizes: [], prices: [], box: false });
+  const clear = () => onChange({ ...value, makers: [], brands: [], sizes: [], prices: [], box: false });
   useEffect(() => {
     if (!open) return;
     const esc = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
@@ -59,6 +77,8 @@ export function useProductFilters({ value, onChange, total }: Props) {
   }, [open]);
 
   const chips = [
+    ...value.makers.map((id) => ({ key: `f-${id}`, label: MANUFACTURERS.find((m) => m.slug === id)?.name ?? id, remove: () => onChange({ ...value, makers: toggle(value.makers, id) }) })),
+    ...value.brands.map((id) => ({ key: `m-${id}`, label: BRANDS.find((b) => b.slug === id)?.name ?? id, remove: () => onChange({ ...value, brands: toggle(value.brands, id) }) })),
     ...value.sizes.map((id) => ({ key: `t-${id}`, label: SIZE_RANGES.find((r) => r.id === id)!.label, remove: () => onChange({ ...value, sizes: toggle(value.sizes, id) }) })),
     ...value.prices.map((id) => ({ key: `p-${id}`, label: PRICE_RANGES.find((r) => r.id === id)!.label, remove: () => onChange({ ...value, prices: toggle(value.prices, id) }) })),
     ...(value.box ? [{ key: "caixa", label: "Vende em caixa fechada", remove: () => onChange({ ...value, box: false }) }] : []),
@@ -72,7 +92,7 @@ export function useProductFilters({ value, onChange, total }: Props) {
             <p className="font-display text-xl">Filtrar</p>
             {count > 0 && <button onClick={clear} className="text-sm font-bold text-rosa hover:underline">Limpar</button>}
           </div>
-          <Panel value={value} onChange={onChange} />
+          <Panel value={value} onChange={onChange} choices={choices} />
         </div>
       </aside>
     ),
@@ -112,7 +132,7 @@ export function useProductFilters({ value, onChange, total }: Props) {
                 <p className="font-display text-2xl">Filtrar</p>
                 <button onClick={() => setOpen(false)} className="grid size-11 place-items-center rounded-full bg-white" aria-label="Fechar filtros"><X className="size-5" /></button>
               </div>
-              <Panel value={value} onChange={onChange} />
+              <Panel value={value} onChange={onChange} choices={choices} />
               <div className="sticky bottom-0 mt-8 flex gap-3 bg-leite pt-3">
                 {count > 0 && <button onClick={clear} className="min-h-13 flex-1 rounded-full border-2 border-tinta/15 font-extrabold">Limpar</button>}
                 <button onClick={() => setOpen(false)} className="min-h-13 flex-[2] rounded-full bg-tinta font-extrabold text-white">

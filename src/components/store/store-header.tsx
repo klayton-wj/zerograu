@@ -52,7 +52,7 @@ export function StoreHeader() {
   const searchBox = (
     <form onSubmit={search} role="search" className="relative w-full">
       <label htmlFor="busca" className="sr-only">Buscar produtos</label>
-      <input id="busca" value={q} onChange={(e) => setQ(e.target.value)} placeholder="O que você procura? Ex.: Heineken, Red Label, gin, gelo"
+      <input id="busca" value={q} onChange={(e) => setQ(e.target.value)} placeholder="O que você procura? Ex.: Heineken, Red Label, Tanqueray, Aperol"
         className="h-13 w-full rounded-full border-2 border-elefante bg-elefante-100/60 pl-6 pr-16 text-base font-semibold placeholder:font-normal placeholder:text-tinta-soft/80 focus:border-elefante-600 focus:bg-white focus:outline-none" />
       <button type="submit" aria-label="Buscar" className="absolute right-1.5 top-1.5 grid size-10 place-items-center rounded-full bg-tinta text-white hover:bg-rosa">
         <Search className="size-5" />

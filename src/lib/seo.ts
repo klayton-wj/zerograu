@@ -20,71 +20,83 @@ const ENTREGA = "Entregamos em São Paulo em 1 a 3 dias úteis, ou você retira 
 /** Título, descrição e textos de cada seção (página /categoria/<slug>/). */
 export const SECTION_SEO: Record<string, SectionSeo> = {
   cervejas: {
-    title: "Cerveja Gelada em Lata, Long Neck e Garrafa",
-    description: "Cervejas geladas em lata, long neck e garrafa: Heineken, Brahma, Skol, Corona, Stella e mais. Por unidade ou caixa fechada, com entrega em São Paulo.",
-    intro: "Cervejas geladas em lata, long neck e garrafa, por unidade ou caixa fechada.",
-    about: ["Das pilsen do dia a dia às puro malte e premium, com opção zero álcool. Para festa e churrasco, a caixa fechada sai mais barata por unidade.", ENTREGA],
+    title: "Cerveja em Lata, Long Neck, Garrafa e Litrão",
+    description: "Cervejas Skol, Brahma, Heineken, Amstel, Itaipava, Corona, Stella, Budweiser, Eisenbahn e mais, por unidade ou caixa fechada. Entrega em São Paulo.",
+    intro: "Cervejas em lata, long neck, garrafa e litrão, por unidade ou caixa fechada.",
+    about: ["Das pilsen do dia a dia às puro malte, premium e zero álcool, dos grupos Ambev, Heineken, Petrópolis e Coca-Cola FEMSA. Para festa, bar e revenda, a caixa fechada sai mais barata por unidade.", ENTREGA],
+  },
+  "drinks-prontos": {
+    title: "Drinks Prontos: Beats e Smirnoff Ice",
+    description: "Beats Senses, GT, Red Mix e Tropical, Smirnoff Ice long neck e lata. Por unidade ou pack, com entrega em São Paulo.",
+    intro: "Bebidas mistas prontas para beber: Beats e Smirnoff Ice.",
+    about: ["Para o esquenta e a festa, sem precisar montar o drink.", ENTREGA],
   },
   whisky: {
     title: "Whisky: Johnnie Walker, Jack Daniel's, Chivas e Mais",
-    description: "Whiskies escoceses, americanos e irlandeses: Johnnie Walker, Jack Daniel's, Chivas Regal, Old Parr, Buchanan's e Jameson. Entrega em São Paulo.",
-    intro: "Whiskies escoceses, bourbons e irlandeses, originais e lacrados.",
-    about: ["Do blend para o dia a dia aos rótulos 12 e 18 anos para presentear. Monte também um combo com energético e gelo de coco.", ENTREGA],
+    description: "Johnnie Walker, Jack Daniel's, Chivas Regal, Buchanan's, Old Parr, Ballantine's, Jameson, Dewar's e bourbons. Entrega em São Paulo.",
+    intro: "Whiskies escoceses, americanos e irlandeses, originais e lacrados.",
+    about: ["Do blend para o dia a dia aos rótulos 12, 18 e 21 anos para presentear. Monte também um combo com energético.", ENTREGA],
   },
   vodka: {
-    title: "Vodka: Smirnoff, Absolut, Grey Goose e Mais",
-    description: "Vodkas nacionais e importadas: Smirnoff, Absolut, Ketel One, Grey Goose, Belvedere e Cîroc. Por unidade ou caixa, com entrega em São Paulo.",
-    intro: "Vodkas nacionais e importadas para drink, caipiroska e balada.",
-    about: ["Das mais vendidas para o esquenta às premium para presentear. Combine com energético e gelo no mesmo pedido.", ENTREGA],
+    title: "Vodka: Smirnoff, Absolut, Cîroc, Grey Goose e Mais",
+    description: "Vodkas Smirnoff, Absolut, Orloff, Skyy, Finlandia, Cîroc e Grey Goose, com sabores. Por unidade ou caixa, com entrega em São Paulo.",
+    intro: "Vodkas tradicionais, saborizadas e premium para drink e caipiroska.",
+    about: ["Das mais vendidas para o esquenta às premium para presentear. Combine com energético no mesmo pedido.", ENTREGA],
   },
   gin: {
-    title: "Gin: Tanqueray, Beefeater, Bombay e Mais",
-    description: "Gins London Dry e saborizados: Tanqueray, Beefeater, Gordon's, Bombay Sapphire, Seagers, Eternity e Rocks. Entrega em São Paulo.",
+    title: "Gin: Tanqueray, Beefeater, Bombay Sapphire e Gordon's",
+    description: "Gins Tanqueray, Beefeater, Bombay Sapphire e Gordon's, London Dry e saborizados. Entrega em São Paulo.",
     intro: "Gins London Dry e saborizados para gin tônica e drinks.",
-    about: ["Leve também a água tônica, o energético e o gelo para a gin tônica sair completa.", ENTREGA],
+    about: ["Leve também a água tônica Schweppes para a gin tônica sair completa.", ENTREGA],
   },
   cachaca: {
-    title: "Cachaça: 51, Pitú, Velho Barreiro, Ypióca e Mais",
-    description: "Cachaças populares e artesanais: 51, Pitú, Velho Barreiro, Sagatiba, Salinas e Ypióca. Por unidade ou caixa, com entrega em São Paulo.",
-    intro: "Cachaças populares, envelhecidas e artesanais para caipirinha e dose.",
-    about: ["Da caipirinha do churrasco às envelhecidas para apreciar pura.", ENTREGA],
+    title: "Cachaça Sagatiba",
+    description: "Cachaça Sagatiba Pura para caipirinha e drinks, por unidade ou caixa fechada. Entrega em São Paulo.",
+    intro: "Cachaça para caipirinha e drinks.",
+    about: ["A base da caipirinha do churrasco.", ENTREGA],
   },
-  destilados: {
-    title: "Rum, Tequila e Conhaque",
-    description: "Rum Bacardí, Montilla e Havana Club, tequila José Cuervo e conhaques Dreher e São João da Barra. Entrega em São Paulo.",
-    intro: "Rum, tequila e conhaque para drinks e doses.",
-    about: ["Base para mojito, cuba libre, margarita e o conhaque de sempre.", ENTREGA],
+  rum: {
+    title: "Rum Bacardí: Carta Blanca, Carta Oro e Sabores",
+    description: "Rum Bacardí Carta Blanca, Carta Oro, Big Apple, Mojito e Limón, por unidade ou caixa fechada. Entrega em São Paulo.",
+    intro: "Rum branco, dourado e saborizado para drinks.",
+    about: ["Base para mojito, cuba libre e daiquiri.", ENTREGA],
   },
   licores: {
-    title: "Licores, Aperitivos e Vermutes",
-    description: "Campari, Aperol, Martini, Cinzano, Jägermeister, Baileys, Cointreau e mais. Aperitivos e licores com entrega em São Paulo.",
-    intro: "Aperitivos, vermutes, licores e bebidas prontas.",
-    about: ["Para o Aperol spritz, o negroni, a dose gelada e a sobremesa.", ENTREGA],
-  },
-  vinhos: {
-    title: "Vinhos e Espumantes",
-    description: "Vinhos tintos, brancos e espumantes nacionais e importados, por garrafa ou caixa. Entrega em São Paulo.",
-    intro: "Vinhos tintos, brancos e espumantes para o jantar e a comemoração.",
-    about: ["Do vinho suave do dia a dia ao espumante do brinde.", ENTREGA],
+    title: "Aperitivos e Licores: Campari, Aperol e Malibu",
+    description: "Campari, Aperol, Malibu e Wild Turkey American Honey, por unidade ou caixa fechada. Entrega em São Paulo.",
+    intro: "Aperitivos e licores para spritz, negroni e drinks.",
+    about: ["Para o Aperol spritz, o negroni e o drink tropical.", ENTREGA],
   },
   energeticos: {
-    title: "Energéticos, Refrigerantes e Água",
-    description: "Energéticos Red Bull, Monster, Baly e TNT, refrigerantes, água tônica e água mineral. Com entrega em São Paulo.",
-    intro: "Energéticos, refrigerantes, água tônica e água mineral, para acompanhar o pedido.",
-    about: ["O par certo para whisky, vodka e gin, e opções sem álcool para quem não bebe.", ENTREGA],
+    title: "Energéticos: Red Bull, Monster e TNT",
+    description: "Energéticos Red Bull, Monster Energy e TNT em lata, tradicionais, zero açúcar e sabores. Por unidade ou caixa, com entrega em São Paulo.",
+    intro: "Energéticos em lata, tradicionais, zero açúcar e sabores.",
+    about: ["O par certo para whisky, vodka e gin.", ENTREGA],
   },
-  "gelo-carvao": {
-    title: "Gelo, Gelo de Coco e Carvão",
-    description: "Gelo em cubo, gelo de coco, gelo saborizado e carvão vegetal para churrasco. Entrega em São Paulo.",
-    intro: "Gelo em cubo, gelo de coco, gelo saborizado e carvão.",
-    about: ["Para a festa e o churrasco: o gelo e o carvão vão no mesmo pedido.", ENTREGA],
+  "sem-alcool": {
+    title: "Refrigerantes, Água Tônica, Água e Sucos",
+    description: "Coca-Cola, Guaraná Antarctica, Fanta, Sprite, Kuat, Schweppes, Água Crystal e Del Valle, em lata e garrafa. Entrega em São Paulo.",
+    intro: "Refrigerantes, água tônica, água mineral e sucos.",
+    about: ["Para acompanhar o pedido e para quem não bebe álcool.", ENTREGA],
   },
   combos: {
     title: "Combos de Bebida para Churrasco e Esquenta",
-    description: "Combos de whisky com energético, gin tropical, cerveja com gelo e carvão. Preço fechado, entrega em São Paulo.",
-    intro: "Combos prontos com bebida, energético, gelo e carvão, com preço fechado.",
+    description: "Combos de whisky com energético, gin tônica, cerveja com refrigerante e mais, com preço fechado. Entrega em São Paulo.",
+    intro: "Combos prontos de bebida, energético e refrigerante, com preço fechado.",
     about: ["É só escolher o combo e pedir. Quer montar o seu? Chame no WhatsApp.", ENTREGA],
   },
 };
+
+/** Textos da página de uma marca (/marca/<slug>/). */
+export function brandSeo(brand: { name: string; manufacturer: { name: string } }, sections: string[]): SectionSeo {
+  const what = sections.length ? sections.map((s) => s.toLowerCase()).join(", ").replace(/, ([^,]*)$/, " e $1") : "bebidas";
+  const description = `${brand.name} na Zero Grau Bebidas, adega e distribuidora em São Paulo: ${what}, por unidade ou caixa fechada com preço de atacado para CNPJ.`;
+  return {
+    title: `${brand.name}: Varejo e Atacado em São Paulo`,
+    description: description.length > 160 ? `${description.slice(0, 157).replace(/\s+\S*$/, "")}...` : description,
+    intro: `Todos os produtos ${brand.name} que vendemos, da ${brand.manufacturer.name}.`,
+    about: [`Produtos ${brand.name} originais, do estoque da Casa da Bebida. Por unidade no varejo ou em caixa fechada no atacado.`, ENTREGA],
+  };
+}
 
 export const sectionHref = (slug: string) => `/categoria/${slug}/`;

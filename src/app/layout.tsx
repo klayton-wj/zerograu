@@ -6,13 +6,13 @@ import { Consent } from "@/components/layout/consent";
 import { AgeGate } from "@/components/layout/age-gate";
 import { SITE_URL } from "@/lib/catalog-build";
 
-const description = "Adega e distribuidora em São Paulo: cervejas, whiskies, vodkas, gins, cachaças, licores, vinhos, energéticos, gelo e carvão. Varejo por unidade e atacado em caixa fechada, com entrega e retirada. Venda proibida para menores de 18 anos.";
+const description = "Adega e distribuidora em São Paulo: cervejas, destilados, energéticos e refrigerantes das maiores marcas. Varejo e atacado em caixa fechada. Proibido para menores de 18.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL + "/"),
   title: { default: "Zero Grau Bebidas | Adega e Distribuidora em São Paulo", template: "%s | Zero Grau Bebidas" },
   description,
-  keywords: ["adega em são paulo", "distribuidora de bebidas", "bebidas atacado", "whisky", "vodka", "gin", "cachaça", "energético", "gelo", "combo de bebidas"],
+  keywords: ["adega em são paulo", "distribuidora de bebidas", "bebidas atacado", "whisky", "vodka", "gin", "cachaça", "energético", "refrigerante", "combo de bebidas"],
   alternates: { canonical: "./" },
   openGraph: { type: "website", locale: "pt_BR", siteName: "Zero Grau Bebidas", title: "Zero Grau Bebidas | Adega e Distribuidora em São Paulo", description, images: [{ url: "share.jpg", width: 1200, height: 630 }] },
   twitter: { card: "summary_large_image" },

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Check, ChevronLeft, ChevronRight, Minus, Plus, ShoppingBag, Truck } from "lucide-react";
 import { ProductImage } from "@/components/store/product-image";
 import { productAlt } from "@/lib/seo";
+import { brandHref } from "@/lib/brands";
 import { ProductGrid } from "@/components/store/featured-products";
 import { CheckField, SelectField, TextField } from "@/components/ui/field";
 import { fetchProduct, fetchWholesalePrices, type Product } from "@/lib/catalog";
@@ -265,9 +266,12 @@ function Gallery({ images, name, photo, setPhoto, overlay }: { images: string[];
   );
 }
 
-/** Ficha técnica: volume, categoria e como é vendido. */
+/** Ficha técnica: marca, fabricante, volume, categoria e como é vendido. */
 function TechSheet({ product }: { product: Product }) {
-  const rows: [string, string][] = [
+  const b = product.brands;
+  const rows: [string, ReactNode][] = [
+    ...(b ? [["Marca", <Link key="m" href={brandHref(b.slug)} className="font-bold text-elefante-600 hover:underline">{b.name}</Link>] as [string, ReactNode]] : []),
+    ...(b?.manufacturers ? [["Fabricante", b.manufacturers.name] as [string, string]] : []),
     ...(product.dimensions ? [[product.categories?.slug === "combos" ? "O que vem" : "Volume", product.dimensions] as [string, string]] : []),
     ...(product.reference ? [["Referência", product.reference] as [string, string]] : []),
     ["Vendido em", product.product_variants.filter((v) => v.active).map((v) => v.name.toLowerCase()).join(" ou ")],

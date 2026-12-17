@@ -2,6 +2,7 @@
 import CATALOGO from "./catalogo-demo.json";
 import SECOES from "./secoes.json";
 import { getSupabase, isSupabaseConfigured } from "./supabase/client";
+import { brandBySlugOrNull } from "./brands";
 
 export type Category = { id: string; name: string; slug: string; image_url: string | null; sort_order: number };
 export type Variant = {
@@ -16,6 +17,8 @@ export type Product = {
   cutout_url?: string | null; // foto recortada (fundo transparente) para o efeito flutuante
   seo_title?: string | null; seo_description?: string | null; tags?: string[]; reference?: string | null; dimensions?: string | null;
   categories?: { name: string; slug: string } | null;
+  /** Marca e fabricante (tabelas brands/manufacturers). */
+  brands?: { slug: string; name: string; manufacturers: { slug: string; name: string } | null } | null;
   product_variants: Variant[];
 };
 export type Banner = {
@@ -25,7 +28,7 @@ export type Banner = {
 };
 
 const PRODUCT_SELECT =
-  "id, name, slug, description, images, is_customizable, customization_schema, production_days, sold_retail, featured, category_id, cutout_url, seo_title, seo_description, tags, reference, dimensions, categories(name, slug), product_variants(id, sku, name, attributes, retail_price_cents, compare_at_price_cents, active, sort_order)";
+  "id, name, slug, description, images, is_customizable, customization_schema, production_days, sold_retail, featured, category_id, cutout_url, seo_title, seo_description, tags, reference, dimensions, categories(name, slug), brands(slug, name, manufacturers(slug, name)), product_variants(id, sku, name, attributes, retail_price_cents, compare_at_price_cents, active, sort_order)";
 
 /** Caminho no bucket "produtos" ou link completo -> URL pública. */
 export function imageUrl(path: string | null | undefined): string | null {
@@ -50,15 +53,20 @@ export const minPrice = (p: Product) => {
 export const DEMO_CATEGORIES: Category[] = (SECOES as [string, string, number][]).map(([slug, name, sort_order]) =>
   ({ id: `c-${slug}`, name, slug, image_url: null, sort_order }));
 /** Endereços curtos ou antigos que caem numa seção. */
-export const CATEGORY_ALIASES: Record<string, string> = { cerveja: "cervejas", whiskies: "whisky", energetico: "energeticos", gelo: "gelo-carvao", vinho: "vinhos", espumante: "vinhos", licor: "licores" };
+export const CATEGORY_ALIASES: Record<string, string> = {
+  cerveja: "cervejas", whiskies: "whisky", energetico: "energeticos", licor: "licores", aperitivos: "licores",
+  destilados: "rum", refrigerantes: "sem-alcool", refrigerante: "sem-alcool", agua: "sem-alcool", drinks: "drinks-prontos",
+};
 const v = (id: string, name: string, price: number, compare: number | null = null): Variant => ({ id, sku: id, name, attributes: {}, retail_price_cents: price, compare_at_price_cents: compare, active: true, sort_order: 0 });
 const catOf = new Map(DEMO_CATEGORIES.map((c) => [c.slug, c]));
-/** Linha compacta: [slug, nome, volume, seção, preço unidade, qtd da caixa (0 = sem caixa), preço da caixa, destaque]. */
-type Row = [string, string, string, string, number, number, number, number];
-export const DEMO_PRODUCTS: Product[] = (CATALOGO as Row[]).map(([slug, name, vol, cat, price, boxQty, boxPrice, featured], i) => {
+/** Linha compacta: [slug, nome, volume, seção, preço unidade, qtd da caixa (0 = sem caixa), preço da caixa, destaque, marca]. */
+type Row = [string, string, string, string, number, number, number, number, string];
+export const DEMO_PRODUCTS: Product[] = (CATALOGO as Row[]).map(([slug, name, vol, cat, price, boxQty, boxPrice, featured, brandSlug], i) => {
   const sku = `ZG-${slug}`.toUpperCase();
   const c = catOf.get(cat) ?? DEMO_CATEGORIES[0];
+  const b = brandBySlugOrNull(brandSlug);
   return {
+    brands: b ? { slug: b.slug, name: b.name, manufacturers: { slug: b.manufacturer.slug, name: b.manufacturer.name } } : null,
     id: `p${i + 1}`, name, slug, reference: null, dimensions: vol || null,
     description: null, images: [`/produtos/${slug}.svg`], is_customizable: false, customization_schema: [], production_days: 0,
     sold_retail: true, featured: featured === 1, category_id: c.id, categories: { name: c.name, slug: c.slug },
@@ -73,9 +81,9 @@ export const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g
 const B = (id: string, title: string, subtitle: string, cta_label: string, cta_href: string, side: string, theme: Banner["theme"]): Banner =>
   ({ id, title, subtitle, cta_label, cta_href, image_url: null, image_mobile_url: null, text_side: "left", dark_text: true, side_image_url: `/produtos/${side}.svg`, theme });
 export const DEMO_BANNERS: Banner[] = [
-  B("b1", "Bebida trincando, do jeito que você gosta", "Cervejas, destilados, energéticos, gelo e carvão. Entrega em São Paulo ou retirada na loja.", "Ver cardápio", "/produtos/", "heineken-lata-350", "azul"),
+  B("b1", "As marcas que você procura", "Ambev, Heineken, Petrópolis, Diageo, Pernod Ricard, Bacardi, Brown-Forman, Campari e Coca-Cola. Entrega em São Paulo em 1 a 3 dias úteis.", "Ver cardápio", "/produtos/", "heineken-lata-350", "azul"),
   B("b2", "Caixa fechada sai mais barato", "Para festa, bar e revenda: escolha a caixa na página do produto. CNPJ tem preço de atacado.", "Comprar no atacado", "/revenda/", "corona-long-neck-330", "linho"),
-  B("b3", "Combos para o churrasco e o esquenta", "Bebida, energético, gelo e carvão no mesmo pedido, com preço fechado.", "Ver combos", "/categoria/combos/", "combo-churrasco", "rosa"),
+  B("b3", "Combos para o churrasco e o esquenta", "Destilado, energético, cerveja e refrigerante no mesmo pedido, com preço fechado.", "Ver combos", "/categoria/combos/", "combo-churrasco", "rosa"),
 ];
 
 export async function fetchCategories(): Promise<Category[]> {
@@ -92,16 +100,21 @@ export async function fetchBanners(): Promise<Banner[]> {
   return data as Banner[];
 }
 
+/** Texto usado na busca: nome, volume, seção, marca e fabricante. */
+export const searchText = (p: Product) =>
+  `${p.name} ${p.dimensions ?? ""} ${p.categories?.name ?? ""} ${p.brands?.name ?? ""} ${p.brands?.manufacturers?.name ?? ""}`;
+
 /** O produto também é vendido em caixa fechada? */
 export const hasBox = (p: Product) => p.product_variants.some((v) => v.active && v.attributes?.embalagem === "Caixa");
 
-export async function fetchProducts(opts: { featured?: boolean; categorySlug?: string; q?: string; box?: boolean } = {}): Promise<Product[]> {
+export async function fetchProducts(opts: { featured?: boolean; categorySlug?: string; brandSlug?: string; q?: string; box?: boolean } = {}): Promise<Product[]> {
   const filterDemo = (list: Product[]) =>
     list.filter((p) =>
       (!opts.featured || p.featured) &&
       (!opts.box || hasBox(p)) &&
       (!opts.categorySlug || p.categories?.slug === opts.categorySlug) &&
-      (!opts.q || fold(`${p.name} ${p.dimensions ?? ""} ${p.categories?.name ?? ""}`).includes(fold(opts.q))));
+      (!opts.brandSlug || p.brands?.slug === opts.brandSlug) &&
+      (!opts.q || fold(searchText(p)).includes(fold(opts.q))));
   if (!isSupabaseConfigured) return filterDemo(DEMO_PRODUCTS);
   let query = getSupabase().from("products").select(PRODUCT_SELECT).eq("active", true).order("featured", { ascending: false }).order("name");
   if (opts.featured) query = query.eq("featured", true);
@@ -110,6 +123,7 @@ export async function fetchProducts(opts: { featured?: boolean; categorySlug?: s
   if (error) return filterDemo(DEMO_PRODUCTS);
   let list = (data as unknown as Product[]) ?? [];
   if (opts.categorySlug) list = list.filter((p) => p.categories?.slug === opts.categorySlug);
+  if (opts.brandSlug) list = list.filter((p) => p.brands?.slug === opts.brandSlug);
   if (opts.box) list = list.filter(hasBox);
   return list.map((p) => ({ ...p, product_variants: [...p.product_variants].sort((a, b) => a.sort_order - b.sort_order) }));
 }

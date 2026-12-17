@@ -56,7 +56,7 @@ export default async function ProdutoSlugPage({ params }: Props) {
     sku: p.product_variants[0]?.sku,
     ...(p.reference ? { mpn: p.reference } : {}),
     ...(p.dimensions ? { additionalProperty: [{ "@type": "PropertyValue", name: "Volume", value: p.dimensions }] } : {}),
-    brand: { "@type": "Brand", name: p.name.replace(/^(Cerveja|Whisky|Whiskey|Bourbon|Vodka|Gin|Cachaça|Rum|Tequila|Conhaque( de Alcatrão)?|Aperitivo|Vermute|Licor|Energético|Refrigerante|Vinho|Espumante)\s+/i, "").split(" ").slice(0, 2).join(" ") },
+    ...(p.brands ? { brand: { "@type": "Brand", name: p.brands.name } } : {}),
     category: p.categories?.name,
     offers: {
       "@type": "AggregateOffer",

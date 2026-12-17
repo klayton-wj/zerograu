@@ -70,9 +70,11 @@ const TABS = [
   { slug: "whisky", label: "Whisky", on: "bg-algodao" },
   { slug: "vodka", label: "Vodka", on: "bg-elefante" },
   { slug: "gin", label: "Gin", on: "bg-menta-100" },
-  { slug: "cachaca", label: "Cachaça", on: "bg-sol-100" },
+  { slug: "drinks-prontos", label: "Drinks prontos", on: "bg-menta-100" },
+  { slug: "rum", label: "Rum", on: "bg-sol-100" },
+  { slug: "licores", label: "Aperitivos", on: "bg-algodao" },
   { slug: "energeticos", label: "Energéticos", on: "bg-elefante-100" },
-  { slug: "gelo-carvao", label: "Gelo e carvão", on: "bg-nuvem" },
+  { slug: "sem-alcool", label: "Refrigerantes", on: "bg-nuvem" },
 ];
 
 /** Prateleira com abas por categoria. */

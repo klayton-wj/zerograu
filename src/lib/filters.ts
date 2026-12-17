@@ -1,6 +1,7 @@
-// Filtros da lista de produtos (volume, preço, caixa fechada e ordem). Tudo no navegador,
-// sobre a lista que já veio do catálogo; os valores ficam na URL (?vol=&preco=&caixa=&ordem=).
+// Filtros da lista de produtos (fabricante, marca, volume, preço, caixa fechada e ordem). Tudo no navegador,
+// sobre a lista que já veio do catálogo; os valores ficam na URL (?fab=&marca=&vol=&preco=&caixa=&ordem=).
 import { hasBox, minPrice, type Product } from "./catalog";
+import { BRANDS, MANUFACTURERS } from "./brands";
 
 export type Range = { id: string; label: string; min: number; max: number };
 
@@ -28,8 +29,8 @@ export const SORTS = [
   { id: "nome", label: "Nome (A a Z)" },
 ] as const;
 
-export type Filters = { sizes: string[]; prices: string[]; box: boolean; sort: string };
-export const EMPTY_FILTERS: Filters = { sizes: [], prices: [], box: false, sort: "" };
+export type Filters = { makers: string[]; brands: string[]; sizes: string[]; prices: string[]; box: boolean; sort: string };
+export const EMPTY_FILTERS: Filters = { makers: [], brands: [], sizes: [], prices: [], box: false, sort: "" };
 
 /** Volume da embalagem em ml, lido de "350 ml", "1 L", "2 L" ou "998 ml". Sem volume (ex.: "saco 5 kg"): null. */
 export function volumeMl(p: Pick<Product, "dimensions">): number | null {
@@ -44,6 +45,8 @@ const inAny = (value: number | null, ids: string[], ranges: Range[]) =>
 
 export function applyFilters(list: Product[], f: Filters): Product[] {
   const out = list.filter((p) =>
+    (!f.makers.length || f.makers.includes(p.brands?.manufacturers?.slug ?? "")) &&
+    (!f.brands.length || f.brands.includes(p.brands?.slug ?? "")) &&
     inAny(volumeMl(p), f.sizes, SIZE_RANGES) &&
     inAny(minPrice(p), f.prices, PRICE_RANGES) &&
     (!f.box || hasBox(p)));
@@ -59,6 +62,8 @@ export function applyFilters(list: Product[], f: Filters): Product[] {
 export function filtersFromParams(params: URLSearchParams): Filters {
   const list = (k: string) => (params.get(k) ?? "").split(",").filter(Boolean);
   return {
+    makers: list("fab").filter((id) => MANUFACTURERS.some((m) => m.slug === id)),
+    brands: list("marca").filter((id) => BRANDS.some((b) => b.slug === id)),
     sizes: list("vol").filter((id) => SIZE_RANGES.some((r) => r.id === id)),
     prices: list("preco").filter((id) => PRICE_RANGES.some((r) => r.id === id)),
     box: params.get("caixa") === "1",
@@ -70,6 +75,8 @@ export function filtersFromParams(params: URLSearchParams): Filters {
 export function filtersToQuery(base: URLSearchParams, f: Filters): string {
   const q = new URLSearchParams(base);
   const set = (k: string, v: string) => (v ? q.set(k, v) : q.delete(k));
+  set("fab", f.makers.join(","));
+  set("marca", f.brands.join(","));
   set("vol", f.sizes.join(","));
   set("preco", f.prices.join(","));
   set("caixa", f.box ? "1" : "");
@@ -78,4 +85,14 @@ export function filtersToQuery(base: URLSearchParams, f: Filters): string {
   return s ? `?${s}` : "";
 }
 
-export const activeCount = (f: Filters) => f.sizes.length + f.prices.length + (f.box ? 1 : 0);
+export const activeCount = (f: Filters) => f.makers.length + f.brands.length + f.sizes.length + f.prices.length + (f.box ? 1 : 0);
+
+/** Fabricantes e marcas que aparecem na lista (para o filtro só mostrar o que existe). */
+export function brandOptions(list: Product[], makers: string[] = []) {
+  const brandSlugs = new Set(list.map((p) => p.brands?.slug).filter(Boolean));
+  const makerSlugs = new Set(list.map((p) => p.brands?.manufacturers?.slug).filter(Boolean));
+  return {
+    makers: MANUFACTURERS.filter((m) => makerSlugs.has(m.slug)),
+    brands: BRANDS.filter((b) => brandSlugs.has(b.slug) && (!makers.length || makers.includes(b.manufacturer.slug))),
+  };
+}

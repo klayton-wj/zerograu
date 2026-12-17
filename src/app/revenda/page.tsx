@@ -17,7 +17,7 @@ export default function RevendaPage() {
       <SiteHeader />
       <main className="mx-auto max-w-4xl px-5 py-14">
         <h1 className="text-4xl sm:text-5xl">Atacado para bar, adega e revenda</h1>
-        <p className="mt-4 max-w-2xl text-lg text-tinta-soft">Cervejas, destilados, energéticos, gelo e carvão em caixa fechada, com o estoque da Casa da Bebida. Entrega em São Paulo ou retirada na loja.</p>
+        <p className="mt-4 max-w-2xl text-lg text-tinta-soft">Cervejas, destilados, energéticos e refrigerantes em caixa fechada, com o estoque da Casa da Bebida. Entrega em São Paulo ou retirada na loja.</p>
         <ol className="mt-10 grid gap-6 sm:grid-cols-3">
           {STEPS.map((s, i) => (
             <li key={s.t} className="rounded-3xl bg-white p-6">

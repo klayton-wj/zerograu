@@ -6,12 +6,12 @@ export const CATEGORY_LOOK: Record<string, { icon: LucideIcon; tint: string; ink
   whisky: { icon: GlassWater, tint: "bg-algodao-100", ink: "text-[#8a5a00]" },
   vodka: { icon: Snowflake, tint: "bg-elefante-100", ink: "text-elefante-600" },
   gin: { icon: Martini, tint: "bg-menta-100", ink: "text-elefante-600" },
-  cachaca: { icon: CupSoda, tint: "bg-sol-100", ink: "text-[#8a5a00]" },
-  destilados: { icon: Flame, tint: "bg-algodao-100", ink: "text-[#8a3a00]" },
+  cachaca: { icon: Wine, tint: "bg-sol-100", ink: "text-[#8a5a00]" },
+  "drinks-prontos": { icon: Sparkles, tint: "bg-menta-100", ink: "text-elefante-600" },
+  rum: { icon: Flame, tint: "bg-algodao-100", ink: "text-[#8a3a00]" },
   licores: { icon: Sparkles, tint: "bg-lilas-100", ink: "text-lilas" },
-  vinhos: { icon: Wine, tint: "bg-lilas-100", ink: "text-lilas" },
   energeticos: { icon: Zap, tint: "bg-elefante-100", ink: "text-elefante-600" },
-  "gelo-carvao": { icon: Snowflake, tint: "bg-nuvem", ink: "text-tinta" },
+  "sem-alcool": { icon: CupSoda, tint: "bg-nuvem", ink: "text-tinta" },
   combos: { icon: Gift, tint: "bg-sol-100", ink: "text-[#8a5a00]" },
 };
 const FALLBACK = Object.values(CATEGORY_LOOK);

@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 const PAGE = 48;
 
 type Props = {
-  categorySlug?: string; q?: string; featured?: boolean; limit?: number; box?: boolean;
+  categorySlug?: string; brandSlug?: string; q?: string; featured?: boolean; limit?: number; box?: boolean;
   /** Filtros da lista (tamanho, preço, acabamento, ordem). */
   filters?: Filters;
   /** Avisa quantos produtos sobraram depois dos filtros (para o contador da página). */
@@ -20,7 +20,7 @@ type Props = {
   initial?: Product[];
 };
 
-export function ProductGrid({ categorySlug, q, featured, limit, box, filters, onTotal, onClearFilters, initial }: Props) {
+export function ProductGrid({ categorySlug, brandSlug, q, featured, limit, box, filters, onTotal, onClearFilters, initial }: Props) {
   const [all, setAll] = useState<Product[] | null>(initial ?? null);
   const [wholesale, setWholesale] = useState<Record<string, number>>({});
   const [page, setPage] = useState(1);
@@ -28,18 +28,18 @@ export function ProductGrid({ categorySlug, q, featured, limit, box, filters, on
   useEffect(() => {
     let alive = true;
     if (!initial) setAll(null);
-    fetchProducts({ categorySlug, q, featured, box }).then((list) => {
+    fetchProducts({ categorySlug, brandSlug, q, featured, box }).then((list) => {
       if (!alive) return;
       setAll(list);
       // Registra o termo buscado (sem dado pessoal) para o painel ver o que os clientes procuram
       if (q && q.trim().length >= 2 && isSupabaseConfigured) getSupabase().rpc("log_search", { p_term: q, p_results: list.length }).then(() => {}, () => {});
     });
     return () => { alive = false; };
-  }, [categorySlug, q, featured, box]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [categorySlug, brandSlug, q, featured, box]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const filtered = useMemo(() => (all && filters ? applyFilters(all, filters) : all), [all, filters]);
   const filterKey = JSON.stringify(filters ?? null);
-  useEffect(() => { setPage(1); }, [filterKey, categorySlug, q, box]);
+  useEffect(() => { setPage(1); }, [filterKey, categorySlug, brandSlug, q, box]);
   useEffect(() => { if (filtered) onTotal?.(filtered.length); }, [filtered, onTotal]);
 
   const shown = useMemo(() => filtered?.slice(0, limit ?? page * PAGE) ?? null, [filtered, limit, page]);

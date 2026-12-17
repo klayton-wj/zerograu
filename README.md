@@ -11,7 +11,9 @@ Código no GitHub, banco no Supabase, site publicado pelo GitHub Actions. Nada p
 ## Situação atual
 
 - **Modo demonstração.** Sem as chaves do Supabase o site funciona com o catálogo de exemplo
-  (`scripts/montar-demo.py`): 93 produtos com **ilustrações** no lugar de fotos e **preços de referência**.
+  (`scripts/catalogo_marcas.py`): 210 produtos de 63 marcas dos grupos Ambev, Heineken, Petrópolis, Coca-Cola FEMSA,
+  Diageo, Pernod Ricard, Bacardi, Brown-Forman e Campari, com **ilustrações** no lugar de fotos e **preços de referência**
+  de mercado (lojas online, dez/2026).
   Há aviso disso no site. Cadastro e login só funcionam depois de ligar o banco.
 - **Catálogo real:** virá da exportação de produtos do painel da Casa da Bebida (plataforma MKX), em planilha.
 
@@ -41,7 +43,7 @@ Crie um projeto no Supabase e rode, **uma vez cada e nesta ordem**, todos os arq
 (ordem do nome do arquivo). Depois:
 
 1. `supabase/seed.sql` — nome da loja, atacado mínimo, feriados
-2. `supabase/catalogo_zerograu.sql` — seções, produtos (unidade e caixa), preço de atacado e banners
+2. `supabase/catalogo_zerograu.sql` — seções, fabricantes, marcas, produtos (unidade e caixa), preço de atacado e banners
 
 **Virar dono do painel** (troque pelo e-mail da sua conta no site):
 ```sql
@@ -53,8 +55,8 @@ Supabase → **Authentication → URL Configuration**: Site URL e Redirect URL d
 
 ## 3. Trocar o catálogo de demonstração
 
-Mude a lista em `scripts/montar-demo.py` (ou, quando chegar a planilha da Casa da Bebida, um script de importação)
-e rode `python3 scripts/montar-demo.py`: ele refaz `src/lib/catalogo-demo.json`, `src/lib/secoes.json`, as imagens em
+Mude a lista em `scripts/catalogo_marcas.py` (fabricantes, marcas, produtos e preços; ou, quando chegar a planilha da Casa da Bebida, um script de importação)
+e rode `python3 scripts/montar-demo.py`: ele refaz `src/lib/catalogo-demo.json`, `src/lib/secoes.json`, `src/lib/marcas.json`, as imagens em
 `public/produtos/` e `supabase/catalogo_zerograu.sql`. Fotos reais: coloque em `public/produtos/<slug>.webp` ou envie
 pelo painel.
 
