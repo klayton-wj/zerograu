@@ -164,16 +164,18 @@ async function run(key) {
   const samples = [];
   if (urls.length > 20) {
     let i = 0;
-    for (const u of urls.slice(0, MAX_PAGES)) {
+    // Endereços de produto primeiro (o sitemap também traz categorias e páginas institucionais)
+    const ordered = [...urls].sort((a, b) => Number(!/produto|product/i.test(a)) - Number(!/produto|product/i.test(b)));
+    for (const u of ordered.slice(0, MAX_PAGES)) {
       i++;
       const r = await get(u); await sleep(PAUSE_MS);
       const p = r.text ? parseProduct(r.text, u) : null;
-      if (r.text && samples.length < 4 && /produto|product|\/p\b/i.test(u)) samples.push(sample(r.text, u));
+      if (r.text && samples.length < Number(process.env.SAMPLES ?? 4) && /produto|product|\/p\b|-\d+ml|-\d+l\b/i.test(u)) samples.push(sample(r.text, u));
       if (p?.name && p.price != null) products.push({ ...p, breadcrumb: breadcrumb(r.text) });
       if (i % 100 === 0) console.log(`  ${i}/${urls.length}, ${products.length} produtos`);
     }
   }
-  if (products.length < 20) { console.log("sitemap sem produtos suficientes; percorrendo os links"); products = await crawl(base, allowed); }
+  if (products.length < 20 && urls.length <= 20) { console.log("sem sitemap; percorrendo os links"); products = await crawl(base, allowed); }
   const uniq = [...new Map(products.map((p) => [p.url.replace(/[?#].*$/, ""), p])).values()];
   console.log(`${key}: ${uniq.length} produtos`);
   return { key, base, read_at: new Date().toISOString(), samples, products: uniq };
