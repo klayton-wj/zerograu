@@ -1,0 +1,38 @@
+# Configuração mínima do projeto Supabase (usada se você usar a CLI um dia).
+project_id = "artbebe"
+
+[functions.ai-assistente]
+verify_jwt = true
+
+[functions.frete]
+verify_jwt = false   # o carrinho calcula frete sem login
+
+[functions.etiqueta]
+verify_jwt = true
+
+[functions.pagamento]
+verify_jwt = true
+
+[functions.mp-webhook]
+verify_jwt = false   # o Mercado Pago chama sem login; a função confere o pagamento na API dele
+
+[functions.notificar]
+verify_jwt = false   # chamada pelo pg_cron com x-cron-secret (ou pela equipe com login)
+
+[functions.nfe]
+verify_jwt = true
+
+[functions.pedido-externo]
+verify_jwt = false   # integrador (Bling/Tiny/Make) manda x-integration-secret
+
+[functions.integracoes]
+verify_jwt = true
+
+[functions.ia-analise]
+verify_jwt = true
+
+[functions.teste-carga]
+verify_jwt = false
+
+[functions.apresentacao]
+verify_jwt = false

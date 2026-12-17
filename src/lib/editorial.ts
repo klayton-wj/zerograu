@@ -1,0 +1,18 @@
+import { Beer, CupSoda, Flame, GlassWater, Gift, Martini, Sparkles, Wine, Snowflake, Zap, Grape, type LucideIcon } from "lucide-react";
+
+/** Cor e ícone de cada seção da loja (ver scripts/montar-demo.py). */
+export const CATEGORY_LOOK: Record<string, { icon: LucideIcon; tint: string; ink: string }> = {
+  cervejas: { icon: Beer, tint: "bg-sol-100", ink: "text-[#8a5a00]" },
+  whisky: { icon: GlassWater, tint: "bg-algodao-100", ink: "text-[#8a5a00]" },
+  vodka: { icon: Snowflake, tint: "bg-elefante-100", ink: "text-elefante-600" },
+  gin: { icon: Martini, tint: "bg-menta-100", ink: "text-elefante-600" },
+  cachaca: { icon: CupSoda, tint: "bg-sol-100", ink: "text-[#8a5a00]" },
+  destilados: { icon: Flame, tint: "bg-algodao-100", ink: "text-[#8a3a00]" },
+  licores: { icon: Sparkles, tint: "bg-lilas-100", ink: "text-lilas" },
+  vinhos: { icon: Wine, tint: "bg-lilas-100", ink: "text-lilas" },
+  energeticos: { icon: Zap, tint: "bg-elefante-100", ink: "text-elefante-600" },
+  "gelo-carvao": { icon: Snowflake, tint: "bg-nuvem", ink: "text-tinta" },
+  combos: { icon: Gift, tint: "bg-sol-100", ink: "text-[#8a5a00]" },
+};
+const FALLBACK = Object.values(CATEGORY_LOOK);
+export const lookFor = (slug: string, i = 0) => CATEGORY_LOOK[slug] ?? FALLBACK[i % FALLBACK.length] ?? { icon: Grape, tint: "bg-nuvem", ink: "text-tinta" };
