@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { BrandMark, Wordmark } from "./brand-mark";
+import { BrandMark } from "./brand-mark";
 
 const KEY = "zerograu:maior-de-18";
 
@@ -29,7 +29,7 @@ export function AgeGate() {
   return (
     <div role="dialog" aria-modal="true" aria-labelledby="idade-h" className="fixed inset-0 z-[100] grid place-items-center bg-tinta/95 p-5 backdrop-blur">
       <div className="w-full max-w-md rounded-[2rem] bg-white p-8 text-center shadow-2xl">
-        <div className="flex items-center justify-center gap-2"><BrandMark size={52} /><Wordmark className="text-3xl" /></div>
+        <div className="flex justify-center"><BrandMark size={130} /></div>
         {state === "ask" ? (
           <>
             <h2 id="idade-h" className="mt-6 text-4xl">Você tem 18 anos ou mais?</h2>

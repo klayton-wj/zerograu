@@ -64,8 +64,9 @@ Next.js 16 (App Router, `output: "export"`) · TypeScript · Tailwind CSS 4 · c
 - Links internos com barra final (`/entrar/`) por causa do `trailingSlash: true`.
 - Visual Zero Grau (tokens com nomes herdados em `globals.css`): geada `#eef6f9` (leite), azul-noite `#0e1d2c` (tinta,
   também botão de compra = rosa), azul-gelo `#1fa9dc` (menta), âmbar de cerveja `#f2a516` (sol), espuma `#f7efe0` (linho),
-  vinho `#7a2e3b` (lilás). Títulos Bagel Fat One 400, texto Manrope. Símbolo em `components/layout/brand-mark.tsx`
-  (tampinha com floco de gelo e sinal de grau); faixa de três cores (`Wave`) entre seções.
+  vinho `#7a2e3b` (lilás). Títulos Bagel Fat One 400, texto Manrope. Logo = arte da marca (floco de gelo com ZERO GRAU) em
+  `public/logo-zerograu.png` e `-160.png`, usada por `BrandMark`; roxo `#6b3fd4` (lilás) e magenta `#d61f7f` das artes;
+  fundo escuro `noite` `#0b1236`; faixa gelo/roxo/magenta (`Wave`) entre seções.
 - Bebida alcoólica: aviso +18 na primeira visita (`components/layout/age-gate.tsx`, guardado no aparelho), cadastro exige
   18 anos (data de nascimento), rodapé e páginas com "Venda proibida para menores de 18 anos. Beba com moderação."
 - Mobile primeiro: botões com no mínimo 48px de altura, inputs com `inputMode` certo, máscaras BR.
@@ -102,8 +103,11 @@ docs/ARQUITETURA.md    fluxos, modelo de dados e plano de sprints
 ```
 
 ## Loja
-- `src/app/page.tsx`: faixa de avisos, cabeçalho com busca e menu de seções, abertura escura com o banner
-  (`public/banner-zerograu.jpg`), selos, grade de seções (`lib/editorial.ts`), "Mais pedidos" (destaques),
+- `src/app/page.tsx`: faixa de avisos, cabeçalho com busca e menu de seções, abertura escura com a cena 3D
+  (`components/home/hero-3d.tsx`, three.js carregado só no navegador: lata com o rótulo `public/lata-rotulo.jpg`,
+  gotas, cubos de gelo, floco do logo ao fundo, geada e névoa; segue mouse e rolagem; parada com "reduzir movimento";
+  pausa fora da tela), selos, banner da campanha (`public/banner-zerograu.jpg`, botões desenhados viram links por
+  área), grade de seções (`lib/editorial.ts`), "Mais pedidos" (destaques),
   abas por seção (`CategoryShelf`), "Para festa, bar e revenda" (produtos com caixa), como funciona, conta e atacado.
 - Seções: Cervejas, Whisky, Vodka, Gin, Cachaça, Rum/tequila/conhaque, Licores e aperitivos, Vinhos e espumantes,
   Energéticos e sem álcool, Gelo e carvão, Combos. Atalhos curtos em `CATEGORY_ALIASES`.

@@ -10,7 +10,7 @@
   --color-elefante: #8fd8f2;     /* gelo claro */
   --color-elefante-100: #e1f3fa;
   --color-elefante-600: #0b6f98; /* links (azul-gelo escuro, AA) */
-  --color-tinta: #0e1d2c;        /* texto: azul-noite */
+  --color-tinta: #0f1a3d;        /* texto: azul-noite */
   --color-tinta-soft: #44586b;
   --color-rosa: #0e1d2c;         /* botão de compra: azul-noite (contraste AA com branco) */
   --color-rosa-escuro: #1d3550;
@@ -20,8 +20,10 @@
   --color-sol-100: #fff1d1;
   --color-menta: #1fa9dc;        /* azul-gelo */
   --color-menta-100: #dff3fb;
-  --color-lilas: #7a2e3b;        /* vinho */
-  --color-lilas-100: #f6e4e7;
+  --color-lilas: #6b3fd4;        /* roxo das artes */
+  --color-lilas-100: #ece6fb;
+  --color-magenta: #d61f7f;      /* magenta das artes (detalhes) */
+  --color-noite: #0b1236;        /* fundo escuro das artes */
   --color-linho: #f7efe0;        /* espuma */
   --color-erro: #b4233c;
   --color-ok: #2f7d5b;

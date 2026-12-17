@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BrandMark, Wordmark } from "@/components/layout/brand-mark";
+import { BrandMark } from "@/components/layout/brand-mark";
 import { Wave } from "@/components/home/wave";
 import { MobileTabBar } from "./mobile-tabbar";
 import { whatsappLink } from "@/lib/utils";
@@ -13,8 +13,8 @@ export function StoreFooter() {
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-6 gap-y-10 px-5 py-12 lg:grid-cols-4 lg:py-14">
         <div className="col-span-2 lg:col-span-1">
           <p className="flex items-center gap-3 font-display text-3xl text-white">
-            <BrandMark size={48} onDark />
-            <Wordmark className="text-white" ampClass="text-sol" />
+            <BrandMark size={96} />
+            <span className="text-2xl text-elefante">BEBIDAS</span>
           </p>
           <p className="mt-3 text-[0.95rem]">Adega e distribuidora em São Paulo, SP, filial da Casa da Bebida. Varejo por unidade e atacado em caixa fechada, com entrega ou retirada na loja.</p>
         </div>

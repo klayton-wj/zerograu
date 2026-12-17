@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 export function Wave({ className, flip }: { className?: string; flip?: boolean }) {
   return (
     <div aria-hidden className={cn("flex h-2 w-full", flip && "flex-row-reverse", className)}>
-      <span className="flex-[3] bg-menta" /><span className="flex-[2] bg-sol" /><span className="flex-[2] bg-tinta" />
+      <span className="flex-[3] bg-menta" /><span className="flex-[2] bg-lilas" /><span className="flex-[2] bg-magenta" />
     </div>
   );
 }
@@ -16,7 +16,7 @@ export function SectionTitle({ children, kicker, className }: { children: React.
     <div className={className}>
       {kicker && <p className="mb-1 text-lg font-bold text-elefante-600">{kicker}</p>}
       <h2 className="text-4xl sm:text-5xl">{children}</h2>
-      <span aria-hidden className="mt-3 flex h-1.5 w-24 overflow-hidden rounded-full"><span className="flex-[3] bg-menta" /><span className="flex-[2] bg-sol" /><span className="flex-[2] bg-tinta" /></span>
+      <span aria-hidden className="mt-3 flex h-1.5 w-24 overflow-hidden rounded-full"><span className="flex-[3] bg-menta" /><span className="flex-[2] bg-lilas" /><span className="flex-[2] bg-magenta" /></span>
     </div>
   );
 }

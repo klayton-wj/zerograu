@@ -3,6 +3,7 @@ import { Building2, MapPin, MessageCircle, ShieldCheck, Snowflake, Truck, UserRo
 import { StoreHeader } from "@/components/store/store-header";
 import { StoreFooter, WhatsAppFloat } from "@/components/store/store-footer";
 import { BoxShelf, CategoryShelf, FeaturedShelf } from "@/components/home/shelf";
+import { Hero3D } from "@/components/home/hero-3d";
 import { SectionTitle, Wave } from "@/components/home/wave";
 import { DEMO_CATEGORIES, hasBox } from "@/lib/catalog";
 import { buildProducts } from "@/lib/catalog-build";
@@ -32,27 +33,27 @@ export default async function Home() {
     <>
       <StoreHeader />
       <main>
-        {/* Abertura */}
-        <section className="relative overflow-hidden bg-tinta text-white" aria-labelledby="h1">
-          <div aria-hidden className="absolute inset-0 opacity-40 [background:radial-gradient(ellipse_at_70%_30%,#1fa9dc_0%,transparent_55%)]" />
-          <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-5 py-10 lg:grid-cols-[1.05fr_1fr] lg:py-14">
-            <div className="order-2 lg:order-1">
+        {/* Abertura: cena 3D com a lata e o gelo */}
+        <section className="relative overflow-hidden bg-noite text-white" aria-labelledby="h1">
+          <div aria-hidden className="absolute inset-0 [background:radial-gradient(ellipse_at_75%_40%,rgba(47,214,255,.28)_0%,transparent_50%),radial-gradient(ellipse_at_95%_90%,rgba(214,31,127,.30)_0%,transparent_45%),radial-gradient(ellipse_at_10%_100%,rgba(107,63,212,.35)_0%,transparent_50%)]" />
+          <div className="relative mx-auto grid max-w-7xl items-center gap-2 px-5 lg:grid-cols-[1fr_1.1fr]">
+            <Hero3D className="order-1 h-[360px] [mask-image:radial-gradient(closest-side,#000_72%,transparent)] sm:h-[440px] lg:order-2 lg:h-[600px]" />
+            <div className="order-2 pb-12 lg:order-1 lg:py-16">
               <p className="text-lg font-bold text-elefante">Adega e distribuidora · São Paulo</p>
-              <h1 id="h1" className="mt-3 text-5xl leading-[0.95] sm:text-6xl lg:text-7xl">Bebida trincando em minutos na sua porta</h1>
+              <h1 id="h1" className="mt-3 bg-[linear-gradient(180deg,#ffffff_0%,#dff6ff_45%,#7fd6f7_62%,#eafaff_100%)] bg-clip-text text-5xl leading-[0.95] text-transparent drop-shadow-[0_0_24px_rgba(47,214,255,.35)] sm:text-6xl lg:text-7xl">
+                Bebida trincando em minutos na sua porta
+              </h1>
               <p className="mt-5 max-w-xl text-lg text-white/80">
                 Cervejas, whiskies, vodkas, gins, cachaças, energéticos, gelo e carvão. Varejo por unidade e atacado em caixa fechada.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <Link href="/produtos/" className="inline-flex min-h-14 items-center rounded-full bg-sol px-8 text-lg font-extrabold text-tinta hover:bg-white">Ver cardápio</Link>
+                <Link href="/produtos/" className="inline-flex min-h-14 items-center rounded-full bg-sol px-8 text-lg font-extrabold text-tinta shadow-[0_0_30px_rgba(242,165,22,.35)] hover:bg-white">Ver cardápio</Link>
                 <a href={whatsappLink("Oi! Vim pelo site da Zero Grau e quero fazer um pedido.")} target="_blank" rel="noreferrer"
-                  className="inline-flex min-h-14 items-center gap-2 rounded-full border-2 border-white/30 px-7 text-lg font-extrabold hover:border-white">
+                  className="inline-flex min-h-14 items-center gap-2 rounded-full border-2 border-[#3ee07a]/70 px-7 text-lg font-extrabold shadow-[0_0_24px_rgba(62,224,122,.25)] hover:border-white">
                   <MessageCircle className="size-5" aria-hidden /> Pedir no WhatsApp
                 </a>
               </div>
             </div>
-            <figure className="order-1 overflow-hidden rounded-[2rem] shadow-[0_30px_60px_-20px_rgba(0,0,0,.6)] ring-1 ring-elefante/40 lg:order-2">
-              <img src={`${base}/banner-zerograu.jpg`} alt="Lata gelada da Zero Grau Bebidas sobre gelo, com o nome Zero Grau Bebidas em letras congeladas" className="aspect-video w-full object-cover" />
-            </figure>
           </div>
         </section>
         <Wave />
@@ -66,6 +67,16 @@ export default async function Home() {
               </li>
             ))}
           </ul>
+        </section>
+
+        {/* Banner da campanha (arte da marca); as áreas dos botões desenhados são clicáveis */}
+        <section className="mx-auto max-w-7xl px-5 pt-8" aria-label="Zero Grau Bebidas: o melhor lugar, o melhor preço online">
+          <div className="relative overflow-hidden rounded-[2rem] shadow-[0_24px_50px_-24px_rgba(11,18,54,.8)]">
+            <img src={`${base}/banner-zerograu.jpg`} alt="Lata gelada da Zero Grau no gelo: o melhor lugar, o melhor preço online. Bebida gelada trincando, entrega rápida na sua porta." className="block w-full" loading="lazy" />
+            <a href={whatsappLink("Oi! Vim pelo site da Zero Grau e quero fazer um pedido.")} target="_blank" rel="noreferrer" aria-label="Pedir agora no WhatsApp"
+              className="absolute left-[43.4%] top-[67.6%] h-[7.6%] w-[25%] rounded-xl focus-visible:outline-4" />
+            <Link href="/produtos/" aria-label="Ver cardápio online" className="absolute left-[69.9%] top-[67.6%] h-[7.6%] w-[18.6%] rounded-xl focus-visible:outline-4" />
+          </div>
         </section>
 
         {/* Categorias */}
