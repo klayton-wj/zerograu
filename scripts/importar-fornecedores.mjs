@@ -18,7 +18,14 @@ async function get(url) {
     try {
       const r = await fetch(url, { headers: { "user-agent": UA, accept: "text/html,application/xml,*/*" }, redirect: "follow" });
       if (r.status === 429 || r.status >= 500) { await sleep(5000 * (i + 1)); continue; }
-      return { status: r.status, url: r.url, text: r.ok ? await r.text() : "" };
+      if (!r.ok) return { status: r.status, url: r.url, text: "" };
+      // Algumas lojas ainda servem em ISO-8859-1: decodifica pelo charset do cabeçalho ou da <meta>
+      const buf = new Uint8Array(await r.arrayBuffer());
+      let cs = (r.headers.get("content-type") ?? "").match(/charset=([\w-]+)/i)?.[1];
+      if (!cs) cs = new TextDecoder("latin1").decode(buf.slice(0, 4000)).match(/<meta[^>]+charset=["']?([\w-]+)/i)?.[1];
+      let text;
+      try { text = new TextDecoder((cs ?? "utf-8").toLowerCase()).decode(buf); } catch { text = new TextDecoder("utf-8").decode(buf); }
+      return { status: r.status, url: r.url, text };
     } catch (e) { await sleep(3000); }
   }
   return { status: 0, url, text: "" };
@@ -73,7 +80,7 @@ function parseProduct(html, url) {
     products.push(...list.filter((d) => d && [d["@type"]].flat().includes("Product")));
   }
   const p = name ? products.find((d) => fold(d.name) === fold(name)) : products.length === 1 && !name ? products[0] : null;
-  const metaPrice = num(meta(html, "product:price:amount") ?? meta(html, "og:price:amount") ?? meta(html, "tiendanube:price") ?? meta(html, "price"));
+  const metaPrice = num(meta(html, "product:price:amount") ?? meta(html, "og:price:amount") ?? meta(html, "nuvemshop:price") ?? meta(html, "tiendanube:price") ?? meta(html, "price"));
   const isProduct = !!p || /product/i.test(meta(html, "og:type") ?? "") || metaPrice != null;
   if (!name || !isProduct) return null;
   let price = metaPrice, available = null, gtin = null, sku = null, brand = meta(html, "product:brand"), category = null;
@@ -91,7 +98,9 @@ function parseProduct(html, url) {
     if (p.description) description = decode(String(p.description)).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
   }
   if (available == null) {
-    const av = meta(html, "product:availability") ?? meta(html, "og:availability");
+    const stock = meta(html, "nuvemshop:stock") ?? meta(html, "tiendanube:stock");
+    if (stock != null && stock !== "") available = Number(stock) > 0;
+    const av = available == null ? meta(html, "product:availability") ?? meta(html, "og:availability") : null;
     if (av) available = /in ?stock|instock|disponivel/i.test(fold(av));
   }
   return { url, name, price, price_from: p ? "jsonld" : metaPrice != null ? "meta" : null, available, gtin, sku, brand, category, image,
