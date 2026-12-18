@@ -92,8 +92,9 @@ scripts/               catalogo_marcas.py = fabricantes, marcas, seções e prod
                        (só o que a loja não tem, sem esgotados; preço = do sócio) e data/fotos.json (foto do sócio para cada
                        produto, inclusive os próprios quando é a mesma garrafa vendida por unidade; nunca foto de pack para
                        unidade; versão zero/sem açúcar separada; exceções em SEM_FOTO). baixar-fotos.mjs (Actions, workflow
-                       baixar-fotos no mesmo branch) grava public/produtos/<slug>.webp (600 px); montar-demo.py usa a foto
-                       quando o .webp existe e a ilustração .svg quando não. Seções vazias não são publicadas. O catálogo real virá
+                       baixar-fotos no mesmo branch) grava public/produtos/<slug>.webp (600 px). Decisão do dono: produto SEM
+                       foto real NÃO vai para o site (montar-demo.py pula e lista em data/sem-foto.json); quando o próprio
+                       fica fora, o anúncio do sócio (ex.: pack de 12 latas) entra no lugar (2ª passada do juntar). Seções vazias não são publicadas. O catálogo real virá
                        da exportação do painel da Casa da Bebida (plataforma MKX): o site deles bloqueia robôs (Cloudflare
                        + robots.txt contra IA), então NÃO raspe o site; use o arquivo exportado.
 supabase/functions/    Edge Functions (Deno, arquivo único cada): ai-assistente (Gemini), frete e etiqueta (Melhor Envio),
@@ -132,8 +133,8 @@ docs/ARQUITETURA.md    fluxos, modelo de dados e plano de sprints
   Atacado (CNPJ aprovado) em `wholesale_prices`. `hasBox` em `lib/catalog.ts`.
 - Filtros (`lib/filters.ts`, com testes): fabricante (`fab`), marca (`marca`), volume (`vol`), preço da unidade (`preco`),
   vende em caixa (`caixa`), ordem. O filtro só mostra fabricantes/marcas que existem na lista (`brandOptions`).
-- Fotos: reais, dos sites dos sócios (autorizado pelo dono, que é sócio deles); ~130 produtos sem foto do sócio ficam
-  com a ilustração. Preços: dos sócios (balcão) ou referência de mercado (dez/2026) nos 210 próprios. Há aviso de
+- Fotos: reais, dos sites dos sócios (autorizado pelo dono, que é sócio deles). Sem foto = fora do site. Não use foto
+  achada no Google (direitos de terceiros); fonte boa para as que faltam: BEES/HEI Shop ou fotos tiradas na loja. Preços: dos sócios (balcão) ou referência de mercado (dez/2026) nos 210 próprios. Há aviso de
   demonstração no site. Trocar pelos preços reais (com margem) antes de vender.
 - Entrega em São Paulo em **1 a 3 dias úteis** (distribuidora): nunca prometa entrega no mesmo dia, "em minutos",
   "na hora" ou bebida entregue gelada. Frete combinado no WhatsApp (a função `frete`/Melhor Envio é herança e não se aplica).

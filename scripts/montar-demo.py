@@ -63,7 +63,7 @@ def main():
         if f.endswith(".svg"):
             os.remove(os.path.join(pdir, f))
     marcas = {m[0] for m in MARCAS}
-    rows, slugs = [], set()
+    rows, slugs, sem_foto = [], set(), []
     socios = [tuple(r[:10]) for r in P_SOCIOS]
     for slug, name, vol, cat, price, box, feat, kind, color, brand in [*P, *socios]:
         assert not brand or brand in marcas, f"marca desconhecida: {brand}"
@@ -71,13 +71,16 @@ def main():
         slugs.add(slug)
         unit = r90(price) if price >= 20 else round(price * 100)
         box_price = r90(unit / 100 * box * 0.92) if box else 0  # caixa ~8% mais barata por unidade
-        foto = os.path.exists(os.path.join(pdir, f"{slug}.webp"))  # foto real (baixar-fotos.mjs) ou ilustração
-        rows.append([slug, name, vol, cat, unit, box, box_price, feat, brand, "w" if foto else ""])
+        foto = os.path.exists(os.path.join(pdir, f"{slug}.webp"))  # foto real (baixar-fotos.mjs)
         if not foto:
-            open(os.path.join(pdir, f"{slug}.svg"), "w").write(svg(kind, color))
+            sem_foto.append(slug)
+            continue  # decisão do dono: produto sem foto real não vai para o site
+        rows.append([slug, name, vol, cat, unit, box, box_price, feat, brand, "w"])
     for slug, name, desc, price, kind, color in C:
-        rows.append([slug, name, desc, "combos", round(price * 100), 0, 0, 1, "", ""])
-        open(os.path.join(pdir, f"{slug}.svg"), "w").write(svg(kind, color))
+        if not os.path.exists(os.path.join(pdir, f"{slug}.webp")):
+            sem_foto.append(slug)
+            continue
+        rows.append([slug, name, desc, "combos", round(price * 100), 0, 0, 1, "", "w"])
     com_produto = {r[3] for r in rows}
     secoes = [(s, n) for s, n in SECOES if s in com_produto]
     json.dump([[s, n, i] for i, (s, n) in enumerate(secoes)], open(os.path.join(ROOT, "src/lib/secoes.json"), "w"), ensure_ascii=False)
@@ -85,7 +88,8 @@ def main():
     json.dump({"fabricantes": [list(f) for f in FABRICANTES], "marcas": [list(m) for m in MARCAS]},
               open(os.path.join(ROOT, "src/lib/marcas.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     write_sql(rows)
-    print(len(rows), "produtos,", len(P_SOCIOS), "deles vindos dos sócios,", len(secoes), "seções,", len(MARCAS), "marcas")
+    print(len(rows), "produtos no site,", len(sem_foto), "fora por não terem foto,", len(secoes), "seções")
+    json.dump(sem_foto, open(os.path.join(ROOT, "data/sem-foto.json"), "w"), ensure_ascii=False, indent=0)
 
 def q(v):
     return "null" if v is None else "'" + str(v).replace("'", "''") + "'"
@@ -139,9 +143,9 @@ on conflict (variant_id, min_qty) do update set unit_price_cents = excluded.unit
 
 delete from public.banners;
 insert into public.banners (title, subtitle, cta_label, cta_href, side_image_url, theme, sort_order) values
-  ('As marcas que você procura', 'Ambev, Heineken, Petrópolis, Diageo, Pernod Ricard, Bacardi, Brown-Forman, Campari e Coca-Cola. Entrega em São Paulo em 1 a 3 dias úteis.', 'Ver cardápio', '/produtos/', '/produtos/heineken-lata-350.' || (select ext from _p where slug = 'heineken-lata-350'), 'azul', 1),
-  ('Caixa fechada sai mais barato', 'Para festa, bar e revenda: escolha a caixa na página do produto. CNPJ tem preço de atacado.', 'Comprar no atacado', '/revenda/', '/produtos/corona-long-neck-330.' || (select ext from _p where slug = 'corona-long-neck-330'), 'linho', 2),
-  ('Combos para o churrasco e o esquenta', 'Destilado, energético, cerveja e refrigerante no mesmo pedido, com preço fechado.', 'Ver combos', '/categoria/combos/', '/produtos/combo-churrasco.' || (select ext from _p where slug = 'combo-churrasco'), 'rosa', 3);
+  ('As marcas que você procura', 'Ambev, Heineken, Petrópolis, Diageo, Pernod Ricard, Bacardi, Brown-Forman, Campari e Coca-Cola. Entrega em São Paulo em 1 a 3 dias úteis.', 'Ver cardápio', '/produtos/', '/produtos/johnnie-walker-red-label-1l.webp', 'azul', 1),
+  ('Caixa fechada sai mais barato', 'Para festa, bar e revenda: escolha a caixa na página do produto. CNPJ tem preço de atacado.', 'Comprar no atacado', '/revenda/', '/produtos/corona-long-neck-330.webp', 'linho', 2),
+  ('Kits e presentes', 'Kits com taça, copo e balde para presentear, com preço fechado.', 'Ver kits', '/categoria/combos/', '/produtos/tanqueray-750.webp', 'rosa', 3);
 drop table if exists _p;
 """)
     open(os.path.join(ROOT, "supabase/catalogo_zerograu.sql"), "w").write("\n".join(out))

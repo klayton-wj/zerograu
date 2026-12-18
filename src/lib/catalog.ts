@@ -84,9 +84,9 @@ export const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g
 const B = (id: string, title: string, subtitle: string, cta_label: string, cta_href: string, side: string, theme: Banner["theme"]): Banner =>
   ({ id, title, subtitle, cta_label, cta_href, image_url: null, image_mobile_url: null, text_side: "left", dark_text: true, side_image_url: DEMO_PRODUCTS.find((p) => p.slug === side)?.images[0] ?? `/produtos/${side}.svg`, theme });
 export const DEMO_BANNERS: Banner[] = [
-  B("b1", "As marcas que você procura", "Ambev, Heineken, Petrópolis, Diageo, Pernod Ricard, Bacardi, Brown-Forman, Campari e Coca-Cola. Entrega em São Paulo em 1 a 3 dias úteis.", "Ver cardápio", "/produtos/", "heineken-lata-350", "azul"),
+  B("b1", "As marcas que você procura", "Ambev, Heineken, Petrópolis, Diageo, Pernod Ricard, Bacardi, Brown-Forman, Campari e Coca-Cola. Entrega em São Paulo em 1 a 3 dias úteis.", "Ver cardápio", "/produtos/", "johnnie-walker-red-label-1l", "azul"),
   B("b2", "Caixa fechada sai mais barato", "Para festa, bar e revenda: escolha a caixa na página do produto. CNPJ tem preço de atacado.", "Comprar no atacado", "/revenda/", "corona-long-neck-330", "linho"),
-  B("b3", "Combos para o churrasco e o esquenta", "Destilado, energético, cerveja e refrigerante no mesmo pedido, com preço fechado.", "Ver combos", "/categoria/combos/", "combo-churrasco", "rosa"),
+  B("b3", "Kits e presentes", "Kits com taça, copo e balde para presentear, com preço fechado.", "Ver kits", "/categoria/combos/", "tanqueray-750", "rosa"),
 ];
 
 export async function fetchCategories(): Promise<Category[]> {

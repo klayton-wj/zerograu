@@ -169,7 +169,7 @@ def titulo(name):
     return name
 
 
-def main():
+def main(own_com_foto=None):
     feeds = []
     ddir = os.path.join(ROOT, "data/fornecedores")
     for f in sorted(os.listdir(ddir)) if os.path.isdir(ddir) else []:
@@ -183,6 +183,8 @@ def main():
     # catálogo atual: por volume -> lista de tokens
     have = {}
     for slug, name, vol, _s, _p, _b, _f, _k, _c, brand in P:
+        if own_com_foto is not None and slug not in own_com_foto:
+            continue  # produto próprio sem foto sai do site: o anúncio do sócio (ex.: o pack) entra no lugar
         _, ml = volume(vol)
         have.setdefault(ml, []).append((tokens(name), slug))
     fotos = {}  # slug -> foto do sócio (produtos que a loja já tinha e os novos)
@@ -248,6 +250,8 @@ def main():
     # Fotos conferidas à mão que não são do produto (o anúncio do sócio usa a foto de outra versão)
     SEM_FOTO = {"red-bull-sugarfree-250"}
     fotos = {k: v[0] for k, v in fotos.items() if k not in SEM_FOTO}
+    if own_com_foto is None:
+        return {s for s, *_ in P if s in fotos}
     for r_ in out:
         if r_[13]:
             fotos[r_[0]] = r_[13]
@@ -272,4 +276,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(main())
