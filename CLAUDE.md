@@ -19,7 +19,8 @@ Navegador (Next.js estático)
 
 - **Hospedagem**: GitHub (código + Actions). GitHub Pages = homologação/demo (os termos do Pages
   proíbem e-commerce). Produção = Cloudflare Pages ligado ao mesmo repositório (grátis, uso comercial ok).
-- **Banco**: Supabase. Free para desenvolver; Pro quando houver venda real (backups diários, sem pausa).
+- **Banco**: Supabase, projeto `rnlftabwudmpnlnehspc` (endereço e chave anon no `deploy-pages.yml`; públicos, protegidos por RLS).
+  Supabase. Free para desenvolver; Pro quando houver venda real (backups diários, sem pausa).
 - Sem instalar nada no PC: o site sobe pelo workflow `.github/workflows/deploy-pages.yml`; as migrations são
   aplicadas no SQL Editor do Supabase, uma por vez, na ordem dos arquivos (ver README).
 
@@ -60,6 +61,8 @@ Next.js 16 (App Router, `output: "export"`) · TypeScript · Tailwind CSS 4 · c
 ## Convenções
 - Interface e mensagens de erro em **pt-BR**; código (tabelas, colunas, funções, variáveis) em **inglês**.
 - Valores de status/enums em pt-BR MAIÚSCULO: `AGUARDANDO_PAGAMENTO`, `NA_FILA_BORDADO`, `ATACADO`...
+- Listas que podem passar de 1000 linhas (produtos, variações) usam `fetchAll` (`lib/supabase/fetch-all.ts`):
+  o Supabase devolve no máximo 1000 por consulta. Filtros `in` com muitos ids vão em pedaços (`chunk`).
 - Erros do banco já saem em pt-BR (`raise exception 'Estoque insuficiente para: %'`): mostre direto ao usuário.
 - Links internos com barra final (`/entrar/`) por causa do `trailingSlash: true`.
 - Visual Zero Grau (tokens com nomes herdados em `globals.css`): geada `#eef6f9` (leite), azul-noite `#0e1d2c` (tinta,
