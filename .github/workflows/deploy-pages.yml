@@ -39,8 +39,10 @@ jobs:
           NEXT_TELEMETRY_DISABLED: 1
           # Ex.: /zerograu quando o site fica em usuario.github.io/zerograu (calculado automaticamente)
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
-          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+          # Endereço e chave anon do Supabase: públicos por natureza (vão no site para todo visitante); os dados
+          # são protegidos pelo RLS. Uma variável do repositório com o mesmo nome, se existir, tem prioridade.
+          NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL || 'https://rnlftabwudmpnlnehspc.supabase.co' }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJubGZ0YWJ3dWRtcG5sbmVoc3BjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc1NjA2MzIsImV4cCI6MjExMzEzNjYzMn0.lgVzJDN7QEk-_ENwGJvoRMIO6MblqSI3P8TB5BkRmBw' }}
           NEXT_PUBLIC_WHATSAPP: ${{ vars.NEXT_PUBLIC_WHATSAPP }}
           NEXT_PUBLIC_INSTAGRAM: ${{ vars.NEXT_PUBLIC_INSTAGRAM }}
           NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
