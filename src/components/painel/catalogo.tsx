@@ -10,6 +10,7 @@ import { getSupabase } from "@/lib/supabase/client";
 import { fetchWholesalePrices, imageUrl } from "@/lib/catalog";
 import { SITE_URL } from "@/lib/site-url";
 import { brl } from "@/lib/utils";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 
 type CatProduct = { id: string; name: string; slug: string; description: string | null; images: string[]; reference: string | null; dimensions: string | null;
   production_days: number; is_customizable: boolean; sold_wholesale: boolean; categories: { name: string; slug: string; sort_order: number } | null;
@@ -28,8 +29,8 @@ export function Catalogo() {
   const [cats, setCats] = useState<Set<string>>(new Set());
   useEffect(() => {
     const db = getSupabase();
-    db.from("products").select("id, name, slug, description, images, reference, dimensions, production_days, is_customizable, sold_wholesale, categories(name, slug, sort_order), product_variants(id, sku, name, retail_price_cents, active, sort_order)")
-      .eq("active", true).order("name").then(async ({ data }) => {
+    fetchAll<CatProduct>((from, to) => db.from("products").select("id, name, slug, description, images, reference, dimensions, production_days, is_customizable, sold_wholesale, categories(name, slug, sort_order), product_variants(id, sku, name, retail_price_cents, active, sort_order)")
+      .eq("active", true).order("name").order("id").range(from, to) as never).then(async ({ data }) => {
         const list = ((data as unknown as CatProduct[]) ?? []).map((p) => ({ ...p, product_variants: p.product_variants.filter((v) => v.active).sort((a, b) => a.sort_order - b.sort_order) }));
         setProducts(list);
         setCats(new Set(list.map((p) => p.categories?.name ?? "Outros")));

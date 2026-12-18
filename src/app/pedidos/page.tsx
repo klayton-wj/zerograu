@@ -16,6 +16,7 @@ import { callFunction } from "@/lib/functions";
 import { lookupCep } from "@/lib/brasil-api";
 import { maskCep, maskPhone, onlyDigits } from "@/lib/validators/documents";
 import { brl, cn } from "@/lib/utils";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 
 type Task = { id: string; status: string; title: string; customization: Record<string, string> | null; customization_required: boolean };
 type Item = { id: string; product_name: string; variant_name: string | null; quantity: number; unit_price_cents: number; customization: Record<string, string> | null; variant_id: string | null };
@@ -750,8 +751,8 @@ function ManualOrder({ onClose, onCreated }: { onClose: () => void; onCreated: (
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    getSupabase().from("product_variants").select("id, sku, name, retail_price_cents, products!inner(name, is_customizable, active)").eq("active", true).eq("products.active", true).order("sku")
-      .then(({ data }) => setVariants((data as unknown as VariantOpt[]) ?? []));
+    fetchAll<VariantOpt>((from, to) => getSupabase().from("product_variants").select("id, sku, name, retail_price_cents, products!inner(name, is_customizable, active)").eq("active", true).eq("products.active", true).order("sku").order("id").range(from, to) as never)
+      .then(({ data }) => setVariants(data));
   }, []);
   const total = lines.reduce((s, l) => s + l.variant.retail_price_cents * l.quantity, 0) + (inputToCents(shipping) ?? 0);
 

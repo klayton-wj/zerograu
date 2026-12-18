@@ -17,11 +17,18 @@ export function buildProducts(): Promise<Product[]> {
     const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
     if (!url || !key) return demo();
     try {
-      const res = await fetch(`${url}/rest/v1/products?select=${SELECT}&active=eq.true&order=name`, {
-        headers: { apikey: key, Authorization: `Bearer ${key}` },
-      });
-      if (!res.ok) throw new Error(String(res.status));
-      const list = (await res.json()) as Product[];
+      // O PostgREST devolve no máximo 1000 linhas por vez: lê em páginas até acabar.
+      const list: Product[] = [];
+      for (let offset = 0; ; offset += 1000) {
+        const res = await fetch(`${url}/rest/v1/products?select=${SELECT}&active=eq.true&order=name,id&limit=1000&offset=${offset}`, {
+          headers: { apikey: key, Authorization: `Bearer ${key}` },
+        });
+        if (!res.ok) throw new Error(String(res.status));
+        const page = (await res.json()) as Product[];
+        list.push(...page);
+        if (page.length < 1000) break;
+      }
+      console.log(`[build] ${list.length} produtos lidos do banco`);
       return list.length ? list.map((p) => ({ ...p, product_variants: p.product_variants.filter((v) => v.active) })) : demo();
     } catch (err) {
       console.warn("[build] catálogo indisponível, usando o de reserva:", err);

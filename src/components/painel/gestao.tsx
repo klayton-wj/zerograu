@@ -10,6 +10,7 @@ import { callFunction } from "@/lib/functions";
 import { fetchWholesalePrices, imageUrl } from "@/lib/catalog";
 import { maskPhone } from "@/lib/validators/documents";
 import { brl, cn } from "@/lib/utils";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 
 type Msg = { tone: "ok" | "error"; text: string } | null;
 const Pills = <T extends string>({ value, options, onChange, label }: { value: T; options: [T, string][]; onChange: (v: T) => void; label: string }) => (
@@ -41,7 +42,7 @@ export function Ficha() {
   const [err, setErr] = useState<string | null>(null);
   const db = getSupabase();
   useEffect(() => {
-    db.from("product_variants").select("id, sku, name, products!inner(name)").eq("active", true).order("sku").then(({ data }) => setVariants((data as unknown as VariantRow[]) ?? []));
+    fetchAll<VariantRow>((from, to) => db.from("product_variants").select("id, sku, name, products!inner(name)").eq("active", true).order("sku").order("id").range(from, to) as never).then(({ data }) => setVariants(data));
     db.from("inventory_items").select("*").eq("active", true).order("name").then(({ data }) => setItems((data as Item[]) ?? []));
   }, [db]);
   const load = useCallback(async () => {

@@ -10,6 +10,7 @@ import { friendlyError } from "@/lib/supabase/errors";
 import { blobToBase64, callFunction, compressImage, slugify, uploadImage } from "@/lib/functions";
 import { productHref, type Category, type CustomField } from "@/lib/catalog";
 import { brl, cn } from "@/lib/utils";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 
 type VariantForm = { id?: string; sku: string; name: string; retail: string; compare: string; wholesale: string; weight: string; active: boolean };
 type Form = {
@@ -65,7 +66,7 @@ export function Produtos() {
   const load = useCallback(async () => {
     const sb = getSupabase();
     const [{ data, error }, { data: c }] = await Promise.all([
-      sb.from("products").select("id, name, slug, images, active, featured, category_id, description, is_customizable, production_days, sold_retail, sold_wholesale, seo_title, seo_description, tags, reference, dimensions, customization_schema, product_variants(id, sku, name, retail_price_cents, compare_at_price_cents, weight_grams, active, sort_order, wholesale_prices(min_qty, unit_price_cents))").order("active", { ascending: false }).order("name"),
+      fetchAll<Row>((from, to) => sb.from("products").select("id, name, slug, images, active, featured, category_id, description, is_customizable, production_days, sold_retail, sold_wholesale, seo_title, seo_description, tags, reference, dimensions, customization_schema, product_variants(id, sku, name, retail_price_cents, compare_at_price_cents, weight_grams, active, sort_order, wholesale_prices(min_qty, unit_price_cents))").order("active", { ascending: false }).order("name").order("id").range(from, to) as never),
       sb.from("categories").select("id, name, slug, image_url, sort_order").order("sort_order"),
     ]);
     if (error) setError(friendlyError(error));

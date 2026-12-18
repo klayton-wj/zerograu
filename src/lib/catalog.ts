@@ -3,6 +3,7 @@ import CATALOGO from "./catalogo-demo.json";
 import SECOES from "./secoes.json";
 import { getSupabase, isSupabaseConfigured } from "./supabase/client";
 import { brandBySlugOrNull } from "./brands";
+import { chunk, fetchAll } from "./supabase/fetch-all";
 
 export type Category = { id: string; name: string; slug: string; image_url: string | null; sort_order: number };
 export type Variant = {
@@ -119,12 +120,20 @@ export async function fetchProducts(opts: { featured?: boolean; categorySlug?: s
       (!opts.brandSlug || p.brands?.slug === opts.brandSlug) &&
       (!opts.q || fold(searchText(p)).includes(fold(opts.q))));
   if (!isSupabaseConfigured) return filterDemo(DEMO_PRODUCTS);
-  let query = getSupabase().from("products").select(PRODUCT_SELECT).eq("active", true).order("featured", { ascending: false }).order("name");
-  if (opts.featured) query = query.eq("featured", true);
-  if (opts.q) query = query.ilike("name", `%${opts.q}%`);
-  const { data, error } = await query;
-  if (error) return filterDemo(DEMO_PRODUCTS);
-  let list = (data as unknown as Product[]) ?? [];
+  // Seção e marca filtradas no banco (join !inner), para não baixar o catálogo inteiro.
+  let select = PRODUCT_SELECT;
+  if (opts.categorySlug) select = select.replace("categories(", "categories!inner(");
+  if (opts.brandSlug) select = select.replace("brands(", "brands!inner(");
+  const { data, error } = await fetchAll<Product>((from, to) => {
+    let query = getSupabase().from("products").select(select).eq("active", true);
+    if (opts.featured) query = query.eq("featured", true);
+    if (opts.q) query = query.ilike("name", `%${opts.q}%`);
+    if (opts.categorySlug) query = query.eq("categories.slug", opts.categorySlug);
+    if (opts.brandSlug) query = query.eq("brands.slug", opts.brandSlug);
+    return query.order("featured", { ascending: false }).order("name").order("id").range(from, to) as unknown as PromiseLike<{ data: Product[] | null; error: { message: string } | null }>;
+  });
+  if (error && !data.length) return filterDemo(DEMO_PRODUCTS);
+  let list = data;
   if (opts.categorySlug) list = list.filter((p) => p.categories?.slug === opts.categorySlug);
   if (opts.brandSlug) list = list.filter((p) => p.brands?.slug === opts.brandSlug);
   if (opts.box) list = list.filter(hasBox);
@@ -145,6 +154,8 @@ export async function fetchProduct(slug: string): Promise<Product | null> {
 /** Preços de atacado: o RLS só devolve linhas para revendedor aprovado. */
 export async function fetchWholesalePrices(variantIds: string[]): Promise<Record<string, number>> {
   if (!isSupabaseConfigured || !variantIds.length) return {};
-  const { data } = await getSupabase().from("wholesale_prices").select("variant_id, unit_price_cents").eq("min_qty", 1).in("variant_id", variantIds);
-  return Object.fromEntries((data ?? []).map((r: { variant_id: string; unit_price_cents: number }) => [r.variant_id, r.unit_price_cents]));
+  // Em pedaços: centenas de ids num só filtro estouram o tamanho do endereço da requisição.
+  const parts = await Promise.all(chunk(variantIds, 150).map((ids) =>
+    getSupabase().from("wholesale_prices").select("variant_id, unit_price_cents").eq("min_qty", 1).in("variant_id", ids)));
+  return Object.fromEntries(parts.flatMap(({ data }) => (data ?? []) as { variant_id: string; unit_price_cents: number }[]).map((r) => [r.variant_id, r.unit_price_cents]));
 }

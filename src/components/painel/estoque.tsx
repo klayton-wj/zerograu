@@ -13,6 +13,7 @@ import { friendlyError } from "@/lib/supabase/errors";
 import { imageUrl } from "@/lib/catalog";
 import { SITE_URL } from "@/lib/site-url";
 import { brl, cn } from "@/lib/utils";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 
 export type Position = {
   id: string; sku: string | null; name: string; kind: string; unit: string; on_hand: number; min_stock: number; unit_cost_cents: number;
@@ -237,12 +238,12 @@ function Etiquetas({ rows, preselect, admin, onChanged }: { rows: Position[]; pr
   const [err, setErr] = useState<string | null>(null);
   useEffect(() => { if (preselect) setQty((s) => ({ ...s, [preselect]: s[preselect] || 1 })); }, [preselect]);
   useEffect(() => {
-    getSupabase().from("product_variants").select("id, retail_price_cents, products(slug)").then(({ data }) =>
+    fetchAll<{ id: string; retail_price_cents: number }>((from, to) => getSupabase().from("product_variants").select("id, retail_price_cents").order("id").range(from, to) as never).then(({ data }) =>
       setPrices(Object.fromEntries(((data as { id: string; retail_price_cents: number }[]) ?? []).map((v) => [v.id, v.retail_price_cents]))));
   }, []);
   const [slugs, setSlugs] = useState<Record<string, string>>({});
   useEffect(() => {
-    getSupabase().from("product_variants").select("id, products(slug)").then(({ data }) =>
+    fetchAll<{ id: string; products: { slug: string } | null }>((from, to) => getSupabase().from("product_variants").select("id, products(slug)").order("id").range(from, to) as never).then(({ data }) =>
       setSlugs(Object.fromEntries(((data as unknown as { id: string; products: { slug: string } | null }[]) ?? []).map((v) => [v.id, v.products?.slug ?? ""]))));
   }, []);
   const list = rows.filter((r) => !q || `${r.name} ${r.sku} ${r.barcode}`.toLowerCase().includes(q.toLowerCase()));

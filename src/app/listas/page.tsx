@@ -13,6 +13,7 @@ import { getSupabase } from "@/lib/supabase/client";
 import { friendlyError } from "@/lib/supabase/errors";
 import { slugify } from "@/lib/functions";
 import { brl } from "@/lib/utils";
+import { fetchAll } from "@/lib/supabase/fetch-all";
 
 type List = { id: string; slug: string; title: string; baby_name: string | null; parents_names: string | null; event_date: string | null; message: string | null; is_public: boolean };
 type Item = { id: string; desired_qty: number; note: string | null; variant_id: string; product_variants: { name: string; retail_price_cents: number; products: { name: string } } };
@@ -43,8 +44,8 @@ function Listas() {
   }, [db, profile?.id, params]);
   useEffect(() => { loadLists(); }, [loadLists]);
   useEffect(() => {
-    db.from("product_variants").select("id, name, retail_price_cents, products!inner(name, active)").eq("active", true).eq("products.active", true).order("name")
-      .then(({ data }) => setVariants((data as unknown as VariantOpt[]) ?? []));
+    fetchAll<VariantOpt>((from, to) => db.from("product_variants").select("id, name, retail_price_cents, products!inner(name, active)").eq("active", true).eq("products.active", true).order("name").order("id").range(from, to) as never)
+      .then(({ data }) => setVariants(data));
   }, [db]);
   const loadItems = useCallback(async () => {
     if (!current) return setItems([]);
